@@ -1,0 +1,19 @@
+{
+  "note": "Region-name based map selection. Gym order evidence: ROM Gym Leader boards scr_1F1EBCA/scr_1F1EC48/scr_1F1ECC0 (Dresco, Crater, Blizzard) and badge lines scr_1F15FAA (Leaf Badge/Mirskle), scr_1F16852 (Vision Badge/Vega), scr_1F171F2 (Wings Badge/Alice). Route evidence: sign scr_1F70CAC (Route 3: Flower Paradise - Dresco Town); Crater cave text scr_1EED4EB (Crater Town -> Route 6 -> Route 7 -> Frost Mountain -> Route 8 -> Blizzard City); map graph from warps/connections in mapscan.json.",
+  "start_maps": {
+    "map_000_005": "NEW GAME intro + settings (level script text: 'Welcome to Pokemon Unbound', character/difficulty prompts)",
+    "map_031_005": "prologue legend cutscene (level_condition var 0x5011==0): 'Long ago', 'Present Day'"
+  },
+  "excluded_maps": {
+    "map_004_009": "29-warp hub map named Frozen Heights (fast-travel style hub; leads to every town) - would drag in the whole game"
+  },
+  "segments": {
+    "seg1": {"label": "start -> badge 1 (Dresco Town, Mirskle, Leaf Badge)",
+             "regions": ["Frozen Heights", "Route 1", "Bellin Town", "Icicle Cave", "Route 2", "Dresco Town", "Route 3", "Flower Paradise"]},
+    "seg2": {"label": "badge 1 -> badge 2 (Crater Town, Vega, Vision Badge)",
+             "regions": ["Route 4", "Cinder Volcano", "Grim Woods", "Route 5", "Pok\u00e9mon Day Care", "Crater Town"]},
+    "seg3": {"label": "badge 2 -> badge 3 (Blizzard City, Alice, Wings Badge)",
+             "regions": ["Valley Cave", "Route 6", "Route 7", "Frost Mountain", "Route 8", "Blizzard City", "Icy Hole", "Frozen Forest", "Frozen Tomb"]}
+  },
+  "shared_interior_group0": "maps in group 0 (Pokemon Center / Mart / generic interiors) are included when an included map warps into them"
+}

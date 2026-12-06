@@ -1,0 +1,242 @@
+#!/usr/bin/env python3
+"""Stage C build: clean ROM + the 2,403 applied entries (inventory) + new gym3 translations -> out/unbound-ja-gym3.gba
+
+    .venv/bin/python work/gym3/build.py --dry-run                 # everything except writing the ROM
+    .venv/bin/python work/gym3/build.py                           # real build (all filled batches + prefilled names)
+    .venv/bin/python work/gym3/build.py --filled DIR --pristine DIR --no-prefill --batches good   # proof run
+
+Pipeline (the project's own tools, in order):
+  rebuild base JA ROM from rom/unbound.gba + inventory (asserts MD5 ddaa2cff.. = out/unbound-ja-phase6-cleanup-batch04.gba)
+  -> check every filled batch (check_batch.evaluate = 004 controlfix --target-lang ja + fit checks)
+  -> 005_hybrid_injector.py on the base ROM with --fail-on-no-space (relocation into vetted FF space)
+  -> verify: injector stats clean, every new text reads back, nothing outside the new slots / relocation targets /
+     pointer words differs from the base ROM (so the 2,403 existing entries are untouched).
+Entries that fail the checker are left English and listed; use --strict to stop instead.
+"""
+import argparse
+import hashlib
+import json
+import runpy
+import subprocess
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check_batch import evaluate, load_filled  # noqa: E402
+from gymlib import CM, ROOT, W, injector, load_prepared, make_pipeline_entry, run_controlfix  # noqa: E402
+
+SOURCE_MD5 = "9cad8e771940e7f7094d13911552cef0"
+BASE_MD5 = "ddaa2cff9931d0d0b71f3eab5fb685b9"
+BATCH04 = ROOT / "out/unbound-ja-phase6-cleanup-batch04.gba"
+EXTRA_OWNERS = {  # same note as local_build/rebuild_from_inventory.py
+    "scr_1F1A9C6": ["0x1E74C91", "0x1E74CEE", "0x1E74D4B", "0x1E74DA8", "0x1E74E05"],
+    "scr_1F1A9C9": ["0x1E74CBB", "0x1E74D18", "0x1E74D75", "0x1E74DD2", "0x1E74E2F"],
+}
+
+
+def md5(b):
+    return hashlib.md5(b).hexdigest()
+
+
+def rebuild_base(prep):
+    source = (ROOT / "rom/unbound.gba").read_bytes()
+    assert md5(source) == SOURCE_MD5, "rom/unbound.gba is not the expected source ROM"
+    inv = json.loads((ROOT / "out/phase7/ja_full_localization_inventory.json").read_text(encoding="utf-8"))
+    applied = [e for e in inv["entries"] if e["status"] == "APPLIED_JAPANESE"]
+    assert len(applied) == 2403
+    inj = injector()
+    rom = bytearray(source)
+    footprint = []  # byte ranges owned by the 2,403 existing entries
+    for e in applied:
+        v = e["applied_rom_verification"]
+        row = {**e["source"], "translated": e["candidate_japanese"]}
+        payload = inj["encode_text"](CM, inj["translation_for_injection"](row), plain_script=row["category"] == "plain_scripts")
+        assert hashlib.sha256(payload).hexdigest() == v["payload_sha256"], e["id"]
+        pos, slot, dest = int(e["source"]["address"], 16), e["source"]["byte_length"], int(v["destination_offset"], 16)
+        if v["placement"] == "IN_PLACE":
+            rom[pos:pos + slot] = payload.ljust(slot, b"\xff")
+            footprint.append((pos, pos + slot))
+        else:
+            rom[dest:dest + len(payload)] = payload
+            footprint.append((dest, dest + len(payload)))
+            for p in EXTRA_OWNERS.get(e["id"], e["pointer_ownership"]["recorded_sources"]):
+                p = int(p, 16)
+                assert source[p:p + 4] == (pos + 0x08000000).to_bytes(4, "little")
+                rom[p:p + 4] = (dest + 0x08000000).to_bytes(4, "little")
+                footprint.append((p, p + 4))
+    assert md5(rom) == BASE_MD5, "rebuilt base ROM differs from batch04 (md5 " + md5(rom) + ")"
+    return bytes(rom), footprint
+
+
+def diff_ranges(a, b):
+    out, i, n = [], 0, len(a)
+    step = 1 << 16
+    while i < n:
+        if a[i:i + step] == b[i:i + step]:
+            i += step
+            continue
+        for j in range(i, min(i + step, n)):
+            if a[j] != b[j]:
+                if out and out[-1][1] == j:
+                    out[-1][1] = j + 1
+                else:
+                    out.append([j, j + 1])
+        i += step
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--filled", default=str(W / "filled"), help="directory with filled batch files")
+    ap.add_argument("--pristine", default=str(W / "batches"))
+    ap.add_argument("--batches", help="comma separated batch names (default: every *.json in --filled)")
+    ap.add_argument("--no-prefill", action="store_true", help="do not add the PokeAPI ja-hrkt names (work/gym3/prefilled.json)")
+    ap.add_argument("--out", default=str(ROOT / "out/unbound-ja-gym3.gba"))
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--strict", action="store_true", help="abort when any filled entry fails the checker")
+    ap.add_argument("--allow-incomplete", action="store_true", default=True)
+    a = ap.parse_args()
+
+    prep = load_prepared()
+    print("== base ROM")
+    base, footprint = rebuild_base(prep)
+    assert md5(BATCH04.read_bytes()) == BASE_MD5
+    assert base == BATCH04.read_bytes()
+    print(f"base == {BATCH04.name} (md5 {BASE_MD5}); existing entries own {len(footprint)} ranges")
+
+    # ---- gather translations -----------------------------------------------------------------------------
+    translations, excluded = {}, {}
+    sources = {}
+    if not a.no_prefill:
+        pf = json.loads((W / "prefilled.json").read_text(encoding="utf-8"))["entries"]
+        sel = json.loads((W / "selection.json").read_text(encoding="utf-8"))["entries"]
+        entries, rows = [], {}
+        for i, v in pf.items():
+            rows[i] = {"can_relocate": sel[i]["can_relocate"], "reloc_note": sel[i]["reloc_note"], "en_px": 0}
+            entries.append(make_pipeline_entry(prep[i], rows[i], v["ja"]))
+        fixed, _ = run_controlfix(entries)
+        for i in pf:
+            if fixed.get(i) and fixed[i].get("translated"):
+                translations[i] = fixed[i]["translated"]
+                sources[i] = "pokeapi"
+        print(f"prefilled (PokeAPI ja-hrkt): {len(pf)} -> {len(translations)} usable")
+    fdir, pdir = Path(a.filled), Path(a.pristine)
+    names = a.batches.split(",") if a.batches else sorted(p.stem for p in fdir.glob("*.json"))
+    for name in names:
+        filled, pristine = load_filled(fdir / f"{name}.json", pdir)
+        res = evaluate(pristine, filled, allow_incomplete=True, prep=prep)
+        n_ok = 0
+        for i, r in res.items():
+            if r["status"] == "ok" and "fixed_translated" in r:
+                translations[i] = r["fixed_translated"]
+                sources[i] = f"batch {name}"
+                n_ok += 1
+            elif r["status"] in ("error", "missing"):
+                excluded[i] = r["errors"]
+            if r["warnings"] and r["status"] == "ok":
+                pass
+        print(f"batch {name}: {n_ok} ok, {sum(1 for r in res.values() if r['status'] in ('error','missing'))} rejected, "
+              f"{sum(1 for r in res.values() if r['status'] in ('pending','skipped'))} pending/skipped")
+    if excluded:
+        for i, e in list(excluded.items())[:20]:
+            print(f"  REJECTED {i}: {e[0]}")
+        if a.strict:
+            sys.exit("strict: checker errors present")
+    print(f"== {len(translations)} new translations go to the injector")
+
+    # ---- injector ----------------------------------------------------------------------------------------
+    work = W / "build"
+    work.mkdir(exist_ok=True)
+    (work / "base.gba").write_bytes(base)
+    inj_entries = []
+    for i, e in prep.items():
+        row = dict(e)
+        if i in translations:
+            row["translated"] = translations[i]
+        inj_entries.append(row)
+    (work / "inject.json").write_text(json.dumps({"entries": inj_entries}, ensure_ascii=False), encoding="utf-8")
+    out = Path(a.out)
+    tmp_out = work / "candidate.gba"
+    cmd = [sys.executable, str(ROOT / "005_hybrid_injector.py"), str(work / "base.gba"), str(work / "inject.json"),
+           "-o", str(tmp_out), "--target-lang", "ja", "--map-output", str(work / "map.json"), "--fail-on-no-space"]
+    if a.dry_run:
+        cmd.append("--dry-run")
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        print(r.stdout[-2500:], r.stderr[-2500:])
+        sys.exit("injector failed")
+    report = json.loads((work / "map.json").read_text(encoding="utf-8"))
+    st = report["stats"]
+    keys = ["relocated", "in_place", "unchanged", "skipped_empty", "encode_errors", "skipped_pointer_mismatch",
+            "skipped_implausible_pointer", "skipped_no_space", "fixed_truncated", "no_relocation_truncated",
+            "skipped_duplicate_fixed", "skipped_unsafe", "skipped_bounds", "ability_descriptions_compacted",
+            "runtime_patches", "graphics_patches"]
+    print("injector:", {k: st[k] for k in keys})
+    bad = [k for k in ("encode_errors", "skipped_pointer_mismatch", "skipped_implausible_pointer", "skipped_no_space",
+                       "fixed_truncated", "no_relocation_truncated", "skipped_duplicate_fixed", "skipped_unsafe",
+                       "skipped_bounds", "ability_descriptions_compacted", "runtime_patches", "graphics_patches") if st[k]]
+    placed = st["relocated"] + st["in_place"]
+    if bad:
+        sys.exit(f"injector reported problems: { {k: st[k] for k in bad} }")
+    if placed != len(translations):
+        sys.exit(f"injector placed {placed} of {len(translations)} translations")
+    print(f"free space: used {report['used_free_bytes']} bytes, remaining {report['remaining_free_bytes']} bytes")
+    if a.dry_run:
+        print("DRY RUN OK: no ROM written")
+        return
+
+    # ---- verify ----------------------------------------------------------------------------------------------
+    rom = tmp_out.read_bytes()
+    assert len(rom) == len(base)
+    allowed = []
+    reloc = {x["id"]: x for x in report["relocations"]}
+    inj = injector()
+    for i in translations:
+        e = prep[i]
+        enc = inj["encode_text"](CM, translations[i], plain_script=e["category"] == "plain_scripts")
+        addr = int(e["address"], 16)
+        if i in reloc:
+            x = reloc[i]
+            dst = int(x["new_offset"], 16)
+            assert rom[dst:dst + len(enc)] == enc, f"relocated text mismatch {i}"
+            allowed.append((dst, dst + len(enc)))
+            for s in x["pointer_sources"]:
+                s = int(s, 16)
+                assert rom[s:s + 4] == (0x08000000 + dst).to_bytes(4, "little"), f"pointer mismatch {i}"
+                allowed.append((s, s + 4))
+        else:
+            assert rom[addr:addr + len(enc)] == enc, f"in-place text mismatch {i}"
+            allowed.append((addr, addr + e["byte_length"]))
+    # shared payloads: the injector points an identical translation's pointers at one relocated copy
+    by_new = {int(x["new_offset"], 16): x for x in report["relocations"]}
+    addr_of = {i: int(prep[i]["address"], 16) for i in translations}
+    ok = bytearray(len(rom))
+    for s, t in allowed:
+        ok[s:t] = b"\x01" * (t - s)
+    diffs = diff_ranges(base, rom)
+    for a0, b0 in diffs:
+        for p in range(a0 - 3, b0):
+            if p < 0 or ok[p] or p + 4 > len(rom):
+                continue
+            ov = int.from_bytes(base[p:p + 4], "little"); nv = int.from_bytes(rom[p:p + 4], "little")
+            x = by_new.get(nv & 0x1FFFFFF)
+            if ov == nv or x is None or (ov >> 24) not in (8, 9) or (nv >> 24) not in (8, 9):
+                continue
+            old = ov & 0x1FFFFFF
+            same = [i for i, a1 in addr_of.items() if a1 == old and translations[i] == translations.get(x["id"])]
+            if old == int(x["old_offset"], 16) or (x.get("shared_payload") and same):
+                ok[p:p + 4] = b"\x01\x01\x01\x01"
+    def covered(a0, b0):
+        return all(ok[a0:b0])
+    stray = [d for d in diffs if not covered(*d)]
+    overlap = [d for d in diffs if any(d[0] < b and s < d[1] for s, b in footprint)]
+    print(f"diff vs batch04: {len(diffs)} changed ranges, {sum(b - a for a, b in diffs)} bytes; outside new slots/targets: {len(stray)}; "
+          f"touching the 2,403 existing entries: {len(overlap)}")
+    if stray or overlap:
+        sys.exit(f"UNEXPECTED CHANGES stray={stray[:5]} overlap={overlap[:5]}")
+    out.write_bytes(rom)
+    print(f"wrote {out}  md5 {md5(rom)}")
+
+
+if __name__ == "__main__":
+    main()

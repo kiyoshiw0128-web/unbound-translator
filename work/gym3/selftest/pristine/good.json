@@ -1,0 +1,166 @@
+{
+ "batch": "good",
+ "entries": [
+  {
+   "id": "scr_1EE6082",
+   "category": "scripts",
+   "group": "story",
+   "subgroup": "scripts",
+   "segment": "seg1",
+   "maps": [
+    "Bellin Town"
+   ],
+   "ref_tier": "A",
+   "en": "Please, don’t disturb me, citizen. I’m on duty.",
+   "placeholders": [],
+   "en_raw": "Please, don’t disturb me, citizen.\nI’m on duty.",
+   "limits": {
+    "slot_bytes": 48,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_1EE5FF1",
+      "en": "How is my old Pokémon doing? I hope you have spent time showing it around this wonderful …"
+     },
+     {
+      "id": "scr_1EE6051",
+      "en": "[color-black-1][player-name-2] received a [buffer1-3]! It has the [color-green-4][buffer2…",
+      "ja_applied": "[black][player]は[buffer1]を もらった！\\l[green][buffer2][black]な せいかくだ。"
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_1EE60B2",
+      "en": "What’s that, citizen? A stolen package? I’ll let the Pokémon Rangers handle this one. I’m…"
+     },
+     {
+      "id": "scr_1EE6115",
+      "en": "Have you taken a moment to check out the local facilities? The [color-green-1]Pokémon Cen…"
+     }
+    ]
+   },
+   "en_px": 183,
+   "ja": "",
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "scr_1EE5F36",
+   "category": "scripts",
+   "group": "story",
+   "subgroup": "scripts",
+   "segment": "seg1",
+   "maps": [
+    "Bellin Town"
+   ],
+   "ref_tier": "A",
+   "en": "It does not look like you have enough space in your party for this newly hatched Pokémon. Come back when you have made space.",
+   "placeholders": [],
+   "en_raw": "It does not look like you have\nenough space in your party for\\lthis newly hatched Pokémon.\n\nCome back when you have made space.",
+   "limits": {
+    "slot_bytes": 126,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_1EE5E3A",
+      "en": "I have been holding on to this Pokémon Egg for a while now. I think it is finally close t…"
+     },
+     {
+      "id": "scr_1EE5F02",
+      "en": "I guess I will have to find another Trainer for it."
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_1EE5FB4",
+      "en": "It is new to the world, so please take good care of this [buffer1-1]."
+     },
+     {
+      "id": "scr_1EE5FF1",
+      "en": "How is my old Pokémon doing? I hope you have spent time showing it around this wonderful …"
+     }
+    ]
+   },
+   "en_px": 206,
+   "fa_segments": [
+    {
+     "text": "It does not look like you have",
+     "after": "FE"
+    },
+    {
+     "text": "enough space in your party for",
+     "after": "FA"
+    },
+    {
+     "text": "this newly hatched Pokémon.",
+     "after": "FB"
+    },
+    {
+     "text": "Come back when you have made space.",
+     "after": null
+    }
+   ],
+   "ja_segments": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "tbl_move_names_00355_A41C17",
+   "category": "move_names",
+   "group": "ui",
+   "subgroup": "names",
+   "segment": null,
+   "maps": [],
+   "ref_tier": null,
+   "en": "Leech Fang",
+   "placeholders": [],
+   "en_raw": "Leech Fang",
+   "limits": {
+    "slot_bytes": 13,
+    "hard_max_bytes": 13,
+    "renderer": "menu/label (soft px limit)"
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "tbl_move_names_00353_A41BFD",
+      "en": "Doom Desire"
+     },
+     {
+      "id": "tbl_move_names_00354_A41C0A",
+      "en": "Psycho Boost"
+     }
+    ],
+    "next": [
+     {
+      "id": "tbl_move_names_00356_A41C24",
+      "en": "Air Slash"
+     },
+     {
+      "id": "tbl_move_names_00357_A41C31",
+      "en": "Aqua Jet"
+     }
+    ]
+   },
+   "en_px": 59,
+   "ja": "",
+   "skip": "",
+   "can_relocate": false,
+   "reloc_note": "fixed slot"
+  }
+ ]
+}

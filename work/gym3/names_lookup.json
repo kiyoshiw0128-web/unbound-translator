@@ -1,0 +1,11626 @@
+{
+"pokemon_names": {
+"Bulbasaur": {
+"ja": "フシギダネ",
+"src": "applied"
+},
+"Ivysaur": {
+"ja": "フシギソウ",
+"src": "applied"
+},
+"Venusaur": {
+"ja": "フシギバナ",
+"src": "applied"
+},
+"Charmander": {
+"ja": "ヒトカゲ",
+"src": "applied"
+},
+"Charmeleon": {
+"ja": "リザード",
+"src": "applied"
+},
+"Charizard": {
+"ja": "リザードン",
+"src": "applied"
+},
+"Squirtle": {
+"ja": "ゼニガメ",
+"src": "applied"
+},
+"Wartortle": {
+"ja": "カメール",
+"src": "applied"
+},
+"Blastoise": {
+"ja": "カメックス",
+"src": "applied"
+},
+"Caterpie": {
+"ja": "キャタピー",
+"src": "applied"
+},
+"Metapod": {
+"ja": "トランセル",
+"src": "applied"
+},
+"Butterfree": {
+"ja": "バタフリー",
+"src": "applied"
+},
+"Weedle": {
+"ja": "ビードル",
+"src": "applied"
+},
+"Kakuna": {
+"ja": "コクーン",
+"src": "applied"
+},
+"Beedrill": {
+"ja": "スピアー",
+"src": "applied"
+},
+"Pidgey": {
+"ja": "ポッポ",
+"src": "applied"
+},
+"Pidgeotto": {
+"ja": "ピジョン",
+"src": "applied"
+},
+"Pidgeot": {
+"ja": "ピジョット",
+"src": "applied"
+},
+"Rattata": {
+"ja": "コラッタ",
+"src": "applied"
+},
+"Raticate": {
+"ja": "ラッタ",
+"src": "applied"
+},
+"Spearow": {
+"ja": "オニスズメ",
+"src": "applied"
+},
+"Fearow": {
+"ja": "オニドリル",
+"src": "applied"
+},
+"Ekans": {
+"ja": "アーボ",
+"src": "applied"
+},
+"Arbok": {
+"ja": "アーボック",
+"src": "applied"
+},
+"Pikachu": {
+"ja": "ピカチュウ",
+"src": "applied"
+},
+"Raichu": {
+"ja": "ライチュウ",
+"src": "applied"
+},
+"Sandshrew": {
+"ja": "サンド",
+"src": "applied"
+},
+"Sandslash": {
+"ja": "サンドパン",
+"src": "applied"
+},
+"Nidorina": {
+"ja": "ニドリーナ",
+"src": "applied"
+},
+"Nidoqueen": {
+"ja": "ニドクイン",
+"src": "applied"
+},
+"Nidorino": {
+"ja": "ニドリーノ",
+"src": "applied"
+},
+"Nidoking": {
+"ja": "ニドキング",
+"src": "applied"
+},
+"Clefairy": {
+"ja": "ピッピ",
+"src": "applied"
+},
+"Clefable": {
+"ja": "ピクシー",
+"src": "applied"
+},
+"Vulpix": {
+"ja": "ロコン",
+"src": "applied"
+},
+"Ninetales": {
+"ja": "キュウコン",
+"src": "applied"
+},
+"Jigglypuff": {
+"ja": "プリン",
+"src": "applied"
+},
+"Wigglytuff": {
+"ja": "プクリン",
+"src": "applied"
+},
+"Zubat": {
+"ja": "ズバット",
+"src": "applied"
+},
+"Golbat": {
+"ja": "ゴルバット",
+"src": "applied"
+},
+"Oddish": {
+"ja": "ナゾノクサ",
+"src": "applied"
+},
+"Gloom": {
+"ja": "クサイハナ",
+"src": "applied"
+},
+"Vileplume": {
+"ja": "ラフレシア",
+"src": "applied"
+},
+"Paras": {
+"ja": "パラス",
+"src": "applied"
+},
+"Parasect": {
+"ja": "パラセクト",
+"src": "applied"
+},
+"Venonat": {
+"ja": "コンパン",
+"src": "applied"
+},
+"Venomoth": {
+"ja": "モルフォン",
+"src": "applied"
+},
+"Diglett": {
+"ja": "ディグダ",
+"src": "applied"
+},
+"Dugtrio": {
+"ja": "ダグトリオ",
+"src": "applied"
+},
+"Meowth": {
+"ja": "ニャース",
+"src": "applied"
+},
+"Persian": {
+"ja": "ペルシアン",
+"src": "applied"
+},
+"Psyduck": {
+"ja": "コダック",
+"src": "applied"
+},
+"Golduck": {
+"ja": "ゴルダック",
+"src": "applied"
+},
+"Mankey": {
+"ja": "マンキー",
+"src": "applied"
+},
+"Primeape": {
+"ja": "オコリザル",
+"src": "applied"
+},
+"Growlithe": {
+"ja": "ガーディ",
+"src": "applied"
+},
+"Arcanine": {
+"ja": "ウインディ",
+"src": "applied"
+},
+"Poliwag": {
+"ja": "ニョロモ",
+"src": "applied"
+},
+"Poliwhirl": {
+"ja": "ニョロゾ",
+"src": "applied"
+},
+"Poliwrath": {
+"ja": "ニョロボン",
+"src": "applied"
+},
+"Abra": {
+"ja": "ケーシィ",
+"src": "applied"
+},
+"Kadabra": {
+"ja": "ユンゲラー",
+"src": "applied"
+},
+"Alakazam": {
+"ja": "フーディン",
+"src": "applied"
+},
+"Machop": {
+"ja": "ワンリキー",
+"src": "applied"
+},
+"Machoke": {
+"ja": "ゴーリキー",
+"src": "applied"
+},
+"Machamp": {
+"ja": "カイリキー",
+"src": "applied"
+},
+"Bellsprout": {
+"ja": "マダツボミ",
+"src": "applied"
+},
+"Weepinbell": {
+"ja": "ウツドン",
+"src": "applied"
+},
+"Victreebel": {
+"ja": "ウツボット",
+"src": "applied"
+},
+"Tentacool": {
+"ja": "メノクラゲ",
+"src": "applied"
+},
+"Tentacruel": {
+"ja": "ドククラゲ",
+"src": "applied"
+},
+"Geodude": {
+"ja": "イシツブテ",
+"src": "applied"
+},
+"Graveler": {
+"ja": "ゴローン",
+"src": "applied"
+},
+"Golem": {
+"ja": "ゴローニャ",
+"src": "applied"
+},
+"Ponyta": {
+"ja": "ポニータ",
+"src": "applied"
+},
+"Rapidash": {
+"ja": "ギャロップ",
+"src": "applied"
+},
+"Cacnea": {
+"ja": "サボネア",
+"src": "applied"
+},
+"Slowpoke": {
+"ja": "ヤドン",
+"src": "pokeapi"
+},
+"Slowbro": {
+"ja": "ヤドラン",
+"src": "pokeapi"
+},
+"Magnemite": {
+"ja": "コイル",
+"src": "pokeapi"
+},
+"Magneton": {
+"ja": "レアコイル",
+"src": "pokeapi"
+},
+"Farfetch’d": {
+"ja": "カモネギ",
+"src": "pokeapi"
+},
+"Doduo": {
+"ja": "ドードー",
+"src": "pokeapi"
+},
+"Dodrio": {
+"ja": "ドードリオ",
+"src": "pokeapi"
+},
+"Seel": {
+"ja": "パウワウ",
+"src": "pokeapi"
+},
+"Dewgong": {
+"ja": "ジュゴン",
+"src": "pokeapi"
+},
+"Grimer": {
+"ja": "ベトベター",
+"src": "pokeapi"
+},
+"Muk": {
+"ja": "ベトベトン",
+"src": "pokeapi"
+},
+"Shellder": {
+"ja": "シェルダー",
+"src": "pokeapi"
+},
+"Cloyster": {
+"ja": "パルシェン",
+"src": "pokeapi"
+},
+"Gastly": {
+"ja": "ゴース",
+"src": "pokeapi"
+},
+"Haunter": {
+"ja": "ゴースト",
+"src": "pokeapi"
+},
+"Gengar": {
+"ja": "ゲンガー",
+"src": "pokeapi"
+},
+"Onix": {
+"ja": "イワーク",
+"src": "pokeapi"
+},
+"Drowzee": {
+"ja": "スリープ",
+"src": "pokeapi"
+},
+"Hypno": {
+"ja": "スリーパー",
+"src": "pokeapi"
+},
+"Krabby": {
+"ja": "クラブ",
+"src": "pokeapi"
+},
+"Kingler": {
+"ja": "キングラー",
+"src": "pokeapi"
+},
+"Voltorb": {
+"ja": "ビリリダマ",
+"src": "pokeapi"
+},
+"Electrode": {
+"ja": "マルマイン",
+"src": "pokeapi"
+},
+"Exeggcute": {
+"ja": "タマタマ",
+"src": "pokeapi"
+},
+"Exeggutor": {
+"ja": "ナッシー",
+"src": "pokeapi"
+},
+"Cubone": {
+"ja": "カラカラ",
+"src": "pokeapi"
+},
+"Marowak": {
+"ja": "ガラガラ",
+"src": "pokeapi"
+},
+"Hitmonlee": {
+"ja": "サワムラー",
+"src": "pokeapi"
+},
+"Hitmonchan": {
+"ja": "エビワラー",
+"src": "pokeapi"
+},
+"Lickitung": {
+"ja": "ベロリンガ",
+"src": "pokeapi"
+},
+"Koffing": {
+"ja": "ドガース",
+"src": "pokeapi"
+},
+"Weezing": {
+"ja": "マタドガス",
+"src": "pokeapi"
+},
+"Rhyhorn": {
+"ja": "サイホーン",
+"src": "pokeapi"
+},
+"Rhydon": {
+"ja": "サイドン",
+"src": "pokeapi"
+},
+"Chansey": {
+"ja": "ラッキー",
+"src": "pokeapi"
+},
+"Tangela": {
+"ja": "モンジャラ",
+"src": "pokeapi"
+},
+"Kangaskhan": {
+"ja": "ガルーラ",
+"src": "pokeapi"
+},
+"Horsea": {
+"ja": "タッツー",
+"src": "pokeapi"
+},
+"Seadra": {
+"ja": "シードラ",
+"src": "pokeapi"
+},
+"Goldeen": {
+"ja": "トサキント",
+"src": "pokeapi"
+},
+"Seaking": {
+"ja": "アズマオウ",
+"src": "pokeapi"
+},
+"Staryu": {
+"ja": "ヒトデマン",
+"src": "pokeapi"
+},
+"Starmie": {
+"ja": "スターミー",
+"src": "pokeapi"
+},
+"Mr. Mime": {
+"ja": "バリヤード",
+"src": "pokeapi"
+},
+"Scyther": {
+"ja": "ストライク",
+"src": "pokeapi"
+},
+"Jynx": {
+"ja": "ルージュラ",
+"src": "pokeapi"
+},
+"Electabuzz": {
+"ja": "エレブー",
+"src": "pokeapi"
+},
+"Magmar": {
+"ja": "ブーバー",
+"src": "pokeapi"
+},
+"Pinsir": {
+"ja": "カイロス",
+"src": "pokeapi"
+},
+"Tauros": {
+"ja": "ケンタロス",
+"src": "pokeapi"
+},
+"Magikarp": {
+"ja": "コイキング",
+"src": "pokeapi"
+},
+"Gyarados": {
+"ja": "ギャラドス",
+"src": "pokeapi"
+},
+"Lapras": {
+"ja": "ラプラス",
+"src": "pokeapi"
+},
+"Ditto": {
+"ja": "メタモン",
+"src": "pokeapi"
+},
+"Eevee": {
+"ja": "イーブイ",
+"src": "pokeapi"
+},
+"Vaporeon": {
+"ja": "シャワーズ",
+"src": "pokeapi"
+},
+"Jolteon": {
+"ja": "サンダース",
+"src": "pokeapi"
+},
+"Flareon": {
+"ja": "ブースター",
+"src": "pokeapi"
+},
+"Porygon": {
+"ja": "ポリゴン",
+"src": "pokeapi"
+},
+"Omanyte": {
+"ja": "オムナイト",
+"src": "pokeapi"
+},
+"Omastar": {
+"ja": "オムスター",
+"src": "pokeapi"
+},
+"Kabuto": {
+"ja": "カブト",
+"src": "pokeapi"
+},
+"Kabutops": {
+"ja": "カブトプス",
+"src": "pokeapi"
+},
+"Aerodactyl": {
+"ja": "プテラ",
+"src": "pokeapi"
+},
+"Snorlax": {
+"ja": "カビゴン",
+"src": "pokeapi"
+},
+"Articuno": {
+"ja": "フリーザー",
+"src": "pokeapi"
+},
+"Zapdos": {
+"ja": "サンダー",
+"src": "pokeapi"
+},
+"Moltres": {
+"ja": "ファイヤー",
+"src": "pokeapi"
+},
+"Dratini": {
+"ja": "ミニリュウ",
+"src": "pokeapi"
+},
+"Dragonair": {
+"ja": "ハクリュー",
+"src": "pokeapi"
+},
+"Dragonite": {
+"ja": "カイリュー",
+"src": "pokeapi"
+},
+"Mewtwo": {
+"ja": "ミュウツー",
+"src": "pokeapi"
+},
+"Mew": {
+"ja": "ミュウ",
+"src": "pokeapi"
+},
+"Chikorita": {
+"ja": "チコリータ",
+"src": "pokeapi"
+},
+"Bayleef": {
+"ja": "ベイリーフ",
+"src": "pokeapi"
+},
+"Meganium": {
+"ja": "メガニウム",
+"src": "pokeapi"
+},
+"Cyndaquil": {
+"ja": "ヒノアラシ",
+"src": "pokeapi"
+},
+"Quilava": {
+"ja": "マグマラシ",
+"src": "pokeapi"
+},
+"Typhlosion": {
+"ja": "バクフーン",
+"src": "pokeapi"
+},
+"Totodile": {
+"ja": "ワニノコ",
+"src": "pokeapi"
+},
+"Croconaw": {
+"ja": "アリゲイツ",
+"src": "pokeapi"
+},
+"Feraligatr": {
+"ja": "オーダイル",
+"src": "pokeapi"
+},
+"Sentret": {
+"ja": "オタチ",
+"src": "pokeapi"
+},
+"Furret": {
+"ja": "オオタチ",
+"src": "pokeapi"
+},
+"Hoothoot": {
+"ja": "ホーホー",
+"src": "pokeapi"
+},
+"Noctowl": {
+"ja": "ヨルノズク",
+"src": "pokeapi"
+},
+"Ledyba": {
+"ja": "レディバ",
+"src": "pokeapi"
+},
+"Ledian": {
+"ja": "レディアン",
+"src": "pokeapi"
+},
+"Spinarak": {
+"ja": "イトマル",
+"src": "pokeapi"
+},
+"Ariados": {
+"ja": "アリアドス",
+"src": "pokeapi"
+},
+"Crobat": {
+"ja": "クロバット",
+"src": "pokeapi"
+},
+"Chinchou": {
+"ja": "チョンチー",
+"src": "pokeapi"
+},
+"Lanturn": {
+"ja": "ランターン",
+"src": "pokeapi"
+},
+"Pichu": {
+"ja": "ピチュー",
+"src": "pokeapi"
+},
+"Cleffa": {
+"ja": "ピィ",
+"src": "pokeapi"
+},
+"Igglybuff": {
+"ja": "ププリン",
+"src": "pokeapi"
+},
+"Togepi": {
+"ja": "トゲピー",
+"src": "pokeapi"
+},
+"Togetic": {
+"ja": "トゲチック",
+"src": "pokeapi"
+},
+"Natu": {
+"ja": "ネイティ",
+"src": "pokeapi"
+},
+"Xatu": {
+"ja": "ネイティオ",
+"src": "pokeapi"
+},
+"Mareep": {
+"ja": "メリープ",
+"src": "pokeapi"
+},
+"Flaaffy": {
+"ja": "モココ",
+"src": "pokeapi"
+},
+"Ampharos": {
+"ja": "デンリュウ",
+"src": "pokeapi"
+},
+"Bellossom": {
+"ja": "キレイハナ",
+"src": "pokeapi"
+},
+"Marill": {
+"ja": "マリル",
+"src": "pokeapi"
+},
+"Azumarill": {
+"ja": "マリルリ",
+"src": "pokeapi"
+},
+"Sudowoodo": {
+"ja": "ウソッキー",
+"src": "pokeapi"
+},
+"Politoed": {
+"ja": "ニョロトノ",
+"src": "pokeapi"
+},
+"Hoppip": {
+"ja": "ハネッコ",
+"src": "pokeapi"
+},
+"Skiploom": {
+"ja": "ポポッコ",
+"src": "pokeapi"
+},
+"Jumpluff": {
+"ja": "ワタッコ",
+"src": "pokeapi"
+},
+"Aipom": {
+"ja": "エイパム",
+"src": "pokeapi"
+},
+"Sunkern": {
+"ja": "ヒマナッツ",
+"src": "pokeapi"
+},
+"Sunflora": {
+"ja": "キマワリ",
+"src": "pokeapi"
+},
+"Yanma": {
+"ja": "ヤンヤンマ",
+"src": "pokeapi"
+},
+"Wooper": {
+"ja": "ウパー",
+"src": "pokeapi"
+},
+"Quagsire": {
+"ja": "ヌオー",
+"src": "pokeapi"
+},
+"Espeon": {
+"ja": "エーフィ",
+"src": "pokeapi"
+},
+"Umbreon": {
+"ja": "ブラッキー",
+"src": "pokeapi"
+},
+"Murkrow": {
+"ja": "ヤミカラス",
+"src": "pokeapi"
+},
+"Slowking": {
+"ja": "ヤドキング",
+"src": "pokeapi"
+},
+"Misdreavus": {
+"ja": "ムウマ",
+"src": "pokeapi"
+},
+"Unown": {
+"ja": "アンノーン",
+"src": "pokeapi"
+},
+"Wobbuffet": {
+"ja": "ソーナンス",
+"src": "pokeapi"
+},
+"Girafarig": {
+"ja": "キリンリキ",
+"src": "pokeapi"
+},
+"Pineco": {
+"ja": "クヌギダマ",
+"src": "pokeapi"
+},
+"Forretress": {
+"ja": "フォレトス",
+"src": "pokeapi"
+},
+"Dunsparce": {
+"ja": "ノコッチ",
+"src": "pokeapi"
+},
+"Gligar": {
+"ja": "グライガー",
+"src": "pokeapi"
+},
+"Steelix": {
+"ja": "ハガネール",
+"src": "pokeapi"
+},
+"Snubbull": {
+"ja": "ブルー",
+"src": "pokeapi"
+},
+"Granbull": {
+"ja": "グランブル",
+"src": "pokeapi"
+},
+"Qwilfish": {
+"ja": "ハリーセン",
+"src": "pokeapi"
+},
+"Scizor": {
+"ja": "ハッサム",
+"src": "pokeapi"
+},
+"Shuckle": {
+"ja": "ツボツボ",
+"src": "pokeapi"
+},
+"Heracross": {
+"ja": "ヘラクロス",
+"src": "pokeapi"
+},
+"Sneasel": {
+"ja": "ニューラ",
+"src": "pokeapi"
+},
+"Teddiursa": {
+"ja": "ヒメグマ",
+"src": "pokeapi"
+},
+"Ursaring": {
+"ja": "リングマ",
+"src": "pokeapi"
+},
+"Slugma": {
+"ja": "マグマッグ",
+"src": "pokeapi"
+},
+"Magcargo": {
+"ja": "マグカルゴ",
+"src": "pokeapi"
+},
+"Swinub": {
+"ja": "ウリムー",
+"src": "pokeapi"
+},
+"Piloswine": {
+"ja": "イノムー",
+"src": "pokeapi"
+},
+"Corsola": {
+"ja": "サニーゴ",
+"src": "pokeapi"
+},
+"Remoraid": {
+"ja": "テッポウオ",
+"src": "pokeapi"
+},
+"Octillery": {
+"ja": "オクタン",
+"src": "pokeapi"
+},
+"Delibird": {
+"ja": "デリバード",
+"src": "pokeapi"
+},
+"Mantine": {
+"ja": "マンタイン",
+"src": "pokeapi"
+},
+"Skarmory": {
+"ja": "エアームド",
+"src": "pokeapi"
+},
+"Houndour": {
+"ja": "デルビル",
+"src": "pokeapi"
+},
+"Houndoom": {
+"ja": "ヘルガー",
+"src": "pokeapi"
+},
+"Kingdra": {
+"ja": "キングドラ",
+"src": "pokeapi"
+},
+"Phanpy": {
+"ja": "ゴマゾウ",
+"src": "pokeapi"
+},
+"Donphan": {
+"ja": "ドンファン",
+"src": "pokeapi"
+},
+"Porygon2": {
+"ja": "ポリゴン2",
+"src": "pokeapi"
+},
+"Stantler": {
+"ja": "オドシシ",
+"src": "pokeapi"
+},
+"Smeargle": {
+"ja": "ドーブル",
+"src": "pokeapi"
+},
+"Tyrogue": {
+"ja": "バルキー",
+"src": "pokeapi"
+},
+"Hitmontop": {
+"ja": "カポエラー",
+"src": "pokeapi"
+},
+"Smoochum": {
+"ja": "ムチュール",
+"src": "pokeapi"
+},
+"Elekid": {
+"ja": "エレキッド",
+"src": "pokeapi"
+},
+"Magby": {
+"ja": "ブビィ",
+"src": "pokeapi"
+},
+"Miltank": {
+"ja": "ミルタンク",
+"src": "pokeapi"
+},
+"Blissey": {
+"ja": "ハピナス",
+"src": "pokeapi"
+},
+"Raikou": {
+"ja": "ライコウ",
+"src": "pokeapi"
+},
+"Entei": {
+"ja": "エンテイ",
+"src": "pokeapi"
+},
+"Suicune": {
+"ja": "スイクン",
+"src": "pokeapi"
+},
+"Larvitar": {
+"ja": "ヨーギラス",
+"src": "pokeapi"
+},
+"Pupitar": {
+"ja": "サナギラス",
+"src": "pokeapi"
+},
+"Tyranitar": {
+"ja": "バンギラス",
+"src": "pokeapi"
+},
+"Lugia": {
+"ja": "ルギア",
+"src": "pokeapi"
+},
+"Ho-Oh": {
+"ja": "ホウオウ",
+"src": "pokeapi"
+},
+"Celebi": {
+"ja": "セレビィ",
+"src": "pokeapi"
+},
+"Treecko": {
+"ja": "キモリ",
+"src": "pokeapi"
+},
+"Grovyle": {
+"ja": "ジュプトル",
+"src": "pokeapi"
+},
+"Sceptile": {
+"ja": "ジュカイン",
+"src": "pokeapi"
+},
+"Torchic": {
+"ja": "アチャモ",
+"src": "pokeapi"
+},
+"Combusken": {
+"ja": "ワカシャモ",
+"src": "pokeapi"
+},
+"Blaziken": {
+"ja": "バシャーモ",
+"src": "pokeapi"
+},
+"Mudkip": {
+"ja": "ミズゴロウ",
+"src": "pokeapi"
+},
+"Marshtomp": {
+"ja": "ヌマクロー",
+"src": "pokeapi"
+},
+"Swampert": {
+"ja": "ラグラージ",
+"src": "pokeapi"
+},
+"Poochyena": {
+"ja": "ポチエナ",
+"src": "pokeapi"
+},
+"Mightyena": {
+"ja": "グラエナ",
+"src": "pokeapi"
+},
+"Zigzagoon": {
+"ja": "ジグザグマ",
+"src": "pokeapi"
+},
+"Linoone": {
+"ja": "マッスグマ",
+"src": "pokeapi"
+},
+"Wurmple": {
+"ja": "ケムッソ",
+"src": "pokeapi"
+},
+"Silcoon": {
+"ja": "カラサリス",
+"src": "pokeapi"
+},
+"Beautifly": {
+"ja": "アゲハント",
+"src": "pokeapi"
+},
+"Cascoon": {
+"ja": "マユルド",
+"src": "pokeapi"
+},
+"Dustox": {
+"ja": "ドクケイル",
+"src": "pokeapi"
+},
+"Lotad": {
+"ja": "ハスボー",
+"src": "pokeapi"
+},
+"Lombre": {
+"ja": "ハスブレロ",
+"src": "pokeapi"
+},
+"Ludicolo": {
+"ja": "ルンパッパ",
+"src": "pokeapi"
+},
+"Seedot": {
+"ja": "タネボー",
+"src": "pokeapi"
+},
+"Nuzleaf": {
+"ja": "コノハナ",
+"src": "pokeapi"
+},
+"Shiftry": {
+"ja": "ダーテング",
+"src": "pokeapi"
+},
+"Nincada": {
+"ja": "ツチニン",
+"src": "pokeapi"
+},
+"Ninjask": {
+"ja": "テッカニン",
+"src": "pokeapi"
+},
+"Shedinja": {
+"ja": "ヌケニン",
+"src": "pokeapi"
+},
+"Taillow": {
+"ja": "スバメ",
+"src": "pokeapi"
+},
+"Swellow": {
+"ja": "オオスバメ",
+"src": "pokeapi"
+},
+"Shroomish": {
+"ja": "キノココ",
+"src": "pokeapi"
+},
+"Breloom": {
+"ja": "キノガッサ",
+"src": "pokeapi"
+},
+"Spinda": {
+"ja": "パッチール",
+"src": "pokeapi"
+},
+"Wingull": {
+"ja": "キャモメ",
+"src": "pokeapi"
+},
+"Pelipper": {
+"ja": "ペリッパー",
+"src": "pokeapi"
+},
+"Surskit": {
+"ja": "アメタマ",
+"src": "pokeapi"
+},
+"Masquerain": {
+"ja": "アメモース",
+"src": "pokeapi"
+},
+"Wailmer": {
+"ja": "ホエルコ",
+"src": "pokeapi"
+},
+"Wailord": {
+"ja": "ホエルオー",
+"src": "pokeapi"
+},
+"Skitty": {
+"ja": "エネコ",
+"src": "pokeapi"
+},
+"Delcatty": {
+"ja": "エネコロロ",
+"src": "pokeapi"
+},
+"Kecleon": {
+"ja": "カクレオン",
+"src": "pokeapi"
+},
+"Baltoy": {
+"ja": "ヤジロン",
+"src": "pokeapi"
+},
+"Claydol": {
+"ja": "ネンドール",
+"src": "pokeapi"
+},
+"Nosepass": {
+"ja": "ノズパス",
+"src": "pokeapi"
+},
+"Torkoal": {
+"ja": "コータス",
+"src": "pokeapi"
+},
+"Sableye": {
+"ja": "ヤミラミ",
+"src": "pokeapi"
+},
+"Barboach": {
+"ja": "ドジョッチ",
+"src": "pokeapi"
+},
+"Whiscash": {
+"ja": "ナマズン",
+"src": "pokeapi"
+},
+"Luvdisc": {
+"ja": "ラブカス",
+"src": "pokeapi"
+},
+"Corphish": {
+"ja": "ヘイガニ",
+"src": "pokeapi"
+},
+"Crawdaunt": {
+"ja": "シザリガー",
+"src": "pokeapi"
+},
+"Feebas": {
+"ja": "ヒンバス",
+"src": "pokeapi"
+},
+"Milotic": {
+"ja": "ミロカロス",
+"src": "pokeapi"
+},
+"Carvanha": {
+"ja": "キバニア",
+"src": "pokeapi"
+},
+"Sharpedo": {
+"ja": "サメハダー",
+"src": "pokeapi"
+},
+"Trapinch": {
+"ja": "ナックラー",
+"src": "pokeapi"
+},
+"Vibrava": {
+"ja": "ビブラーバ",
+"src": "pokeapi"
+},
+"Flygon": {
+"ja": "フライゴン",
+"src": "pokeapi"
+},
+"Makuhita": {
+"ja": "マクノシタ",
+"src": "pokeapi"
+},
+"Hariyama": {
+"ja": "ハリテヤマ",
+"src": "pokeapi"
+},
+"Electrike": {
+"ja": "ラクライ",
+"src": "pokeapi"
+},
+"Manectric": {
+"ja": "ライボルト",
+"src": "pokeapi"
+},
+"Numel": {
+"ja": "ドンメル",
+"src": "pokeapi"
+},
+"Camerupt": {
+"ja": "バクーダ",
+"src": "pokeapi"
+},
+"Spheal": {
+"ja": "タマザラシ",
+"src": "pokeapi"
+},
+"Sealeo": {
+"ja": "トドグラー",
+"src": "pokeapi"
+},
+"Walrein": {
+"ja": "トドゼルガ",
+"src": "pokeapi"
+},
+"Cacturne": {
+"ja": "ノクタス",
+"src": "pokeapi"
+},
+"Snorunt": {
+"ja": "ユキワラシ",
+"src": "pokeapi"
+},
+"Glalie": {
+"ja": "オニゴーリ",
+"src": "pokeapi"
+},
+"Lunatone": {
+"ja": "ルナトーン",
+"src": "pokeapi"
+},
+"Solrock": {
+"ja": "ソルロック",
+"src": "pokeapi"
+},
+"Azurill": {
+"ja": "ルリリ",
+"src": "pokeapi"
+},
+"Spoink": {
+"ja": "バネブー",
+"src": "pokeapi"
+},
+"Grumpig": {
+"ja": "ブーピッグ",
+"src": "pokeapi"
+},
+"Plusle": {
+"ja": "プラスル",
+"src": "pokeapi"
+},
+"Minun": {
+"ja": "マイナン",
+"src": "pokeapi"
+},
+"Mawile": {
+"ja": "クチート",
+"src": "pokeapi"
+},
+"Meditite": {
+"ja": "アサナン",
+"src": "pokeapi"
+},
+"Medicham": {
+"ja": "チャーレム",
+"src": "pokeapi"
+},
+"Swablu": {
+"ja": "チルット",
+"src": "pokeapi"
+},
+"Altaria": {
+"ja": "チルタリス",
+"src": "pokeapi"
+},
+"Wynaut": {
+"ja": "ソーナノ",
+"src": "pokeapi"
+},
+"Duskull": {
+"ja": "ヨマワル",
+"src": "pokeapi"
+},
+"Dusclops": {
+"ja": "サマヨール",
+"src": "pokeapi"
+},
+"Roselia": {
+"ja": "ロゼリア",
+"src": "pokeapi"
+},
+"Slakoth": {
+"ja": "ナマケロ",
+"src": "pokeapi"
+},
+"Vigoroth": {
+"ja": "ヤルキモノ",
+"src": "pokeapi"
+},
+"Slaking": {
+"ja": "ケッキング",
+"src": "pokeapi"
+},
+"Gulpin": {
+"ja": "ゴクリン",
+"src": "pokeapi"
+},
+"Swalot": {
+"ja": "マルノーム",
+"src": "pokeapi"
+},
+"Tropius": {
+"ja": "トロピウス",
+"src": "pokeapi"
+},
+"Whismur": {
+"ja": "ゴニョニョ",
+"src": "pokeapi"
+},
+"Loudred": {
+"ja": "ドゴーム",
+"src": "pokeapi"
+},
+"Exploud": {
+"ja": "バクオング",
+"src": "pokeapi"
+},
+"Clamperl": {
+"ja": "パールル",
+"src": "pokeapi"
+},
+"Huntail": {
+"ja": "ハンテール",
+"src": "pokeapi"
+},
+"Gorebyss": {
+"ja": "サクラビス",
+"src": "pokeapi"
+},
+"Absol": {
+"ja": "アブソル",
+"src": "pokeapi"
+},
+"Shuppet": {
+"ja": "カゲボウズ",
+"src": "pokeapi"
+},
+"Banette": {
+"ja": "ジュペッタ",
+"src": "pokeapi"
+},
+"Seviper": {
+"ja": "ハブネーク",
+"src": "pokeapi"
+},
+"Zangoose": {
+"ja": "ザングース",
+"src": "pokeapi"
+},
+"Relicanth": {
+"ja": "ジーランス",
+"src": "pokeapi"
+},
+"Aron": {
+"ja": "ココドラ",
+"src": "pokeapi"
+},
+"Lairon": {
+"ja": "コドラ",
+"src": "pokeapi"
+},
+"Aggron": {
+"ja": "ボスゴドラ",
+"src": "pokeapi"
+},
+"Castform": {
+"ja": "ポワルン",
+"src": "pokeapi"
+},
+"Volbeat": {
+"ja": "バルビート",
+"src": "pokeapi"
+},
+"Illumise": {
+"ja": "イルミーゼ",
+"src": "pokeapi"
+},
+"Lileep": {
+"ja": "リリーラ",
+"src": "pokeapi"
+},
+"Cradily": {
+"ja": "ユレイドル",
+"src": "pokeapi"
+},
+"Anorith": {
+"ja": "アノプス",
+"src": "pokeapi"
+},
+"Armaldo": {
+"ja": "アーマルド",
+"src": "pokeapi"
+},
+"Ralts": {
+"ja": "ラルトス",
+"src": "pokeapi"
+},
+"Kirlia": {
+"ja": "キルリア",
+"src": "pokeapi"
+},
+"Gardevoir": {
+"ja": "サーナイト",
+"src": "pokeapi"
+},
+"Bagon": {
+"ja": "タツベイ",
+"src": "pokeapi"
+},
+"Shelgon": {
+"ja": "コモルー",
+"src": "pokeapi"
+},
+"Salamence": {
+"ja": "ボーマンダ",
+"src": "pokeapi"
+},
+"Beldum": {
+"ja": "ダンバル",
+"src": "pokeapi"
+},
+"Metang": {
+"ja": "メタング",
+"src": "pokeapi"
+},
+"Metagross": {
+"ja": "メタグロス",
+"src": "pokeapi"
+},
+"Regirock": {
+"ja": "レジロック",
+"src": "pokeapi"
+},
+"Regice": {
+"ja": "レジアイス",
+"src": "pokeapi"
+},
+"Registeel": {
+"ja": "レジスチル",
+"src": "pokeapi"
+},
+"Kyogre": {
+"ja": "カイオーガ",
+"src": "pokeapi"
+},
+"Groudon": {
+"ja": "グラードン",
+"src": "pokeapi"
+},
+"Rayquaza": {
+"ja": "レックウザ",
+"src": "pokeapi"
+},
+"Latias": {
+"ja": "ラティアス",
+"src": "pokeapi"
+},
+"Latios": {
+"ja": "ラティオス",
+"src": "pokeapi"
+},
+"Jirachi": {
+"ja": "ジラーチ",
+"src": "pokeapi"
+},
+"Deoxys": {
+"ja": "デオキシス",
+"src": "pokeapi"
+},
+"Chimecho": {
+"ja": "チリーン",
+"src": "pokeapi"
+},
+"Unown !": {
+"ja": "アンノーン",
+"src": "pokeapi"
+},
+"Unown ?": {
+"ja": "アンノーン",
+"src": "pokeapi"
+},
+"Turtwig": {
+"ja": "ナエトル",
+"src": "pokeapi"
+},
+"Grotle": {
+"ja": "ハヤシガメ",
+"src": "pokeapi"
+},
+"Torterra": {
+"ja": "ドダイトス",
+"src": "pokeapi"
+},
+"Chimchar": {
+"ja": "ヒコザル",
+"src": "pokeapi"
+},
+"Monferno": {
+"ja": "モウカザル",
+"src": "pokeapi"
+},
+"Infernape": {
+"ja": "ゴウカザル",
+"src": "pokeapi"
+},
+"Piplup": {
+"ja": "ポッチャマ",
+"src": "pokeapi"
+},
+"Prinplup": {
+"ja": "ポッタイシ",
+"src": "pokeapi"
+},
+"Empoleon": {
+"ja": "エンペルト",
+"src": "pokeapi"
+},
+"Starly": {
+"ja": "ムックル",
+"src": "pokeapi"
+},
+"Staravia": {
+"ja": "ムクバード",
+"src": "pokeapi"
+},
+"Staraptor": {
+"ja": "ムクホーク",
+"src": "pokeapi"
+},
+"Bidoof": {
+"ja": "ビッパ",
+"src": "pokeapi"
+},
+"Bibarel": {
+"ja": "ビーダル",
+"src": "pokeapi"
+},
+"Kricketot": {
+"ja": "コロボーシ",
+"src": "pokeapi"
+},
+"Kricketune": {
+"ja": "コロトック",
+"src": "pokeapi"
+},
+"Shinx": {
+"ja": "コリンク",
+"src": "pokeapi"
+},
+"Luxio": {
+"ja": "ルクシオ",
+"src": "pokeapi"
+},
+"Luxray": {
+"ja": "レントラー",
+"src": "pokeapi"
+},
+"Budew": {
+"ja": "スボミー",
+"src": "pokeapi"
+},
+"Roserade": {
+"ja": "ロズレイド",
+"src": "pokeapi"
+},
+"Cranidos": {
+"ja": "ズガイドス",
+"src": "pokeapi"
+},
+"Rampardos": {
+"ja": "ラムパルド",
+"src": "pokeapi"
+},
+"Shieldon": {
+"ja": "タテトプス",
+"src": "pokeapi"
+},
+"Bastiodon": {
+"ja": "トリデプス",
+"src": "pokeapi"
+},
+"Burmy": {
+"ja": "ミノムッチ",
+"src": "pokeapi"
+},
+"Wormadam": {
+"ja": "ミノマダム",
+"src": "pokeapi"
+},
+"Mothim": {
+"ja": "ガーメイル",
+"src": "pokeapi"
+},
+"Combee": {
+"ja": "ミツハニー",
+"src": "pokeapi"
+},
+"Vespiquen": {
+"ja": "ビークイン",
+"src": "pokeapi"
+},
+"Pachirisu": {
+"ja": "パチリス",
+"src": "pokeapi"
+},
+"Buizel": {
+"ja": "ブイゼル",
+"src": "pokeapi"
+},
+"Floatzel": {
+"ja": "フローゼル",
+"src": "pokeapi"
+},
+"Cherubi": {
+"ja": "チェリンボ",
+"src": "pokeapi"
+},
+"Cherrim": {
+"ja": "チェリム",
+"src": "pokeapi"
+},
+"Shellos": {
+"ja": "カラナクシ",
+"src": "pokeapi"
+},
+"Gastrodon": {
+"ja": "トリトドン",
+"src": "pokeapi"
+},
+"Ambipom": {
+"ja": "エテボース",
+"src": "pokeapi"
+},
+"Drifloon": {
+"ja": "フワンテ",
+"src": "pokeapi"
+},
+"Drifblim": {
+"ja": "フワライド",
+"src": "pokeapi"
+},
+"Buneary": {
+"ja": "ミミロル",
+"src": "pokeapi"
+},
+"Lopunny": {
+"ja": "ミミロップ",
+"src": "pokeapi"
+},
+"Mismagius": {
+"ja": "ムウマージ",
+"src": "pokeapi"
+},
+"Honchkrow": {
+"ja": "ドンカラス",
+"src": "pokeapi"
+},
+"Glameow": {
+"ja": "ニャルマー",
+"src": "pokeapi"
+},
+"Purugly": {
+"ja": "ブニャット",
+"src": "pokeapi"
+},
+"Chingling": {
+"ja": "リーシャン",
+"src": "pokeapi"
+},
+"Stunky": {
+"ja": "スカンプー",
+"src": "pokeapi"
+},
+"Skuntank": {
+"ja": "スカタンク",
+"src": "pokeapi"
+},
+"Bronzor": {
+"ja": "ドーミラー",
+"src": "pokeapi"
+},
+"Bronzong": {
+"ja": "ドータクン",
+"src": "pokeapi"
+},
+"Bonsly": {
+"ja": "ウソハチ",
+"src": "pokeapi"
+},
+"Mime Jr.": {
+"ja": "マネネ",
+"src": "pokeapi"
+},
+"Happiny": {
+"ja": "ピンプク",
+"src": "pokeapi"
+},
+"Chatot": {
+"ja": "ペラップ",
+"src": "pokeapi"
+},
+"Spiritomb": {
+"ja": "ミカルゲ",
+"src": "pokeapi"
+},
+"Gible": {
+"ja": "フカマル",
+"src": "pokeapi"
+},
+"Gabite": {
+"ja": "ガバイト",
+"src": "pokeapi"
+},
+"Garchomp": {
+"ja": "ガブリアス",
+"src": "pokeapi"
+},
+"Munchlax": {
+"ja": "ゴンベ",
+"src": "pokeapi"
+},
+"Riolu": {
+"ja": "リオル",
+"src": "pokeapi"
+},
+"Lucario": {
+"ja": "ルカリオ",
+"src": "pokeapi"
+},
+"Hippopotas": {
+"ja": "ヒポポタス",
+"src": "pokeapi"
+},
+"Hippowdon": {
+"ja": "カバルドン",
+"src": "pokeapi"
+},
+"Skorupi": {
+"ja": "スコルピ",
+"src": "pokeapi"
+},
+"Drapion": {
+"ja": "ドラピオン",
+"src": "pokeapi"
+},
+"Croagunk": {
+"ja": "グレッグル",
+"src": "pokeapi"
+},
+"Toxicroak": {
+"ja": "ドクロッグ",
+"src": "pokeapi"
+},
+"Carnivine": {
+"ja": "マスキッパ",
+"src": "pokeapi"
+},
+"Finneon": {
+"ja": "ケイコウオ",
+"src": "pokeapi"
+},
+"Lumineon": {
+"ja": "ネオラント",
+"src": "pokeapi"
+},
+"Mantyke": {
+"ja": "タマンタ",
+"src": "pokeapi"
+},
+"Snover": {
+"ja": "ユキカブリ",
+"src": "pokeapi"
+},
+"Abomasnow": {
+"ja": "ユキノオー",
+"src": "pokeapi"
+},
+"Weavile": {
+"ja": "マニューラ",
+"src": "pokeapi"
+},
+"Magnezone": {
+"ja": "ジバコイル",
+"src": "pokeapi"
+},
+"Lickilicky": {
+"ja": "ベロベルト",
+"src": "pokeapi"
+},
+"Rhyperior": {
+"ja": "ドサイドン",
+"src": "pokeapi"
+},
+"Tangrowth": {
+"ja": "モジャンボ",
+"src": "pokeapi"
+},
+"Electivire": {
+"ja": "エレキブル",
+"src": "pokeapi"
+},
+"Magmortar": {
+"ja": "ブーバーン",
+"src": "pokeapi"
+},
+"Togekiss": {
+"ja": "トゲキッス",
+"src": "pokeapi"
+},
+"Yanmega": {
+"ja": "メガヤンマ",
+"src": "pokeapi"
+},
+"Leafeon": {
+"ja": "リーフィア",
+"src": "pokeapi"
+},
+"Glaceon": {
+"ja": "グレイシア",
+"src": "pokeapi"
+},
+"Gliscor": {
+"ja": "グライオン",
+"src": "pokeapi"
+},
+"Mamoswine": {
+"ja": "マンムー",
+"src": "pokeapi"
+},
+"Porygon-Z": {
+"ja": "ポリゴンZ",
+"src": "pokeapi"
+},
+"Gallade": {
+"ja": "エルレイド",
+"src": "pokeapi"
+},
+"Probopass": {
+"ja": "ダイノーズ",
+"src": "pokeapi"
+},
+"Dusknoir": {
+"ja": "ヨノワール",
+"src": "pokeapi"
+},
+"Froslass": {
+"ja": "ユキメノコ",
+"src": "pokeapi"
+},
+"Rotom": {
+"ja": "ロトム",
+"src": "pokeapi"
+},
+"Uxie": {
+"ja": "ユクシー",
+"src": "pokeapi"
+},
+"Mesprit": {
+"ja": "エムリット",
+"src": "pokeapi"
+},
+"Azelf": {
+"ja": "アグノム",
+"src": "pokeapi"
+},
+"Dialga": {
+"ja": "ディアルガ",
+"src": "pokeapi"
+},
+"Palkia": {
+"ja": "パルキア",
+"src": "pokeapi"
+},
+"Heatran": {
+"ja": "ヒードラン",
+"src": "pokeapi"
+},
+"Regigigas": {
+"ja": "レジギガス",
+"src": "pokeapi"
+},
+"Giratina": {
+"ja": "ギラティナ",
+"src": "pokeapi"
+},
+"Cresselia": {
+"ja": "クレセリア",
+"src": "pokeapi"
+},
+"Phione": {
+"ja": "フィオネ",
+"src": "pokeapi"
+},
+"Manaphy": {
+"ja": "マナフィ",
+"src": "pokeapi"
+},
+"Darkrai": {
+"ja": "ダークライ",
+"src": "pokeapi"
+},
+"Shaymin": {
+"ja": "シェイミ",
+"src": "pokeapi"
+},
+"Arceus": {
+"ja": "アルセウス",
+"src": "pokeapi"
+},
+"Victini": {
+"ja": "ビクティニ",
+"src": "pokeapi"
+},
+"Snivy": {
+"ja": "ツタージャ",
+"src": "pokeapi"
+},
+"Servine": {
+"ja": "ジャノビー",
+"src": "pokeapi"
+},
+"Serperior": {
+"ja": "ジャローダ",
+"src": "pokeapi"
+},
+"Tepig": {
+"ja": "ポカブ",
+"src": "pokeapi"
+},
+"Pignite": {
+"ja": "チャオブー",
+"src": "pokeapi"
+},
+"Emboar": {
+"ja": "エンブオー",
+"src": "pokeapi"
+},
+"Oshawott": {
+"ja": "ミジュマル",
+"src": "pokeapi"
+},
+"Dewott": {
+"ja": "フタチマル",
+"src": "pokeapi"
+},
+"Samurott": {
+"ja": "ダイケンキ",
+"src": "pokeapi"
+},
+"Patrat": {
+"ja": "ミネズミ",
+"src": "pokeapi"
+},
+"Watchog": {
+"ja": "ミルホッグ",
+"src": "pokeapi"
+},
+"Lillipup": {
+"ja": "ヨーテリー",
+"src": "pokeapi"
+},
+"Herdier": {
+"ja": "ハーデリア",
+"src": "pokeapi"
+},
+"Stoutland": {
+"ja": "ムーランド",
+"src": "pokeapi"
+},
+"Purrloin": {
+"ja": "チョロネコ",
+"src": "pokeapi"
+},
+"Liepard": {
+"ja": "レパルダス",
+"src": "pokeapi"
+},
+"Pansage": {
+"ja": "ヤナップ",
+"src": "pokeapi"
+},
+"Simisage": {
+"ja": "ヤナッキー",
+"src": "pokeapi"
+},
+"Pansear": {
+"ja": "バオップ",
+"src": "pokeapi"
+},
+"Simisear": {
+"ja": "バオッキー",
+"src": "pokeapi"
+},
+"Panpour": {
+"ja": "ヒヤップ",
+"src": "pokeapi"
+},
+"Simipour": {
+"ja": "ヒヤッキー",
+"src": "pokeapi"
+},
+"Munna": {
+"ja": "ムンナ",
+"src": "pokeapi"
+},
+"Musharna": {
+"ja": "ムシャーナ",
+"src": "pokeapi"
+},
+"Pidove": {
+"ja": "マメパト",
+"src": "pokeapi"
+},
+"Tranquill": {
+"ja": "ハトーボー",
+"src": "pokeapi"
+},
+"Unfezant": {
+"ja": "ケンホロウ",
+"src": "pokeapi"
+},
+"Blitzle": {
+"ja": "シママ",
+"src": "pokeapi"
+},
+"Zebstrika": {
+"ja": "ゼブライカ",
+"src": "pokeapi"
+},
+"Roggenrola": {
+"ja": "ダンゴロ",
+"src": "pokeapi"
+},
+"Boldore": {
+"ja": "ガントル",
+"src": "pokeapi"
+},
+"Gigalith": {
+"ja": "ギガイアス",
+"src": "pokeapi"
+},
+"Woobat": {
+"ja": "コロモリ",
+"src": "pokeapi"
+},
+"Swoobat": {
+"ja": "ココロモリ",
+"src": "pokeapi"
+},
+"Drilbur": {
+"ja": "モグリュー",
+"src": "pokeapi"
+},
+"Excadrill": {
+"ja": "ドリュウズ",
+"src": "pokeapi"
+},
+"Audino": {
+"ja": "タブンネ",
+"src": "pokeapi"
+},
+"Timburr": {
+"ja": "ドッコラー",
+"src": "pokeapi"
+},
+"Gurdurr": {
+"ja": "ドテッコツ",
+"src": "pokeapi"
+},
+"Conkeldurr": {
+"ja": "ローブシン",
+"src": "pokeapi"
+},
+"Tympole": {
+"ja": "オタマロ",
+"src": "pokeapi"
+},
+"Palpitoad": {
+"ja": "ガマガル",
+"src": "pokeapi"
+},
+"Seismitoad": {
+"ja": "ガマゲロゲ",
+"src": "pokeapi"
+},
+"Throh": {
+"ja": "ナゲキ",
+"src": "pokeapi"
+},
+"Sawk": {
+"ja": "ダゲキ",
+"src": "pokeapi"
+},
+"Sewaddle": {
+"ja": "クルミル",
+"src": "pokeapi"
+},
+"Swadloon": {
+"ja": "クルマユ",
+"src": "pokeapi"
+},
+"Leavanny": {
+"ja": "ハハコモリ",
+"src": "pokeapi"
+},
+"Venipede": {
+"ja": "フシデ",
+"src": "pokeapi"
+},
+"Whirlipede": {
+"ja": "ホイーガ",
+"src": "pokeapi"
+},
+"Scolipede": {
+"ja": "ペンドラー",
+"src": "pokeapi"
+},
+"Cottonee": {
+"ja": "モンメン",
+"src": "pokeapi"
+},
+"Whimsicott": {
+"ja": "エルフーン",
+"src": "pokeapi"
+},
+"Petilil": {
+"ja": "チュリネ",
+"src": "pokeapi"
+},
+"Lilligant": {
+"ja": "ドレディア",
+"src": "pokeapi"
+},
+"Basculin": {
+"ja": "バスラオ",
+"src": "pokeapi"
+},
+"Sandile": {
+"ja": "メグロコ",
+"src": "pokeapi"
+},
+"Krokorok": {
+"ja": "ワルビル",
+"src": "pokeapi"
+},
+"Krookodile": {
+"ja": "ワルビアル",
+"src": "pokeapi"
+},
+"Darumaka": {
+"ja": "ダルマッカ",
+"src": "pokeapi"
+},
+"Darmanitan": {
+"ja": "ヒヒダルマ",
+"src": "pokeapi"
+},
+"Maractus": {
+"ja": "マラカッチ",
+"src": "pokeapi"
+},
+"Dwebble": {
+"ja": "イシズマイ",
+"src": "pokeapi"
+},
+"Crustle": {
+"ja": "イワパレス",
+"src": "pokeapi"
+},
+"Scraggy": {
+"ja": "ズルッグ",
+"src": "pokeapi"
+},
+"Scrafty": {
+"ja": "ズルズキン",
+"src": "pokeapi"
+},
+"Sigilyph": {
+"ja": "シンボラー",
+"src": "pokeapi"
+},
+"Yamask": {
+"ja": "デスマス",
+"src": "pokeapi"
+},
+"Cofagrigus": {
+"ja": "デスカーン",
+"src": "pokeapi"
+},
+"Tirtouga": {
+"ja": "プロトーガ",
+"src": "pokeapi"
+},
+"Carracosta": {
+"ja": "アバゴーラ",
+"src": "pokeapi"
+},
+"Archen": {
+"ja": "アーケン",
+"src": "pokeapi"
+},
+"Archeops": {
+"ja": "アーケオス",
+"src": "pokeapi"
+},
+"Trubbish": {
+"ja": "ヤブクロン",
+"src": "pokeapi"
+},
+"Garbodor": {
+"ja": "ダストダス",
+"src": "pokeapi"
+},
+"Zorua": {
+"ja": "ゾロア",
+"src": "pokeapi"
+},
+"Zoroark": {
+"ja": "ゾロアーク",
+"src": "pokeapi"
+},
+"Minccino": {
+"ja": "チラーミィ",
+"src": "pokeapi"
+},
+"Cinccino": {
+"ja": "チラチーノ",
+"src": "pokeapi"
+},
+"Gothita": {
+"ja": "ゴチム",
+"src": "pokeapi"
+},
+"Gothorita": {
+"ja": "ゴチミル",
+"src": "pokeapi"
+},
+"Gothitelle": {
+"ja": "ゴチルゼル",
+"src": "pokeapi"
+},
+"Solosis": {
+"ja": "ユニラン",
+"src": "pokeapi"
+},
+"Duosion": {
+"ja": "ダブラン",
+"src": "pokeapi"
+},
+"Reuniclus": {
+"ja": "ランクルス",
+"src": "pokeapi"
+},
+"Ducklett": {
+"ja": "コアルヒー",
+"src": "pokeapi"
+},
+"Swanna": {
+"ja": "スワンナ",
+"src": "pokeapi"
+},
+"Vanillite": {
+"ja": "バニプッチ",
+"src": "pokeapi"
+},
+"Vanillish": {
+"ja": "バニリッチ",
+"src": "pokeapi"
+},
+"Vanilluxe": {
+"ja": "バイバニラ",
+"src": "pokeapi"
+},
+"Deerling": {
+"ja": "シキジカ",
+"src": "pokeapi"
+},
+"Sawsbuck": {
+"ja": "メブキジカ",
+"src": "pokeapi"
+},
+"Emolga": {
+"ja": "エモンガ",
+"src": "pokeapi"
+},
+"Karrablast": {
+"ja": "カブルモ",
+"src": "pokeapi"
+},
+"Escavalier": {
+"ja": "シュバルゴ",
+"src": "pokeapi"
+},
+"Foongus": {
+"ja": "タマゲタケ",
+"src": "pokeapi"
+},
+"Amoonguss": {
+"ja": "モロバレル",
+"src": "pokeapi"
+},
+"Frillish": {
+"ja": "プルリル",
+"src": "pokeapi"
+},
+"Jellicent": {
+"ja": "ブルンゲル",
+"src": "pokeapi"
+},
+"Alomomola": {
+"ja": "ママンボウ",
+"src": "pokeapi"
+},
+"Joltik": {
+"ja": "バチュル",
+"src": "pokeapi"
+},
+"Galvantula": {
+"ja": "デンチュラ",
+"src": "pokeapi"
+},
+"Ferroseed": {
+"ja": "テッシード",
+"src": "pokeapi"
+},
+"Ferrothorn": {
+"ja": "ナットレイ",
+"src": "pokeapi"
+},
+"Klink": {
+"ja": "ギアル",
+"src": "pokeapi"
+},
+"Klang": {
+"ja": "ギギアル",
+"src": "pokeapi"
+},
+"Klinklang": {
+"ja": "ギギギアル",
+"src": "pokeapi"
+},
+"Tynamo": {
+"ja": "シビシラス",
+"src": "pokeapi"
+},
+"Eelektrik": {
+"ja": "シビビール",
+"src": "pokeapi"
+},
+"Eelektross": {
+"ja": "シビルドン",
+"src": "pokeapi"
+},
+"Elgyem": {
+"ja": "リグレー",
+"src": "pokeapi"
+},
+"Beheeyem": {
+"ja": "オーベム",
+"src": "pokeapi"
+},
+"Litwick": {
+"ja": "ヒトモシ",
+"src": "pokeapi"
+},
+"Lampent": {
+"ja": "ランプラー",
+"src": "pokeapi"
+},
+"Chandelure": {
+"ja": "シャンデラ",
+"src": "pokeapi"
+},
+"Axew": {
+"ja": "キバゴ",
+"src": "pokeapi"
+},
+"Fraxure": {
+"ja": "オノンド",
+"src": "pokeapi"
+},
+"Haxorus": {
+"ja": "オノノクス",
+"src": "pokeapi"
+},
+"Cubchoo": {
+"ja": "クマシュン",
+"src": "pokeapi"
+},
+"Beartic": {
+"ja": "ツンベアー",
+"src": "pokeapi"
+},
+"Cryogonal": {
+"ja": "フリージオ",
+"src": "pokeapi"
+},
+"Shelmet": {
+"ja": "チョボマキ",
+"src": "pokeapi"
+},
+"Accelgor": {
+"ja": "アギルダー",
+"src": "pokeapi"
+},
+"Stunfisk": {
+"ja": "マッギョ",
+"src": "pokeapi"
+},
+"Mienfoo": {
+"ja": "コジョフー",
+"src": "pokeapi"
+},
+"Mienshao": {
+"ja": "コジョンド",
+"src": "pokeapi"
+},
+"Druddigon": {
+"ja": "クリムガン",
+"src": "pokeapi"
+},
+"Golett": {
+"ja": "ゴビット",
+"src": "pokeapi"
+},
+"Golurk": {
+"ja": "ゴルーグ",
+"src": "pokeapi"
+},
+"Pawniard": {
+"ja": "コマタナ",
+"src": "pokeapi"
+},
+"Bisharp": {
+"ja": "キリキザン",
+"src": "pokeapi"
+},
+"Bouffalant": {
+"ja": "バッフロン",
+"src": "pokeapi"
+},
+"Rufflet": {
+"ja": "ワシボン",
+"src": "pokeapi"
+},
+"Braviary": {
+"ja": "ウォーグル",
+"src": "pokeapi"
+},
+"Vullaby": {
+"ja": "バルチャイ",
+"src": "pokeapi"
+},
+"Mandibuzz": {
+"ja": "バルジーナ",
+"src": "pokeapi"
+},
+"Heatmor": {
+"ja": "クイタラン",
+"src": "pokeapi"
+},
+"Durant": {
+"ja": "アイアント",
+"src": "pokeapi"
+},
+"Deino": {
+"ja": "モノズ",
+"src": "pokeapi"
+},
+"Zweilous": {
+"ja": "ジヘッド",
+"src": "pokeapi"
+},
+"Hydreigon": {
+"ja": "サザンドラ",
+"src": "pokeapi"
+},
+"Larvesta": {
+"ja": "メラルバ",
+"src": "pokeapi"
+},
+"Volcarona": {
+"ja": "ウルガモス",
+"src": "pokeapi"
+},
+"Cobalion": {
+"ja": "コバルオン",
+"src": "pokeapi"
+},
+"Terrakion": {
+"ja": "テラキオン",
+"src": "pokeapi"
+},
+"Virizion": {
+"ja": "ビリジオン",
+"src": "pokeapi"
+},
+"Tornadus": {
+"ja": "トルネロス",
+"src": "pokeapi"
+},
+"Thundurus": {
+"ja": "ボルトロス",
+"src": "pokeapi"
+},
+"Reshiram": {
+"ja": "レシラム",
+"src": "pokeapi"
+},
+"Zekrom": {
+"ja": "ゼクロム",
+"src": "pokeapi"
+},
+"Landorus": {
+"ja": "ランドロス",
+"src": "pokeapi"
+},
+"Kyurem": {
+"ja": "キュレム",
+"src": "pokeapi"
+},
+"Keldeo": {
+"ja": "ケルディオ",
+"src": "pokeapi"
+},
+"Meloetta": {
+"ja": "メロエッタ",
+"src": "pokeapi"
+},
+"Genesect": {
+"ja": "ゲノセクト",
+"src": "pokeapi"
+},
+"Chespin": {
+"ja": "ハリマロン",
+"src": "pokeapi"
+},
+"Quilladin": {
+"ja": "ハリボーグ",
+"src": "pokeapi"
+},
+"Chesnaught": {
+"ja": "ブリガロン",
+"src": "pokeapi"
+},
+"Fennekin": {
+"ja": "フォッコ",
+"src": "pokeapi"
+},
+"Braixen": {
+"ja": "テールナー",
+"src": "pokeapi"
+},
+"Delphox": {
+"ja": "マフォクシー",
+"src": "pokeapi"
+},
+"Froakie": {
+"ja": "ケロマツ",
+"src": "pokeapi"
+},
+"Frogadier": {
+"ja": "ゲコガシラ",
+"src": "pokeapi"
+},
+"Greninja": {
+"ja": "ゲッコウガ",
+"src": "pokeapi"
+},
+"Bunnelby": {
+"ja": "ホルビー",
+"src": "pokeapi"
+},
+"Diggersby": {
+"ja": "ホルード",
+"src": "pokeapi"
+},
+"Fletchling": {
+"ja": "ヤヤコマ",
+"src": "pokeapi"
+},
+"Talonflame": {
+"ja": "ファイアロー",
+"src": "pokeapi"
+},
+"Scatterbug": {
+"ja": "コフキムシ",
+"src": "pokeapi"
+},
+"Spewpa": {
+"ja": "コフーライ",
+"src": "pokeapi"
+},
+"Vivillon": {
+"ja": "ビビヨン",
+"src": "pokeapi"
+},
+"Litleo": {
+"ja": "シシコ",
+"src": "pokeapi"
+},
+"Pyroar": {
+"ja": "カエンジシ",
+"src": "pokeapi"
+},
+"Flabébé": {
+"ja": "フラベベ",
+"src": "pokeapi"
+},
+"Floette": {
+"ja": "フラエッテ",
+"src": "pokeapi"
+},
+"Florges": {
+"ja": "フラージェス",
+"src": "pokeapi"
+},
+"Skiddo": {
+"ja": "メェークル",
+"src": "pokeapi"
+},
+"Gogoat": {
+"ja": "ゴーゴート",
+"src": "pokeapi"
+},
+"Pancham": {
+"ja": "ヤンチャム",
+"src": "pokeapi"
+},
+"Pangoro": {
+"ja": "ゴロンダ",
+"src": "pokeapi"
+},
+"Furfrou": {
+"ja": "トリミアン",
+"src": "pokeapi"
+},
+"Espurr": {
+"ja": "ニャスパー",
+"src": "pokeapi"
+},
+"Meowstic": {
+"ja": "ニャオニクス",
+"src": "pokeapi"
+},
+"Honedge": {
+"ja": "ヒトツキ",
+"src": "pokeapi"
+},
+"Doublade": {
+"ja": "ニダンギル",
+"src": "pokeapi"
+},
+"Aegislash": {
+"ja": "ギルガルド",
+"src": "pokeapi"
+},
+"Spritzee": {
+"ja": "シュシュプ",
+"src": "pokeapi"
+},
+"Aromatisse": {
+"ja": "フレフワン",
+"src": "pokeapi"
+},
+"Swirlix": {
+"ja": "ペロッパフ",
+"src": "pokeapi"
+},
+"Slurpuff": {
+"ja": "ペロリーム",
+"src": "pokeapi"
+},
+"Inkay": {
+"ja": "マーイーカ",
+"src": "pokeapi"
+},
+"Malamar": {
+"ja": "カラマネロ",
+"src": "pokeapi"
+},
+"Binacle": {
+"ja": "カメテテ",
+"src": "pokeapi"
+},
+"Barbaracle": {
+"ja": "ガメノデス",
+"src": "pokeapi"
+},
+"Skrelp": {
+"ja": "クズモー",
+"src": "pokeapi"
+},
+"Dragalge": {
+"ja": "ドラミドロ",
+"src": "pokeapi"
+},
+"Clauncher": {
+"ja": "ウデッポウ",
+"src": "pokeapi"
+},
+"Clawitzer": {
+"ja": "ブロスター",
+"src": "pokeapi"
+},
+"Helioptile": {
+"ja": "エリキテル",
+"src": "pokeapi"
+},
+"Heliolisk": {
+"ja": "エレザード",
+"src": "pokeapi"
+},
+"Tyrunt": {
+"ja": "チゴラス",
+"src": "pokeapi"
+},
+"Tyrantrum": {
+"ja": "ガチゴラス",
+"src": "pokeapi"
+},
+"Amaura": {
+"ja": "アマルス",
+"src": "pokeapi"
+},
+"Aurorus": {
+"ja": "アマルルガ",
+"src": "pokeapi"
+},
+"Sylveon": {
+"ja": "ニンフィア",
+"src": "pokeapi"
+},
+"Hawlucha": {
+"ja": "ルチャブル",
+"src": "pokeapi"
+},
+"Dedenne": {
+"ja": "デデンネ",
+"src": "pokeapi"
+},
+"Carbink": {
+"ja": "メレシー",
+"src": "pokeapi"
+},
+"Goomy": {
+"ja": "ヌメラ",
+"src": "pokeapi"
+},
+"Sliggoo": {
+"ja": "ヌメイル",
+"src": "pokeapi"
+},
+"Goodra": {
+"ja": "ヌメルゴン",
+"src": "pokeapi"
+},
+"Klefki": {
+"ja": "クレッフィ",
+"src": "pokeapi"
+},
+"Phantump": {
+"ja": "ボクレー",
+"src": "pokeapi"
+},
+"Trevenant": {
+"ja": "オーロット",
+"src": "pokeapi"
+},
+"Pumpkaboo": {
+"ja": "バケッチャ",
+"src": "pokeapi"
+},
+"Gourgeist": {
+"ja": "パンプジン",
+"src": "pokeapi"
+},
+"Bergmite": {
+"ja": "カチコール",
+"src": "pokeapi"
+},
+"Avalugg": {
+"ja": "クレベース",
+"src": "pokeapi"
+},
+"Noibat": {
+"ja": "オンバット",
+"src": "pokeapi"
+},
+"Noivern": {
+"ja": "オンバーン",
+"src": "pokeapi"
+},
+"Xerneas": {
+"ja": "ゼルネアス",
+"src": "pokeapi"
+},
+"Yveltal": {
+"ja": "イベルタル",
+"src": "pokeapi"
+},
+"Zygarde": {
+"ja": "ジガルデ",
+"src": "pokeapi"
+},
+"Diancie": {
+"ja": "ディアンシー",
+"src": "pokeapi"
+},
+"Hoopa": {
+"ja": "フーパ",
+"src": "pokeapi"
+},
+"Volcanion": {
+"ja": "ボルケニオン",
+"src": "pokeapi"
+},
+"Rowlet": {
+"ja": "モクロー",
+"src": "pokeapi"
+},
+"Dartrix": {
+"ja": "フクスロー",
+"src": "pokeapi"
+},
+"Decidueye": {
+"ja": "ジュナイパー",
+"src": "pokeapi"
+},
+"Litten": {
+"ja": "ニャビー",
+"src": "pokeapi"
+},
+"Torracat": {
+"ja": "ニャヒート",
+"src": "pokeapi"
+},
+"Incineroar": {
+"ja": "ガオガエン",
+"src": "pokeapi"
+},
+"Popplio": {
+"ja": "アシマリ",
+"src": "pokeapi"
+},
+"Brionne": {
+"ja": "オシャマリ",
+"src": "pokeapi"
+},
+"Primarina": {
+"ja": "アシレーヌ",
+"src": "pokeapi"
+},
+"Pikipek": {
+"ja": "ツツケラ",
+"src": "pokeapi"
+},
+"Trumbeak": {
+"ja": "ケララッパ",
+"src": "pokeapi"
+},
+"Toucannon": {
+"ja": "ドデカバシ",
+"src": "pokeapi"
+},
+"Yungoos": {
+"ja": "ヤングース",
+"src": "pokeapi"
+},
+"Gumshoos": {
+"ja": "デカグース",
+"src": "pokeapi"
+},
+"Grubbin": {
+"ja": "アゴジムシ",
+"src": "pokeapi"
+},
+"Charjabug": {
+"ja": "デンヂムシ",
+"src": "pokeapi"
+},
+"Vikavolt": {
+"ja": "クワガノン",
+"src": "pokeapi"
+},
+"Crabrawler": {
+"ja": "マケンカニ",
+"src": "pokeapi"
+},
+"Oricorio": {
+"ja": "オドリドリ",
+"src": "pokeapi"
+},
+"Cutiefly": {
+"ja": "アブリー",
+"src": "pokeapi"
+},
+"Ribombee": {
+"ja": "アブリボン",
+"src": "pokeapi"
+},
+"Rockruff": {
+"ja": "イワンコ",
+"src": "pokeapi"
+},
+"Lycanroc": {
+"ja": "ルガルガン",
+"src": "pokeapi"
+},
+"Wishiwashi": {
+"ja": "ヨワシ",
+"src": "pokeapi"
+},
+"Mareanie": {
+"ja": "ヒドイデ",
+"src": "pokeapi"
+},
+"Toxapex": {
+"ja": "ドヒドイデ",
+"src": "pokeapi"
+},
+"Mudbray": {
+"ja": "ドロバンコ",
+"src": "pokeapi"
+},
+"Mudsdale": {
+"ja": "バンバドロ",
+"src": "pokeapi"
+},
+"Dewpider": {
+"ja": "シズクモ",
+"src": "pokeapi"
+},
+"Araquanid": {
+"ja": "オニシズクモ",
+"src": "pokeapi"
+},
+"Fomantis": {
+"ja": "カリキリ",
+"src": "pokeapi"
+},
+"Lurantis": {
+"ja": "ラランテス",
+"src": "pokeapi"
+},
+"Morelull": {
+"ja": "ネマシュ",
+"src": "pokeapi"
+},
+"Shiinotic": {
+"ja": "マシェード",
+"src": "pokeapi"
+},
+"Salandit": {
+"ja": "ヤトウモリ",
+"src": "pokeapi"
+},
+"Salazzle": {
+"ja": "エンニュート",
+"src": "pokeapi"
+},
+"Stufful": {
+"ja": "ヌイコグマ",
+"src": "pokeapi"
+},
+"Bewear": {
+"ja": "キテルグマ",
+"src": "pokeapi"
+},
+"Bounsweet": {
+"ja": "アマカジ",
+"src": "pokeapi"
+},
+"Steenee": {
+"ja": "アママイコ",
+"src": "pokeapi"
+},
+"Tsareena": {
+"ja": "アマージョ",
+"src": "pokeapi"
+},
+"Comfey": {
+"ja": "キュワワー",
+"src": "pokeapi"
+},
+"Oranguru": {
+"ja": "ヤレユータン",
+"src": "pokeapi"
+},
+"Passimian": {
+"ja": "ナゲツケサル",
+"src": "pokeapi"
+},
+"Wimpod": {
+"ja": "コソクムシ",
+"src": "pokeapi"
+},
+"Golisopod": {
+"ja": "グソクムシャ",
+"src": "pokeapi"
+},
+"Sandygast": {
+"ja": "スナバァ",
+"src": "pokeapi"
+},
+"Palossand": {
+"ja": "シロデスナ",
+"src": "pokeapi"
+},
+"Pyukumuku": {
+"ja": "ナマコブシ",
+"src": "pokeapi"
+},
+"Type: Null": {
+"ja": "タイプ:ヌル",
+"src": "pokeapi"
+},
+"Silvally": {
+"ja": "シルバディ",
+"src": "pokeapi"
+},
+"Minior": {
+"ja": "メテノ",
+"src": "pokeapi"
+},
+"Komala": {
+"ja": "ネッコアラ",
+"src": "pokeapi"
+},
+"Turtonator": {
+"ja": "バクガメス",
+"src": "pokeapi"
+},
+"Togedemaru": {
+"ja": "トゲデマル",
+"src": "pokeapi"
+},
+"Mimikyu": {
+"ja": "ミミッキュ",
+"src": "pokeapi"
+},
+"Bruxish": {
+"ja": "ハギギシリ",
+"src": "pokeapi"
+},
+"Drampa": {
+"ja": "ジジーロン",
+"src": "pokeapi"
+},
+"Dhelmise": {
+"ja": "ダダリン",
+"src": "pokeapi"
+},
+"Jangmo-o": {
+"ja": "ジャラコ",
+"src": "pokeapi"
+},
+"Hakamo-o": {
+"ja": "ジャランゴ",
+"src": "pokeapi"
+},
+"Kommo-o": {
+"ja": "ジャラランガ",
+"src": "pokeapi"
+},
+"Tapu Koko": {
+"ja": "カプ‧コケコ",
+"src": "pokeapi"
+},
+"Tapu Lele": {
+"ja": "カプ‧テテフ",
+"src": "pokeapi"
+},
+"Tapu Bulu": {
+"ja": "カプ‧ブルル",
+"src": "pokeapi"
+},
+"Tapu Fini": {
+"ja": "カプ‧レヒレ",
+"src": "pokeapi"
+},
+"Cosmog": {
+"ja": "コスモッグ",
+"src": "pokeapi"
+},
+"Cosmoem": {
+"ja": "コスモウム",
+"src": "pokeapi"
+},
+"Solgaleo": {
+"ja": "ソルガレオ",
+"src": "pokeapi"
+},
+"Lunala": {
+"ja": "ルナアーラ",
+"src": "pokeapi"
+},
+"Nihilego": {
+"ja": "ウツロイド",
+"src": "pokeapi"
+},
+"Buzzwole": {
+"ja": "マッシブーン",
+"src": "pokeapi"
+},
+"Pheromosa": {
+"ja": "フェローチェ",
+"src": "pokeapi"
+},
+"Xurkitree": {
+"ja": "デンジュモク",
+"src": "pokeapi"
+},
+"Celesteela": {
+"ja": "テッカグヤ",
+"src": "pokeapi"
+},
+"Kartana": {
+"ja": "カミツルギ",
+"src": "pokeapi"
+},
+"Guzzlord": {
+"ja": "アクジキング",
+"src": "pokeapi"
+},
+"Necrozma": {
+"ja": "ネクロズマ",
+"src": "pokeapi"
+},
+"Magearna": {
+"ja": "マギアナ",
+"src": "pokeapi"
+},
+"Marshadow": {
+"ja": "マーシャドー",
+"src": "pokeapi"
+},
+"Poipole": {
+"ja": "ベベノム",
+"src": "pokeapi"
+},
+"Naganadel": {
+"ja": "アーゴヨン",
+"src": "pokeapi"
+},
+"Stakataka": {
+"ja": "ツンデツンデ",
+"src": "pokeapi"
+},
+"Zeraora": {
+"ja": "ゼラオラ",
+"src": "pokeapi"
+},
+"Meltan": {
+"ja": "メルタン",
+"src": "pokeapi"
+},
+"Melmetal": {
+"ja": "メルメタル",
+"src": "pokeapi"
+},
+"Grookey": {
+"ja": "サルノリ",
+"src": "pokeapi"
+},
+"Thwackey": {
+"ja": "バチンキー",
+"src": "pokeapi"
+},
+"Rillaboom": {
+"ja": "ゴリランダー",
+"src": "pokeapi"
+},
+"Scorbunny": {
+"ja": "ヒバニー",
+"src": "pokeapi"
+},
+"Raboot": {
+"ja": "ラビフット",
+"src": "pokeapi"
+},
+"Cinderace": {
+"ja": "エースバーン",
+"src": "pokeapi"
+},
+"Sobble": {
+"ja": "メッソン",
+"src": "pokeapi"
+},
+"Drizzile": {
+"ja": "ジメレオン",
+"src": "pokeapi"
+},
+"Inteleon": {
+"ja": "インテレオン",
+"src": "pokeapi"
+},
+"Skwovet": {
+"ja": "ホシガリス",
+"src": "pokeapi"
+},
+"Greedent": {
+"ja": "ヨクバリス",
+"src": "pokeapi"
+},
+"Rookidee": {
+"ja": "ココガラ",
+"src": "pokeapi"
+},
+"Blipbug": {
+"ja": "サッチムシ",
+"src": "pokeapi"
+},
+"Dottler": {
+"ja": "レドームシ",
+"src": "pokeapi"
+},
+"Orbeetle": {
+"ja": "イオルブ",
+"src": "pokeapi"
+},
+"Nickit": {
+"ja": "クスネ",
+"src": "pokeapi"
+},
+"Thievul": {
+"ja": "フォクスライ",
+"src": "pokeapi"
+},
+"Gossifleur": {
+"ja": "ヒメンカ",
+"src": "pokeapi"
+},
+"Eldegoss": {
+"ja": "ワタシラガ",
+"src": "pokeapi"
+},
+"Wooloo": {
+"ja": "ウールー",
+"src": "pokeapi"
+},
+"Dubwool": {
+"ja": "バイウールー",
+"src": "pokeapi"
+},
+"Chewtle": {
+"ja": "カムカメ",
+"src": "pokeapi"
+},
+"Drednaw": {
+"ja": "カジリガメ",
+"src": "pokeapi"
+},
+"Yamper": {
+"ja": "ワンパチ",
+"src": "pokeapi"
+},
+"Boltund": {
+"ja": "パルスワン",
+"src": "pokeapi"
+},
+"Rolycoly": {
+"ja": "タンドン",
+"src": "pokeapi"
+},
+"Carkol": {
+"ja": "トロッゴン",
+"src": "pokeapi"
+},
+"Coalossal": {
+"ja": "セキタンザン",
+"src": "pokeapi"
+},
+"Applin": {
+"ja": "カジッチュ",
+"src": "pokeapi"
+},
+"Flapple": {
+"ja": "アップリュー",
+"src": "pokeapi"
+},
+"Appletun": {
+"ja": "タルップル",
+"src": "pokeapi"
+},
+"Silicobra": {
+"ja": "スナヘビ",
+"src": "pokeapi"
+},
+"Sandaconda": {
+"ja": "サダイジャ",
+"src": "pokeapi"
+},
+"Cramorant": {
+"ja": "ウッウ",
+"src": "pokeapi"
+},
+"Arrokuda": {
+"ja": "サシカマス",
+"src": "pokeapi"
+},
+"Toxel": {
+"ja": "エレズン",
+"src": "pokeapi"
+},
+"Toxtricity": {
+"ja": "ストリンダー",
+"src": "pokeapi"
+},
+"Sizzlipede": {
+"ja": "ヤクデ",
+"src": "pokeapi"
+},
+"Clobbopus": {
+"ja": "タタッコ",
+"src": "pokeapi"
+},
+"Grapploct": {
+"ja": "オトスパス",
+"src": "pokeapi"
+},
+"Sinistea": {
+"ja": "ヤバチャ",
+"src": "pokeapi"
+},
+"Hatenna": {
+"ja": "ミブリム",
+"src": "pokeapi"
+},
+"Hattrem": {
+"ja": "テブリム",
+"src": "pokeapi"
+},
+"Hatterene": {
+"ja": "ブリムオン",
+"src": "pokeapi"
+},
+"Impidimp": {
+"ja": "ベロバー",
+"src": "pokeapi"
+},
+"Morgrem": {
+"ja": "ギモー",
+"src": "pokeapi"
+},
+"Grimmsnarl": {
+"ja": "オーロンゲ",
+"src": "pokeapi"
+},
+"Obstagoon": {
+"ja": "タチフサグマ",
+"src": "pokeapi"
+},
+"Perrserker": {
+"ja": "ニャイキング",
+"src": "pokeapi"
+},
+"Cursola": {
+"ja": "サニゴーン",
+"src": "pokeapi"
+},
+"Sirfetch’d": {
+"ja": "ネギガナイト",
+"src": "pokeapi"
+},
+"Mr. Rime": {
+"ja": "バリコオル",
+"src": "pokeapi"
+},
+"Runerigus": {
+"ja": "デスバーン",
+"src": "pokeapi"
+},
+"Milcery": {
+"ja": "マホミル",
+"src": "pokeapi"
+},
+"Alcremie": {
+"ja": "マホイップ",
+"src": "pokeapi"
+},
+"Falinks": {
+"ja": "タイレーツ",
+"src": "pokeapi"
+},
+"Pincurchin": {
+"ja": "バチンウニ",
+"src": "pokeapi"
+},
+"Snom": {
+"ja": "ユキハミ",
+"src": "pokeapi"
+},
+"Frosmoth": {
+"ja": "モスノウ",
+"src": "pokeapi"
+},
+"Eiscue": {
+"ja": "コオリッポ",
+"src": "pokeapi"
+},
+"Indeedee": {
+"ja": "イエッサン",
+"src": "pokeapi"
+},
+"Morpeko": {
+"ja": "モルペコ",
+"src": "pokeapi"
+},
+"Cufant": {
+"ja": "ゾウドウ",
+"src": "pokeapi"
+},
+"Copperajah": {
+"ja": "ダイオウドウ",
+"src": "pokeapi"
+},
+"Dracozolt": {
+"ja": "パッチラゴン",
+"src": "pokeapi"
+},
+"Arctozolt": {
+"ja": "パッチルドン",
+"src": "pokeapi"
+},
+"Dracovish": {
+"ja": "ウオノラゴン",
+"src": "pokeapi"
+},
+"Arctovish": {
+"ja": "ウオチルドン",
+"src": "pokeapi"
+},
+"Duraludon": {
+"ja": "ジュラルドン",
+"src": "pokeapi"
+},
+"Dreepy": {
+"ja": "ドラメシヤ",
+"src": "pokeapi"
+},
+"Drakloak": {
+"ja": "ドロンチ",
+"src": "pokeapi"
+},
+"Dragapult": {
+"ja": "ドラパルト",
+"src": "pokeapi"
+},
+"Zacian": {
+"ja": "ザシアン",
+"src": "pokeapi"
+},
+"Zamazenta": {
+"ja": "ザマゼンタ",
+"src": "pokeapi"
+},
+"Eternatus": {
+"ja": "ムゲンダイナ",
+"src": "pokeapi"
+},
+"Kubfu": {
+"ja": "ダクマ",
+"src": "pokeapi"
+},
+"Urshifu": {
+"ja": "ウーラオス",
+"src": "pokeapi"
+},
+"Zarude": {
+"ja": "ザルード",
+"src": "pokeapi"
+},
+"Regieleki": {
+"ja": "レジエレキ",
+"src": "pokeapi"
+},
+"Regidrago": {
+"ja": "レジドラゴ",
+"src": "pokeapi"
+},
+"Glastrier": {
+"ja": "ブリザポス",
+"src": "pokeapi"
+},
+"Spectrier": {
+"ja": "レイスポス",
+"src": "pokeapi"
+},
+"Calyrex": {
+"ja": "バドレックス",
+"src": "pokeapi"
+},
+"Wyrdeer": {
+"ja": "アヤシシ",
+"src": "pokeapi"
+},
+"Kleavor": {
+"ja": "バサギリ",
+"src": "pokeapi"
+},
+"Ursaluna": {
+"ja": "ガチグマ",
+"src": "pokeapi"
+},
+"Sneasler": {
+"ja": "オオニューラ",
+"src": "pokeapi"
+},
+"Overqwil": {
+"ja": "ハリーマン",
+"src": "pokeapi"
+},
+"Enamorus": {
+"ja": "ラブトロス",
+"src": "pokeapi"
+}
+},
+"type_names": {
+"Poison": {
+"ja": "どく",
+"src": "applied"
+},
+"Rock": {
+"ja": "いわ",
+"src": "applied"
+},
+"Bug": {
+"ja": "むし",
+"src": "applied"
+},
+"Water": {
+"ja": "みず",
+"src": "applied"
+},
+"Grass": {
+"ja": "くさ",
+"src": "applied"
+},
+"Dark": {
+"ja": "あく",
+"src": "pokeapi"
+}
+},
+"item_names": {
+"Master Ball": {
+"ja": "マスターボール",
+"src": "applied"
+},
+"Ultra Ball": {
+"ja": "ハイパーボール",
+"src": "applied"
+},
+"Great Ball": {
+"ja": "スーパーボール",
+"src": "applied"
+},
+"Poké Ball": {
+"ja": "モンスターボール",
+"src": "applied"
+},
+"Safari Ball": {
+"ja": "サファリボール",
+"src": "applied"
+},
+"Net Ball": {
+"ja": "ネットボール",
+"src": "applied"
+},
+"Dive Ball": {
+"ja": "ダイブボール",
+"src": "applied"
+},
+"Nest Ball": {
+"ja": "ネストボール",
+"src": "applied"
+},
+"Repeat Ball": {
+"ja": "リピートボール",
+"src": "applied"
+},
+"Timer Ball": {
+"ja": "タイマーボール",
+"src": "applied"
+},
+"Luxury Ball": {
+"ja": "ゴージャスボール",
+"src": "applied"
+},
+"Premier Ball": {
+"ja": "プレミアボール",
+"src": "applied"
+},
+"Potion": {
+"ja": "キズぐすり",
+"src": "applied"
+},
+"Antidote": {
+"ja": "どくけし",
+"src": "applied"
+},
+"Burn Heal": {
+"ja": "やけどなおし",
+"src": "applied"
+},
+"Ice Heal": {
+"ja": "こおりなおし",
+"src": "applied"
+},
+"Awakening": {
+"ja": "ねむけざまし",
+"src": "applied"
+},
+"Parlyz Heal": {
+"ja": "まひなおし",
+"src": "applied"
+},
+"Full Restore": {
+"ja": "かいふくのくすり",
+"src": "applied"
+},
+"Max Potion": {
+"ja": "まんたんのくすり",
+"src": "applied"
+},
+"Hyper Potion": {
+"ja": "すごいキズぐすり",
+"src": "applied"
+},
+"Super Potion": {
+"ja": "いいキズぐすり",
+"src": "applied"
+},
+"Full Heal": {
+"ja": "なんでもなおし",
+"src": "applied"
+},
+"Revive": {
+"ja": "げんきのかけら",
+"src": "applied"
+},
+"Max Revive": {
+"ja": "げんきのかたまり",
+"src": "applied"
+},
+"Fresh Water": {
+"ja": "おいしいみず",
+"src": "applied"
+},
+"Soda Pop": {
+"ja": "サイコソーダ",
+"src": "applied"
+},
+"Lemonade": {
+"ja": "ミックスオレ",
+"src": "applied"
+},
+"Moomoo Milk": {
+"ja": "モーモーミルク",
+"src": "applied"
+},
+"EnergyPowder": {
+"ja": "ちからのこな",
+"src": "applied"
+},
+"Energy Root": {
+"ja": "ちからのねっこ",
+"src": "applied"
+},
+"Heal Powder": {
+"ja": "ばんのうごな",
+"src": "applied"
+},
+"Revival Herb": {
+"ja": "ふっかつそう",
+"src": "applied"
+},
+"Ether": {
+"ja": "ピーピーエイド",
+"src": "applied"
+},
+"Max Ether": {
+"ja": "ピーピーリカバー",
+"src": "applied"
+},
+"Elixir": {
+"ja": "ピーピーエイダー",
+"src": "applied"
+},
+"Max Elixir": {
+"ja": "ピーピーマックス",
+"src": "applied"
+},
+"Lava Cookie": {
+"ja": "フエンせんべい",
+"src": "applied"
+},
+"Blue Flute": {
+"ja": "あおいビードロ",
+"src": "applied"
+},
+"Yellow Flute": {
+"ja": "きいろビードロ",
+"src": "applied"
+},
+"Red Flute": {
+"ja": "あかいビードロ",
+"src": "applied"
+},
+"Black Flute": {
+"ja": "くろいビードロ",
+"src": "applied"
+},
+"White Flute": {
+"ja": "しろいビードロ",
+"src": "applied"
+},
+"Berry Juice": {
+"ja": "きのみジュース",
+"src": "applied"
+},
+"Sacred Ash": {
+"ja": "せいなるはい",
+"src": "applied"
+},
+"Sea Salt": {
+"ja": "うみのしお",
+"src": "applied"
+},
+"Sea Shell": {
+"ja": "うみのかいがら",
+"src": "applied"
+},
+"Wishing Piece": {
+"ja": "ねがいのかたまり",
+"src": "applied"
+},
+"Bright Powder": {
+"ja": "ひかりのこな",
+"src": "applied"
+},
+"Silver Powder": {
+"ja": "ぎんのこな",
+"src": "applied"
+},
+"Deep Sea Tooth": {
+"ja": "しんかいのキバ",
+"src": "applied"
+},
+"Deep Sea Scale": {
+"ja": "しんかいのウロコ",
+"src": "applied"
+},
+"Black Glasses": {
+"ja": "くろいメガネ",
+"src": "applied"
+},
+"Never-Melt Ice": {
+"ja": "とけないこおり",
+"src": "applied"
+},
+"Twisted Spoon": {
+"ja": "まがったスプーン",
+"src": "applied"
+},
+"Dowsing Machine": {
+"ja": "ダウジングマシン",
+"src": "applied"
+},
+"Braille Converter": {
+"ja": "てんじのへんかんき",
+"src": "applied"
+},
+"Frontier Card": {
+"ja": "フロンティアカード",
+"src": "applied"
+},
+"Oddish Leaves": {
+"ja": "ナゾノクサのはっぱ",
+"src": "applied"
+},
+"Trainer Catalogue": {
+"ja": "トレーナーカタログ",
+"src": "applied"
+},
+"Catching Charm": {
+"ja": "ほかくのおまもり",
+"src": "applied"
+},
+"Safety Goggles": {
+"ja": "ぼうじんゴーグル",
+"src": "applied"
+},
+"Balm Mushroom": {
+"ja": "かおるキノコ",
+"src": "applied"
+},
+"Shalour Sable": {
+"ja": "シャラサブレ",
+"src": "applied"
+},
+"Mega Bracelet": {
+"ja": "メガバングル",
+"src": "applied"
+},
+"Prison Bottle": {
+"ja": "いましめのツボ",
+"src": "applied"
+},
+"Luminous Moss": {
+"ja": "ひかりごけ",
+"src": "applied"
+},
+"Electric Seed": {
+"ja": "エレキシード",
+"src": "applied"
+},
+"Ability Capsule": {
+"ja": "とくせいカプセル",
+"src": "applied"
+},
+"Gold Bottle Cap": {
+"ja": "きんのおうかん",
+"src": "applied"
+},
+"Blunder Policy": {
+"ja": "からぶりほけん",
+"src": "applied"
+},
+"Rusted Sword": {
+"ja": "くちたけん",
+"src": "applied"
+},
+"Rusted Shield": {
+"ja": "くちたたて",
+"src": "applied"
+},
+"Strawberry Sweet": {
+"ja": "いちごアメざいく",
+"src": "applied"
+},
+"Galarica Cuff": {
+"ja": "ガラナツブレス",
+"src": "applied"
+},
+"Galarica Wreath": {
+"ja": "ガラナツリース",
+"src": "applied"
+},
+"Red Shard": {
+"ja": "あかいかけら",
+"src": "pokeapi"
+},
+"Blue Shard": {
+"ja": "あおいかけら",
+"src": "pokeapi"
+},
+"Yellow Shard": {
+"ja": "きいろいかけら",
+"src": "pokeapi"
+},
+"Green Shard": {
+"ja": "みどりのかけら",
+"src": "pokeapi"
+},
+"Park Ball": {
+"ja": "パークボール",
+"src": "pokeapi"
+},
+"Cherish Ball": {
+"ja": "プレシャスボール",
+"src": "pokeapi"
+},
+"Life Orb": {
+"ja": "いのちのたま",
+"src": "pokeapi"
+},
+"Toxic Orb": {
+"ja": "どくどくだま",
+"src": "pokeapi"
+},
+"Flame Orb": {
+"ja": "かえんだま",
+"src": "pokeapi"
+},
+"Black Sludge": {
+"ja": "くろいヘドロ",
+"src": "pokeapi"
+},
+"Dusk Ball": {
+"ja": "ダークボール",
+"src": "pokeapi"
+},
+"Heal Ball": {
+"ja": "ヒールボール",
+"src": "pokeapi"
+},
+"Quick Ball": {
+"ja": "クイックボール",
+"src": "pokeapi"
+},
+"HP Up": {
+"ja": "マックスアップ",
+"src": "pokeapi"
+},
+"Protein": {
+"ja": "タウリン",
+"src": "pokeapi"
+},
+"Iron": {
+"ja": "ブロムヘキシン",
+"src": "pokeapi"
+},
+"Carbos": {
+"ja": "インドメタシン",
+"src": "pokeapi"
+},
+"Calcium": {
+"ja": "リゾチウム",
+"src": "pokeapi"
+},
+"Rare Candy": {
+"ja": "ふしぎなアメ",
+"src": "pokeapi"
+},
+"PP Up": {
+"ja": "ポイントアップ",
+"src": "pokeapi"
+},
+"Zinc": {
+"ja": "キトサン",
+"src": "pokeapi"
+},
+"PP Max": {
+"ja": "ポイントマックス",
+"src": "pokeapi"
+},
+"Honey": {
+"ja": "あまいミツ",
+"src": "pokeapi"
+},
+"Guard Spec.": {
+"ja": "エフェクトガード",
+"src": "pokeapi"
+},
+"Dire Hit": {
+"ja": "クリティカット",
+"src": "pokeapi"
+},
+"X Attack": {
+"ja": "プラスパワー",
+"src": "pokeapi"
+},
+"X Defense": {
+"ja": "ディフェンダー",
+"src": "pokeapi"
+},
+"X Speed": {
+"ja": "スピーダー",
+"src": "pokeapi"
+},
+"X Accuracy": {
+"ja": "ヨクアタール",
+"src": "pokeapi"
+},
+"X Sp. Atk": {
+"ja": "スペシャルアップ",
+"src": "pokeapi"
+},
+"Poké Doll": {
+"ja": "ピッピにんぎょう",
+"src": "pokeapi"
+},
+"Fluffy Tail": {
+"ja": "エネコのシッポ",
+"src": "pokeapi"
+},
+"X Sp. Def": {
+"ja": "スペシャルガード",
+"src": "pokeapi"
+},
+"Super Repel": {
+"ja": "シルバースプレー",
+"src": "pokeapi"
+},
+"Max Repel": {
+"ja": "ゴールドスプレー",
+"src": "pokeapi"
+},
+"Escape Rope": {
+"ja": "あなぬけのヒモ",
+"src": "pokeapi"
+},
+"Repel": {
+"ja": "むしよけスプレー",
+"src": "pokeapi"
+},
+"Light Clay": {
+"ja": "ひかりのねんど",
+"src": "pokeapi"
+},
+"Magma Stone": {
+"ja": "かざんのおきいし",
+"src": "pokeapi"
+},
+"Sun Stone": {
+"ja": "たいようのいし",
+"src": "pokeapi"
+},
+"Moon Stone": {
+"ja": "つきのいし",
+"src": "pokeapi"
+},
+"Fire Stone": {
+"ja": "ほのおのいし",
+"src": "pokeapi"
+},
+"Thunderstone": {
+"ja": "かみなりのいし",
+"src": "pokeapi"
+},
+"Water Stone": {
+"ja": "みずのいし",
+"src": "pokeapi"
+},
+"Leaf Stone": {
+"ja": "リーフのいし",
+"src": "pokeapi"
+},
+"Dusk Stone": {
+"ja": "やみのいし",
+"src": "pokeapi"
+},
+"Dawn Stone": {
+"ja": "めざめいし",
+"src": "pokeapi"
+},
+"Shiny Stone": {
+"ja": "ひかりのいし",
+"src": "pokeapi"
+},
+"Oval Stone": {
+"ja": "まんまるいし",
+"src": "pokeapi"
+},
+"TinyMushroom": {
+"ja": "ちいさなキノコ",
+"src": "pokeapi"
+},
+"Big Mushroom": {
+"ja": "おおきなキノコ",
+"src": "pokeapi"
+},
+"Ice Stone": {
+"ja": "こおりのいし",
+"src": "pokeapi"
+},
+"Pearl": {
+"ja": "しんじゅ",
+"src": "pokeapi"
+},
+"Big Pearl": {
+"ja": "おおきなしんじゅ",
+"src": "pokeapi"
+},
+"Stardust": {
+"ja": "ほしのすな",
+"src": "pokeapi"
+},
+"Star Piece": {
+"ja": "ほしのかけら",
+"src": "pokeapi"
+},
+"Nugget": {
+"ja": "きんのたま",
+"src": "pokeapi"
+},
+"Heart Scale": {
+"ja": "ハートのウロコ",
+"src": "pokeapi"
+},
+"Protector": {
+"ja": "プロテクター",
+"src": "pokeapi"
+},
+"Magmarizer": {
+"ja": "マグマブースター",
+"src": "pokeapi"
+},
+"Rare Bone": {
+"ja": "きちょうなホネ",
+"src": "pokeapi"
+},
+"Prism Scale": {
+"ja": "きれいなウロコ",
+"src": "pokeapi"
+},
+"Sachet": {
+"ja": "においぶくろ",
+"src": "pokeapi"
+},
+"Whip Dream": {
+"ja": "ホイップポップ",
+"src": "pokeapi"
+},
+"Enigma Berry": {
+"ja": "ナゾのみ",
+"src": "pokeapi"
+},
+"Mega Cuff": {
+"ja": "メガブレス",
+"src": "pokeapi"
+},
+"Mega Tiara": {
+"ja": "メガティアラ",
+"src": "pokeapi"
+},
+"Orange Mail": {
+"ja": "オレンジメール",
+"src": "pokeapi"
+},
+"Harbor Mail": {
+"ja": "ハーバーメール",
+"src": "pokeapi"
+},
+"Glitter Mail": {
+"ja": "キラキラメール",
+"src": "pokeapi"
+},
+"Mech Mail": {
+"ja": "メカニカルメール",
+"src": "pokeapi"
+},
+"Wood Mail": {
+"ja": "ウッディメール",
+"src": "pokeapi"
+},
+"Wave Mail": {
+"ja": "クロスメール",
+"src": "pokeapi"
+},
+"Bead Mail": {
+"ja": "トレジャーメール",
+"src": "pokeapi"
+},
+"Shadow Mail": {
+"ja": "シャドーメール",
+"src": "pokeapi"
+},
+"Tropic Mail": {
+"ja": "トロピカルメール",
+"src": "pokeapi"
+},
+"Dream Mail": {
+"ja": "ドリームメール",
+"src": "pokeapi"
+},
+"Fab Mail": {
+"ja": "ミラクルメール",
+"src": "pokeapi"
+},
+"Retro Mail": {
+"ja": "レトロメール",
+"src": "pokeapi"
+},
+"Cheri Berry": {
+"ja": "クラボのみ",
+"src": "pokeapi"
+},
+"Chesto Berry": {
+"ja": "カゴのみ",
+"src": "pokeapi"
+},
+"Pecha Berry": {
+"ja": "モモンのみ",
+"src": "pokeapi"
+},
+"Rawst Berry": {
+"ja": "チーゴのみ",
+"src": "pokeapi"
+},
+"Aspear Berry": {
+"ja": "ナナシのみ",
+"src": "pokeapi"
+},
+"Leppa Berry": {
+"ja": "ヒメリのみ",
+"src": "pokeapi"
+},
+"Oran Berry": {
+"ja": "オレンのみ",
+"src": "pokeapi"
+},
+"Persim Berry": {
+"ja": "キーのみ",
+"src": "pokeapi"
+},
+"Lum Berry": {
+"ja": "ラムのみ",
+"src": "pokeapi"
+},
+"Sitrus Berry": {
+"ja": "オボンのみ",
+"src": "pokeapi"
+},
+"Figy Berry": {
+"ja": "フィラのみ",
+"src": "pokeapi"
+},
+"Wiki Berry": {
+"ja": "ウイのみ",
+"src": "pokeapi"
+},
+"Mago Berry": {
+"ja": "マゴのみ",
+"src": "pokeapi"
+},
+"Aguav Berry": {
+"ja": "バンジのみ",
+"src": "pokeapi"
+},
+"Iapapa Berry": {
+"ja": "イアのみ",
+"src": "pokeapi"
+},
+"Razz Berry": {
+"ja": "ズリのみ",
+"src": "pokeapi"
+},
+"Bluk Berry": {
+"ja": "ブリーのみ",
+"src": "pokeapi"
+},
+"Nanab Berry": {
+"ja": "ナナのみ",
+"src": "pokeapi"
+},
+"Wepear Berry": {
+"ja": "セシナのみ",
+"src": "pokeapi"
+},
+"Pinap Berry": {
+"ja": "パイルのみ",
+"src": "pokeapi"
+},
+"Pomeg Berry": {
+"ja": "ザロクのみ",
+"src": "pokeapi"
+},
+"Kelpsy Berry": {
+"ja": "ネコブのみ",
+"src": "pokeapi"
+},
+"Qualot Berry": {
+"ja": "タポルのみ",
+"src": "pokeapi"
+},
+"Hondew Berry": {
+"ja": "ロメのみ",
+"src": "pokeapi"
+},
+"Grepa Berry": {
+"ja": "ウブのみ",
+"src": "pokeapi"
+},
+"Tamato Berry": {
+"ja": "マトマのみ",
+"src": "pokeapi"
+},
+"Cornn Berry": {
+"ja": "モコシのみ",
+"src": "pokeapi"
+},
+"Magost Berry": {
+"ja": "ゴスのみ",
+"src": "pokeapi"
+},
+"Rabuta Berry": {
+"ja": "ラブタのみ",
+"src": "pokeapi"
+},
+"Nomel Berry": {
+"ja": "ノメルのみ",
+"src": "pokeapi"
+},
+"Spelon Berry": {
+"ja": "ノワキのみ",
+"src": "pokeapi"
+},
+"Pamtre Berry": {
+"ja": "シーヤのみ",
+"src": "pokeapi"
+},
+"Watmel Berry": {
+"ja": "カイスのみ",
+"src": "pokeapi"
+},
+"Durin Berry": {
+"ja": "ドリのみ",
+"src": "pokeapi"
+},
+"Belue Berry": {
+"ja": "ベリブのみ",
+"src": "pokeapi"
+},
+"Liechi Berry": {
+"ja": "チイラのみ",
+"src": "pokeapi"
+},
+"Ganlon Berry": {
+"ja": "リュガのみ",
+"src": "pokeapi"
+},
+"Salac Berry": {
+"ja": "カムラのみ",
+"src": "pokeapi"
+},
+"Petaya Berry": {
+"ja": "ヤタピのみ",
+"src": "pokeapi"
+},
+"Apicot Berry": {
+"ja": "ズアのみ",
+"src": "pokeapi"
+},
+"Lansat Berry": {
+"ja": "サンのみ",
+"src": "pokeapi"
+},
+"Starf Berry": {
+"ja": "スターのみ",
+"src": "pokeapi"
+},
+"Choice Band": {
+"ja": "こだわりハチマキ",
+"src": "pokeapi"
+},
+"Choice Specs": {
+"ja": "こだわりメガネ",
+"src": "pokeapi"
+},
+"Choice Scarf": {
+"ja": "こだわりスカーフ",
+"src": "pokeapi"
+},
+"White Herb": {
+"ja": "しろいハーブ",
+"src": "pokeapi"
+},
+"Macho Brace": {
+"ja": "きょうせいギプス",
+"src": "pokeapi"
+},
+"Exp. Share": {
+"ja": "がくしゅうそうち",
+"src": "pokeapi"
+},
+"Quick Claw": {
+"ja": "せんせいのツメ",
+"src": "pokeapi"
+},
+"Soothe Bell": {
+"ja": "やすらぎのすず",
+"src": "pokeapi"
+},
+"Mental Herb": {
+"ja": "メンタルハーブ",
+"src": "pokeapi"
+},
+"King’s Rock": {
+"ja": "おうじゃのしるし",
+"src": "pokeapi"
+},
+"Amulet Coin": {
+"ja": "おまもりこばん",
+"src": "pokeapi"
+},
+"Cleanse Tag": {
+"ja": "きよめのおふだ",
+"src": "pokeapi"
+},
+"Soul Dew": {
+"ja": "こころのしずく",
+"src": "pokeapi"
+},
+"Smoke Ball": {
+"ja": "けむりだま",
+"src": "pokeapi"
+},
+"Everstone": {
+"ja": "かわらずのいし",
+"src": "pokeapi"
+},
+"Focus Band": {
+"ja": "きあいのハチマキ",
+"src": "pokeapi"
+},
+"Lucky Egg": {
+"ja": "しあわせタマゴ",
+"src": "pokeapi"
+},
+"Scope Lens": {
+"ja": "ピントレンズ",
+"src": "pokeapi"
+},
+"Metal Coat": {
+"ja": "メタルコート",
+"src": "pokeapi"
+},
+"Leftovers": {
+"ja": "たべのこし",
+"src": "pokeapi"
+},
+"Dragon Scale": {
+"ja": "りゅうのウロコ",
+"src": "pokeapi"
+},
+"Light Ball": {
+"ja": "でんきだま",
+"src": "pokeapi"
+},
+"Soft Sand": {
+"ja": "やわらかいすな",
+"src": "pokeapi"
+},
+"Hard Stone": {
+"ja": "かたいいし",
+"src": "pokeapi"
+},
+"Miracle Seed": {
+"ja": "きせきのタネ",
+"src": "pokeapi"
+},
+"Black Belt": {
+"ja": "くろおび",
+"src": "pokeapi"
+},
+"Magnet": {
+"ja": "じしゃく",
+"src": "pokeapi"
+},
+"Mystic Water": {
+"ja": "しんぴのしずく",
+"src": "pokeapi"
+},
+"Sharp Beak": {
+"ja": "するどいくちばし",
+"src": "pokeapi"
+},
+"Poison Barb": {
+"ja": "どくバリ",
+"src": "pokeapi"
+},
+"Spell Tag": {
+"ja": "のろいのおふだ",
+"src": "pokeapi"
+},
+"Charcoal": {
+"ja": "もくたん",
+"src": "pokeapi"
+},
+"Dragon Fang": {
+"ja": "りゅうのキバ",
+"src": "pokeapi"
+},
+"Silk Scarf": {
+"ja": "シルクのスカーフ",
+"src": "pokeapi"
+},
+"Up-Grade": {
+"ja": "アップグレード",
+"src": "pokeapi"
+},
+"Shell Bell": {
+"ja": "かいがらのすず",
+"src": "pokeapi"
+},
+"Sea Incense": {
+"ja": "うしおのおこう",
+"src": "pokeapi"
+},
+"Lax Incense": {
+"ja": "のんきのおこう",
+"src": "pokeapi"
+},
+"Lucky Punch": {
+"ja": "ラッキーパンチ",
+"src": "pokeapi"
+},
+"Metal Powder": {
+"ja": "メタルパウダー",
+"src": "pokeapi"
+},
+"Thick Club": {
+"ja": "ふといホネ",
+"src": "pokeapi"
+},
+"Rocky Helmet": {
+"ja": "ゴツゴツメット",
+"src": "pokeapi"
+},
+"Weak Policy": {
+"ja": "じゃくてんほけん",
+"src": "pokeapi"
+},
+"Pearl String": {
+"ja": "おだんごしんじゅ",
+"src": "pokeapi"
+},
+"Big Nugget": {
+"ja": "でかいきんのたま",
+"src": "pokeapi"
+},
+"Razor Claw": {
+"ja": "するどいツメ",
+"src": "pokeapi"
+},
+"Razor Fang": {
+"ja": "するどいキバ",
+"src": "pokeapi"
+},
+"Reaper Cloth": {
+"ja": "れいかいのぬの",
+"src": "pokeapi"
+},
+"Dubious Disc": {
+"ja": "あやしいパッチ",
+"src": "pokeapi"
+},
+"Electirizer": {
+"ja": "エレキブースター",
+"src": "pokeapi"
+},
+"Expert Belt": {
+"ja": "たつじんのおび",
+"src": "pokeapi"
+},
+"Power Herb": {
+"ja": "パワフルハーブ",
+"src": "pokeapi"
+},
+"Wide Lens": {
+"ja": "こうかくレンズ",
+"src": "pokeapi"
+},
+"Zoom Lens": {
+"ja": "フォーカスレンズ",
+"src": "pokeapi"
+},
+"Destiny Knot": {
+"ja": "あかいいと",
+"src": "pokeapi"
+},
+"Smooth Rock": {
+"ja": "さらさらいわ",
+"src": "pokeapi"
+},
+"Damp Rock": {
+"ja": "しめったいわ",
+"src": "pokeapi"
+},
+"Heat Rock": {
+"ja": "あついいわ",
+"src": "pokeapi"
+},
+"Icy Rock": {
+"ja": "つめたいいわ",
+"src": "pokeapi"
+},
+"Power Bracer": {
+"ja": "パワーリスト",
+"src": "pokeapi"
+},
+"Power Belt": {
+"ja": "パワーベルト",
+"src": "pokeapi"
+},
+"Power Lens": {
+"ja": "パワーレンズ",
+"src": "pokeapi"
+},
+"Power Band": {
+"ja": "パワーバンド",
+"src": "pokeapi"
+},
+"Power Anklet": {
+"ja": "パワーアンクル",
+"src": "pokeapi"
+},
+"Power Weight": {
+"ja": "パワーウエイト",
+"src": "pokeapi"
+},
+"Big Root": {
+"ja": "おおきなねっこ",
+"src": "pokeapi"
+},
+"Odd Keystone": {
+"ja": "かなめいし",
+"src": "pokeapi"
+},
+"Luck Incense": {
+"ja": "こううんのおこう",
+"src": "pokeapi"
+},
+"Full Incense": {
+"ja": "まんぷくおこう",
+"src": "pokeapi"
+},
+"Odd Incense": {
+"ja": "あやしいおこう",
+"src": "pokeapi"
+},
+"Pure Incense": {
+"ja": "きよめのおこう",
+"src": "pokeapi"
+},
+"Rock Incense": {
+"ja": "がんせきおこう",
+"src": "pokeapi"
+},
+"Rose Incense": {
+"ja": "おはなのおこう",
+"src": "pokeapi"
+},
+"Wave Incense": {
+"ja": "さざなみのおこう",
+"src": "pokeapi"
+},
+"Mach Bike": {
+"ja": "マッハじてんしゃ",
+"src": "pokeapi"
+},
+"Coin Case": {
+"ja": "コインケース",
+"src": "pokeapi"
+},
+"Old Rod": {
+"ja": "ボロのつりざお",
+"src": "pokeapi"
+},
+"Good Rod": {
+"ja": "いいつりざお",
+"src": "pokeapi"
+},
+"Super Rod": {
+"ja": "すごいつりざお",
+"src": "pokeapi"
+},
+"SS. Ticket": {
+"ja": "ふねのチケット",
+"src": "pokeapi"
+},
+"Grubby Hanky": {
+"ja": "よごれたハンカチ",
+"src": "pokeapi"
+},
+"Dynamax Band": {
+"ja": "ダイマックスB",
+"src": "pokeapi"
+},
+"Fashion Case": {
+"ja": "アクセサリーいれ",
+"src": "pokeapi"
+},
+"Basement Key": {
+"ja": "ちかのかぎ",
+"src": "pokeapi"
+},
+"Letter": {
+"ja": "ダイゴへのてがみ",
+"src": "pokeapi"
+},
+"Eon Ticket": {
+"ja": "むげんのチケット",
+"src": "pokeapi"
+},
+"Red Orb": {
+"ja": "べにいろのたま",
+"src": "pokeapi"
+},
+"Blue Orb": {
+"ja": "あいいろのたま",
+"src": "pokeapi"
+},
+"Go-Goggles": {
+"ja": "ゴーゴーゴーグル",
+"src": "pokeapi"
+},
+"Meteorite": {
+"ja": "いんせき",
+"src": "pokeapi"
+},
+"Rm. 6 Key": {
+"ja": "6ごうしつのカギ",
+"src": "pokeapi"
+},
+"Storage Key": {
+"ja": "そうこのカギ",
+"src": "pokeapi"
+},
+"Root Fossil": {
+"ja": "ねっこのカセキ",
+"src": "pokeapi"
+},
+"Claw Fossil": {
+"ja": "ツメのカセキ",
+"src": "pokeapi"
+},
+"Devon Scope": {
+"ja": "デボンスコープ",
+"src": "pokeapi"
+},
+"TM01": {
+"ja": "わざマシン01",
+"src": "pokeapi"
+},
+"TM02": {
+"ja": "わざマシン02",
+"src": "pokeapi"
+},
+"TM03": {
+"ja": "わざマシン03",
+"src": "pokeapi"
+},
+"TM04": {
+"ja": "わざマシン04",
+"src": "pokeapi"
+},
+"TM05": {
+"ja": "わざマシン05",
+"src": "pokeapi"
+},
+"TM06": {
+"ja": "わざマシン06",
+"src": "pokeapi"
+},
+"TM07": {
+"ja": "わざマシン07",
+"src": "pokeapi"
+},
+"TM08": {
+"ja": "わざマシン08",
+"src": "pokeapi"
+},
+"TM09": {
+"ja": "わざマシン09",
+"src": "pokeapi"
+},
+"TM10": {
+"ja": "わざマシン10",
+"src": "pokeapi"
+},
+"TM11": {
+"ja": "わざマシン11",
+"src": "pokeapi"
+},
+"TM12": {
+"ja": "わざマシン12",
+"src": "pokeapi"
+},
+"TM13": {
+"ja": "わざマシン13",
+"src": "pokeapi"
+},
+"TM14": {
+"ja": "わざマシン14",
+"src": "pokeapi"
+},
+"TM15": {
+"ja": "わざマシン15",
+"src": "pokeapi"
+},
+"TM16": {
+"ja": "わざマシン16",
+"src": "pokeapi"
+},
+"TM17": {
+"ja": "わざマシン17",
+"src": "pokeapi"
+},
+"TM18": {
+"ja": "わざマシン18",
+"src": "pokeapi"
+},
+"TM19": {
+"ja": "わざマシン19",
+"src": "pokeapi"
+},
+"TM20": {
+"ja": "わざマシン20",
+"src": "pokeapi"
+},
+"TM21": {
+"ja": "わざマシン21",
+"src": "pokeapi"
+},
+"TM22": {
+"ja": "わざマシン22",
+"src": "pokeapi"
+},
+"TM23": {
+"ja": "わざマシン23",
+"src": "pokeapi"
+},
+"TM24": {
+"ja": "わざマシン24",
+"src": "pokeapi"
+},
+"TM25": {
+"ja": "わざマシン25",
+"src": "pokeapi"
+},
+"TM26": {
+"ja": "わざマシン26",
+"src": "pokeapi"
+},
+"TM27": {
+"ja": "わざマシン27",
+"src": "pokeapi"
+},
+"TM28": {
+"ja": "わざマシン28",
+"src": "pokeapi"
+},
+"TM29": {
+"ja": "わざマシン29",
+"src": "pokeapi"
+},
+"TM30": {
+"ja": "わざマシン30",
+"src": "pokeapi"
+},
+"TM31": {
+"ja": "わざマシン31",
+"src": "pokeapi"
+},
+"TM32": {
+"ja": "わざマシン32",
+"src": "pokeapi"
+},
+"TM33": {
+"ja": "わざマシン33",
+"src": "pokeapi"
+},
+"TM34": {
+"ja": "わざマシン34",
+"src": "pokeapi"
+},
+"TM35": {
+"ja": "わざマシン35",
+"src": "pokeapi"
+},
+"TM36": {
+"ja": "わざマシン36",
+"src": "pokeapi"
+},
+"TM37": {
+"ja": "わざマシン37",
+"src": "pokeapi"
+},
+"TM38": {
+"ja": "わざマシン38",
+"src": "pokeapi"
+},
+"TM39": {
+"ja": "わざマシン39",
+"src": "pokeapi"
+},
+"TM40": {
+"ja": "わざマシン40",
+"src": "pokeapi"
+},
+"TM41": {
+"ja": "わざマシン41",
+"src": "pokeapi"
+},
+"TM42": {
+"ja": "わざマシン42",
+"src": "pokeapi"
+},
+"TM43": {
+"ja": "わざマシン43",
+"src": "pokeapi"
+},
+"TM44": {
+"ja": "わざマシン44",
+"src": "pokeapi"
+},
+"TM45": {
+"ja": "わざマシン45",
+"src": "pokeapi"
+},
+"TM46": {
+"ja": "わざマシン46",
+"src": "pokeapi"
+},
+"TM47": {
+"ja": "わざマシン47",
+"src": "pokeapi"
+},
+"TM48": {
+"ja": "わざマシン48",
+"src": "pokeapi"
+},
+"TM49": {
+"ja": "わざマシン49",
+"src": "pokeapi"
+},
+"TM50": {
+"ja": "わざマシン50",
+"src": "pokeapi"
+},
+"TM51": {
+"ja": "わざマシン51",
+"src": "pokeapi"
+},
+"TM52": {
+"ja": "わざマシン52",
+"src": "pokeapi"
+},
+"TM53": {
+"ja": "わざマシン53",
+"src": "pokeapi"
+},
+"TM54": {
+"ja": "わざマシン54",
+"src": "pokeapi"
+},
+"TM55": {
+"ja": "わざマシン55",
+"src": "pokeapi"
+},
+"TM56": {
+"ja": "わざマシン56",
+"src": "pokeapi"
+},
+"TM57": {
+"ja": "わざマシン57",
+"src": "pokeapi"
+},
+"TM58": {
+"ja": "わざマシン58",
+"src": "pokeapi"
+},
+"Parcel": {
+"ja": "おとどけもの",
+"src": "pokeapi"
+},
+"Jade Orb": {
+"ja": "もえぎいろのたま",
+"src": "pokeapi"
+},
+"Mega Ring": {
+"ja": "メガリング",
+"src": "pokeapi"
+},
+"Old Amber": {
+"ja": "ひみつのコハク",
+"src": "pokeapi"
+},
+"Helix Fossil": {
+"ja": "かいのカセキ",
+"src": "pokeapi"
+},
+"Dome Fossil": {
+"ja": "こうらのカセキ",
+"src": "pokeapi"
+},
+"Town Map": {
+"ja": "タウンマップ",
+"src": "pokeapi"
+},
+"VS Seeker": {
+"ja": "バトルサーチャー",
+"src": "pokeapi"
+},
+"TM Case": {
+"ja": "わざマシンケース",
+"src": "pokeapi"
+},
+"Berry Pouch": {
+"ja": "きのみぶくろ",
+"src": "pokeapi"
+},
+"Powder Jar": {
+"ja": "こないれ",
+"src": "pokeapi"
+},
+"Lunar Wing": {
+"ja": "みかづきのはね",
+"src": "pokeapi"
+},
+"Member Card": {
+"ja": "メンバーズカード",
+"src": "pokeapi"
+},
+"TM59": {
+"ja": "わざマシン59",
+"src": "pokeapi"
+},
+"TM60": {
+"ja": "わざマシン60",
+"src": "pokeapi"
+},
+"TM61": {
+"ja": "わざマシン61",
+"src": "pokeapi"
+},
+"TM62": {
+"ja": "わざマシン62",
+"src": "pokeapi"
+},
+"TM63": {
+"ja": "わざマシン63",
+"src": "pokeapi"
+},
+"TM64": {
+"ja": "わざマシン64",
+"src": "pokeapi"
+},
+"TM65": {
+"ja": "わざマシン65",
+"src": "pokeapi"
+},
+"TM66": {
+"ja": "わざマシン66",
+"src": "pokeapi"
+},
+"TM67": {
+"ja": "わざマシン67",
+"src": "pokeapi"
+},
+"TM68": {
+"ja": "わざマシン68",
+"src": "pokeapi"
+},
+"TM69": {
+"ja": "わざマシン69",
+"src": "pokeapi"
+},
+"TM70": {
+"ja": "わざマシン70",
+"src": "pokeapi"
+},
+"TM71": {
+"ja": "わざマシン71",
+"src": "pokeapi"
+},
+"TM72": {
+"ja": "わざマシン72",
+"src": "pokeapi"
+},
+"TM73": {
+"ja": "わざマシン73",
+"src": "pokeapi"
+},
+"TM74": {
+"ja": "わざマシン74",
+"src": "pokeapi"
+},
+"TM75": {
+"ja": "わざマシン75",
+"src": "pokeapi"
+},
+"TM76": {
+"ja": "わざマシン76",
+"src": "pokeapi"
+},
+"TM77": {
+"ja": "わざマシン77",
+"src": "pokeapi"
+},
+"TM78": {
+"ja": "わざマシン78",
+"src": "pokeapi"
+},
+"TM79": {
+"ja": "わざマシン79",
+"src": "pokeapi"
+},
+"TM80": {
+"ja": "わざマシン80",
+"src": "pokeapi"
+},
+"TM81": {
+"ja": "わざマシン81",
+"src": "pokeapi"
+},
+"TM82": {
+"ja": "わざマシン82",
+"src": "pokeapi"
+},
+"TM83": {
+"ja": "わざマシン83",
+"src": "pokeapi"
+},
+"TM84": {
+"ja": "わざマシン84",
+"src": "pokeapi"
+},
+"TM85": {
+"ja": "わざマシン85",
+"src": "pokeapi"
+},
+"TM86": {
+"ja": "わざマシン86",
+"src": "pokeapi"
+},
+"TM87": {
+"ja": "わざマシン87",
+"src": "pokeapi"
+},
+"TM88": {
+"ja": "わざマシン88",
+"src": "pokeapi"
+},
+"TM89": {
+"ja": "わざマシン89",
+"src": "pokeapi"
+},
+"TM90": {
+"ja": "わざマシン90",
+"src": "pokeapi"
+},
+"TM91": {
+"ja": "わざマシン91",
+"src": "pokeapi"
+},
+"TM92": {
+"ja": "わざマシン92",
+"src": "pokeapi"
+},
+"TM93": {
+"ja": "わざマシン93",
+"src": "pokeapi"
+},
+"TM94": {
+"ja": "わざマシン94",
+"src": "pokeapi"
+},
+"TM95": {
+"ja": "わざマシン95",
+"src": "pokeapi"
+},
+"TM96": {
+"ja": "わざマシン96",
+"src": "pokeapi"
+},
+"TM97": {
+"ja": "わざマシン97",
+"src": "pokeapi"
+},
+"TM98": {
+"ja": "わざマシン98",
+"src": "pokeapi"
+},
+"TM99": {
+"ja": "わざマシン99",
+"src": "pokeapi"
+},
+"TM100": {
+"ja": "わざマシン100",
+"src": "pokeapi"
+},
+"TM101": {
+"ja": "わざマシン101",
+"src": "pokeapi"
+},
+"TM102": {
+"ja": "わざマシン102",
+"src": "pokeapi"
+},
+"TM103": {
+"ja": "わざマシン103",
+"src": "pokeapi"
+},
+"TM104": {
+"ja": "わざマシン104",
+"src": "pokeapi"
+},
+"TM105": {
+"ja": "わざマシン105",
+"src": "pokeapi"
+},
+"TM106": {
+"ja": "わざマシン106",
+"src": "pokeapi"
+},
+"TM107": {
+"ja": "わざマシン107",
+"src": "pokeapi"
+},
+"TM108": {
+"ja": "わざマシン108",
+"src": "pokeapi"
+},
+"TM109": {
+"ja": "わざマシン109",
+"src": "pokeapi"
+},
+"TM110": {
+"ja": "わざマシン110",
+"src": "pokeapi"
+},
+"TM111": {
+"ja": "わざマシン111",
+"src": "pokeapi"
+},
+"TM112": {
+"ja": "わざマシン112",
+"src": "pokeapi"
+},
+"TM113": {
+"ja": "わざマシン113",
+"src": "pokeapi"
+},
+"TM114": {
+"ja": "わざマシン114",
+"src": "pokeapi"
+},
+"TM115": {
+"ja": "わざマシン115",
+"src": "pokeapi"
+},
+"TM116": {
+"ja": "わざマシン116",
+"src": "pokeapi"
+},
+"TM117": {
+"ja": "わざマシン117",
+"src": "pokeapi"
+},
+"TM118": {
+"ja": "わざマシン118",
+"src": "pokeapi"
+},
+"TM119": {
+"ja": "わざマシン119",
+"src": "pokeapi"
+},
+"TM120": {
+"ja": "わざマシン120",
+"src": "pokeapi"
+},
+"HM01": {
+"ja": "ひでんマシン01",
+"src": "pokeapi"
+},
+"HM02": {
+"ja": "ひでんマシン02",
+"src": "pokeapi"
+},
+"HM03": {
+"ja": "ひでんマシン03",
+"src": "pokeapi"
+},
+"HM04": {
+"ja": "ひでんマシン04",
+"src": "pokeapi"
+},
+"HM05": {
+"ja": "ひでんマシン05",
+"src": "pokeapi"
+},
+"HM06": {
+"ja": "ひでんマシン06",
+"src": "pokeapi"
+},
+"HM07": {
+"ja": "ひでんマシン07",
+"src": "pokeapi"
+},
+"HM08": {
+"ja": "ひでんマシン08",
+"src": "pokeapi"
+},
+"Venusaurite": {
+"ja": "フシギバナイト",
+"src": "pokeapi"
+},
+"Charizite X": {
+"ja": "リザードナイトX",
+"src": "pokeapi"
+},
+"Charizite Y": {
+"ja": "リザードナイトY",
+"src": "pokeapi"
+},
+"Blastoisite": {
+"ja": "カメックスナイト",
+"src": "pokeapi"
+},
+"Beedrillite": {
+"ja": "スピアナイト",
+"src": "pokeapi"
+},
+"Pidgeotite": {
+"ja": "ピジョットナイト",
+"src": "pokeapi"
+},
+"Alakazite": {
+"ja": "フーディナイト",
+"src": "pokeapi"
+},
+"Slowbronite": {
+"ja": "ヤドランナイト",
+"src": "pokeapi"
+},
+"Gengarite": {
+"ja": "ゲンガナイト",
+"src": "pokeapi"
+},
+"Kangaskhite": {
+"ja": "ガルーラナイト",
+"src": "pokeapi"
+},
+"Pinsirite": {
+"ja": "カイロスナイト",
+"src": "pokeapi"
+},
+"Gyaradosite": {
+"ja": "ギャラドスナイト",
+"src": "pokeapi"
+},
+"Aerodactite": {
+"ja": "プテラナイト",
+"src": "pokeapi"
+},
+"Mewtwonite X": {
+"ja": "ミュウツナイトX",
+"src": "pokeapi"
+},
+"Mewtwonite Y": {
+"ja": "ミュウツナイトY",
+"src": "pokeapi"
+},
+"Ampharosite": {
+"ja": "デンリュウナイト",
+"src": "pokeapi"
+},
+"Steelixite": {
+"ja": "ハガネールナイト",
+"src": "pokeapi"
+},
+"Scizorite": {
+"ja": "ハッサムナイト",
+"src": "pokeapi"
+},
+"Heracronite": {
+"ja": "ヘラクロスナイト",
+"src": "pokeapi"
+},
+"Houndoomite": {
+"ja": "ヘルガナイト",
+"src": "pokeapi"
+},
+"Tyranitarite": {
+"ja": "バンギラスナイト",
+"src": "pokeapi"
+},
+"Sceptilite": {
+"ja": "ジュカインナイト",
+"src": "pokeapi"
+},
+"Blazikenite": {
+"ja": "バシャーモナイト",
+"src": "pokeapi"
+},
+"Swampertite": {
+"ja": "ラグラージナイト",
+"src": "pokeapi"
+},
+"Gardevoirite": {
+"ja": "サーナイトナイト",
+"src": "pokeapi"
+},
+"Sablenite": {
+"ja": "ヤミラミナイト",
+"src": "pokeapi"
+},
+"Mawilite": {
+"ja": "クチートナイト",
+"src": "pokeapi"
+},
+"Aggronite": {
+"ja": "ボスゴドラナイト",
+"src": "pokeapi"
+},
+"Medichamite": {
+"ja": "チャーレムナイト",
+"src": "pokeapi"
+},
+"Manectite": {
+"ja": "ライボルトナイト",
+"src": "pokeapi"
+},
+"Sharpedonite": {
+"ja": "サメハダナイト",
+"src": "pokeapi"
+},
+"Cameruptite": {
+"ja": "バクーダナイト",
+"src": "pokeapi"
+},
+"Altarianite": {
+"ja": "チルタリスナイト",
+"src": "pokeapi"
+},
+"Banettite": {
+"ja": "ジュペッタナイト",
+"src": "pokeapi"
+},
+"Absolite": {
+"ja": "アブソルナイト",
+"src": "pokeapi"
+},
+"Glalitite": {
+"ja": "オニゴーリナイト",
+"src": "pokeapi"
+},
+"Salamencite": {
+"ja": "ボーマンダナイト",
+"src": "pokeapi"
+},
+"Metagrossite": {
+"ja": "メタグロスナイト",
+"src": "pokeapi"
+},
+"Latiasite": {
+"ja": "ラティアスナイト",
+"src": "pokeapi"
+},
+"Latiosite": {
+"ja": "ラティオスナイト",
+"src": "pokeapi"
+},
+"Lopunnite": {
+"ja": "ミミロップナイト",
+"src": "pokeapi"
+},
+"Garchompite": {
+"ja": "ガブリアスナイト",
+"src": "pokeapi"
+},
+"Lucarionite": {
+"ja": "ルカリオナイト",
+"src": "pokeapi"
+},
+"Abomasite": {
+"ja": "ユキノオナイト",
+"src": "pokeapi"
+},
+"Galladite": {
+"ja": "エルレイドナイト",
+"src": "pokeapi"
+},
+"Audinite": {
+"ja": "タブンネナイト",
+"src": "pokeapi"
+},
+"Diancite": {
+"ja": "ディアンシナイト",
+"src": "pokeapi"
+},
+"Assault Vest": {
+"ja": "とつげきチョッキ",
+"src": "pokeapi"
+},
+"Eviolite": {
+"ja": "しんかのきせき",
+"src": "pokeapi"
+},
+"Fist Plate": {
+"ja": "こぶしのプレート",
+"src": "pokeapi"
+},
+"Sky Plate": {
+"ja": "あおぞらプレート",
+"src": "pokeapi"
+},
+"Toxic Plate": {
+"ja": "もうどくプレート",
+"src": "pokeapi"
+},
+"Earth Plate": {
+"ja": "だいちのプレート",
+"src": "pokeapi"
+},
+"Stone Plate": {
+"ja": "がんせきプレート",
+"src": "pokeapi"
+},
+"Insect Plate": {
+"ja": "たまむしプレート",
+"src": "pokeapi"
+},
+"Spooky Plate": {
+"ja": "もののけプレート",
+"src": "pokeapi"
+},
+"Iron Plate": {
+"ja": "こうてつプレート",
+"src": "pokeapi"
+},
+"Flame Plate": {
+"ja": "ひのたまプレート",
+"src": "pokeapi"
+},
+"Splash Plate": {
+"ja": "しずくプレート",
+"src": "pokeapi"
+},
+"Meadow Plate": {
+"ja": "みどりのプレート",
+"src": "pokeapi"
+},
+"Zap Plate": {
+"ja": "いかずちプレート",
+"src": "pokeapi"
+},
+"Mind Plate": {
+"ja": "ふしぎのプレート",
+"src": "pokeapi"
+},
+"Icicle Plate": {
+"ja": "つららのプレート",
+"src": "pokeapi"
+},
+"Draco Plate": {
+"ja": "りゅうのプレート",
+"src": "pokeapi"
+},
+"Dread Plate": {
+"ja": "こわもてプレート",
+"src": "pokeapi"
+},
+"Pixie Plate": {
+"ja": "せいれいプレート",
+"src": "pokeapi"
+},
+"Comet Shard": {
+"ja": "すいせいのかけら",
+"src": "pokeapi"
+},
+"Big Malasada": {
+"ja": "おおきいマラサダ",
+"src": "pokeapi"
+},
+"Casteliacone": {
+"ja": "ヒウンアイス",
+"src": "pokeapi"
+},
+"Lumiose Gale": {
+"ja": "ミアレガレット",
+"src": "pokeapi"
+},
+"Ragecandybar": {
+"ja": "いかりまんじゅう",
+"src": "pokeapi"
+},
+"Old Gateau": {
+"ja": "もりのヨウカン",
+"src": "pokeapi"
+},
+"Skull Fossil": {
+"ja": "ずがいのカセキ",
+"src": "pokeapi"
+},
+"Armor Fossil": {
+"ja": "たてのカセキ",
+"src": "pokeapi"
+},
+"Cover Fossil": {
+"ja": "ふたのカセキ",
+"src": "pokeapi"
+},
+"Plume Fossil": {
+"ja": "はねのカセキ",
+"src": "pokeapi"
+},
+"Jaw Fossil": {
+"ja": "アゴのカセキ",
+"src": "pokeapi"
+},
+"Sail Fossil": {
+"ja": "ヒレのカセキ",
+"src": "pokeapi"
+},
+"Mega Charm": {
+"ja": "メガチャーム",
+"src": "pokeapi"
+},
+"Mega Anklet": {
+"ja": "メガアンクレット",
+"src": "pokeapi"
+},
+"Mega Pendant": {
+"ja": "メガペンダント",
+"src": "pokeapi"
+},
+"Adamant Orb": {
+"ja": "こんごうだま",
+"src": "pokeapi"
+},
+"Lustrous Orb": {
+"ja": "しらたま",
+"src": "pokeapi"
+},
+"Griseous Orb": {
+"ja": "はっきんだま",
+"src": "pokeapi"
+},
+"Gracidea": {
+"ja": "グラシデアのはな",
+"src": "pokeapi"
+},
+"DNA Splicers": {
+"ja": "いでんしのくさび",
+"src": "pokeapi"
+},
+"Reveal Glass": {
+"ja": "うつしかがみ",
+"src": "pokeapi"
+},
+"Occa Berry": {
+"ja": "オッカのみ",
+"src": "pokeapi"
+},
+"Passho Berry": {
+"ja": "イトケのみ",
+"src": "pokeapi"
+},
+"Wacan Berry": {
+"ja": "ソクノのみ",
+"src": "pokeapi"
+},
+"Rindo Berry": {
+"ja": "リンドのみ",
+"src": "pokeapi"
+},
+"Yache Berry": {
+"ja": "ヤチェのみ",
+"src": "pokeapi"
+},
+"Chople Berry": {
+"ja": "ヨプのみ",
+"src": "pokeapi"
+},
+"Kebia Berry": {
+"ja": "ビアーのみ",
+"src": "pokeapi"
+},
+"Shuca Berry": {
+"ja": "シュカのみ",
+"src": "pokeapi"
+},
+"Coba Berry": {
+"ja": "バコウのみ",
+"src": "pokeapi"
+},
+"Payapa Berry": {
+"ja": "ウタンのみ",
+"src": "pokeapi"
+},
+"Tanga Berry": {
+"ja": "タンガのみ",
+"src": "pokeapi"
+},
+"Charti Berry": {
+"ja": "ヨロギのみ",
+"src": "pokeapi"
+},
+"Kasib Berry": {
+"ja": "カシブのみ",
+"src": "pokeapi"
+},
+"Haban Berry": {
+"ja": "ハバンのみ",
+"src": "pokeapi"
+},
+"Colbur Berry": {
+"ja": "ナモのみ",
+"src": "pokeapi"
+},
+"Babiri Berry": {
+"ja": "リリバのみ",
+"src": "pokeapi"
+},
+"Chilan Berry": {
+"ja": "ホズのみ",
+"src": "pokeapi"
+},
+"Micle Berry": {
+"ja": "ミクルのみ",
+"src": "pokeapi"
+},
+"Custap Berry": {
+"ja": "イバンのみ",
+"src": "pokeapi"
+},
+"Jaboca Berry": {
+"ja": "ジャポのみ",
+"src": "pokeapi"
+},
+"Rowap Berry": {
+"ja": "レンブのみ",
+"src": "pokeapi"
+},
+"Roseli Berry": {
+"ja": "ロゼルのみ",
+"src": "pokeapi"
+},
+"Kee Berry": {
+"ja": "アッキのみ",
+"src": "pokeapi"
+},
+"Marang Berry": {
+"ja": "タラプのみ",
+"src": "pokeapi"
+},
+"Absorb Bulb": {
+"ja": "きゅうこん",
+"src": "pokeapi"
+},
+"Air Balloon": {
+"ja": "ふうせん",
+"src": "pokeapi"
+},
+"Binding Band": {
+"ja": "しめつけバンド",
+"src": "pokeapi"
+},
+"Cell Battery": {
+"ja": "じゅうでんち",
+"src": "pokeapi"
+},
+"Eject Button": {
+"ja": "だっしゅつボタン",
+"src": "pokeapi"
+},
+"Float Stone": {
+"ja": "かるいし",
+"src": "pokeapi"
+},
+"Focus Sash": {
+"ja": "きあいのタスキ",
+"src": "pokeapi"
+},
+"Grip Claw": {
+"ja": "ねばりのかぎづめ",
+"src": "pokeapi"
+},
+"Iron Ball": {
+"ja": "くろいてっきゅう",
+"src": "pokeapi"
+},
+"Lagging Tail": {
+"ja": "こうこうのしっぽ",
+"src": "pokeapi"
+},
+"Quick Powder": {
+"ja": "スピードパウダー",
+"src": "pokeapi"
+},
+"Metronome": {
+"ja": "メトロノーム",
+"src": "pokeapi"
+},
+"Muscle Band": {
+"ja": "ちからのハチマキ",
+"src": "pokeapi"
+},
+"Red Card": {
+"ja": "レッドカード",
+"src": "pokeapi"
+},
+"Ring Target": {
+"ja": "ねらいのまと",
+"src": "pokeapi"
+},
+"Shed Shell": {
+"ja": "きれいなぬけがら",
+"src": "pokeapi"
+},
+"Snowball": {
+"ja": "ゆきだま",
+"src": "pokeapi"
+},
+"Sticky Barb": {
+"ja": "くっつきバリ",
+"src": "pokeapi"
+},
+"Wise Glasses": {
+"ja": "ものしりメガネ",
+"src": "pokeapi"
+},
+"Grassy Seed": {
+"ja": "グラスシード",
+"src": "pokeapi"
+},
+"Misty Seed": {
+"ja": "ミストシード",
+"src": "pokeapi"
+},
+"Psychic Seed": {
+"ja": "サイコシード",
+"src": "pokeapi"
+},
+"Normal Gem": {
+"ja": "ノーマルジュエル",
+"src": "pokeapi"
+},
+"Fighting Gem": {
+"ja": "かくとうジュエル",
+"src": "pokeapi"
+},
+"Flying Gem": {
+"ja": "ひこうのジュエル",
+"src": "pokeapi"
+},
+"Poison Gem": {
+"ja": "どくのジュエル",
+"src": "pokeapi"
+},
+"Ground Gem": {
+"ja": "じめんのジュエル",
+"src": "pokeapi"
+},
+"Rock Gem": {
+"ja": "いわのジュエル",
+"src": "pokeapi"
+},
+"Bug Gem": {
+"ja": "むしのジュエル",
+"src": "pokeapi"
+},
+"Ghost Gem": {
+"ja": "ゴーストジュエル",
+"src": "pokeapi"
+},
+"Steel Gem": {
+"ja": "はがねのジュエル",
+"src": "pokeapi"
+},
+"Fire Gem": {
+"ja": "ほのおのジュエル",
+"src": "pokeapi"
+},
+"Water Gem": {
+"ja": "みずのジュエル",
+"src": "pokeapi"
+},
+"Grass Gem": {
+"ja": "くさのジュエル",
+"src": "pokeapi"
+},
+"Electric Gem": {
+"ja": "でんきのジュエル",
+"src": "pokeapi"
+},
+"Psychic Gem": {
+"ja": "エスパージュエル",
+"src": "pokeapi"
+},
+"Ice Gem": {
+"ja": "こおりのジュエル",
+"src": "pokeapi"
+},
+"Dragon Gem": {
+"ja": "ドラゴンジュエル",
+"src": "pokeapi"
+},
+"Dark Gem": {
+"ja": "あくのジュエル",
+"src": "pokeapi"
+},
+"Fairy Gem": {
+"ja": "ようせいジュエル",
+"src": "pokeapi"
+},
+"Bottle Cap": {
+"ja": "ぎんのおうかん",
+"src": "pokeapi"
+},
+"Red Nectar": {
+"ja": "くれないのミツ",
+"src": "pokeapi"
+},
+"Pink Nectar": {
+"ja": "うすもものミツ",
+"src": "pokeapi"
+},
+"Fast Ball": {
+"ja": "スピードボール",
+"src": "pokeapi"
+},
+"Level Ball": {
+"ja": "レベルボール",
+"src": "pokeapi"
+},
+"Lure Ball": {
+"ja": "ルアーボール",
+"src": "pokeapi"
+},
+"Heavy Ball": {
+"ja": "ヘビーボール",
+"src": "pokeapi"
+},
+"Love Ball": {
+"ja": "ラブラブボール",
+"src": "pokeapi"
+},
+"Friend Ball": {
+"ja": "フレンドボール",
+"src": "pokeapi"
+},
+"Moon Ball": {
+"ja": "ムーンボール",
+"src": "pokeapi"
+},
+"Sport Ball": {
+"ja": "コンペボール",
+"src": "pokeapi"
+},
+"Beast Ball": {
+"ja": "ウルトラボール",
+"src": "pokeapi"
+},
+"Dream Ball": {
+"ja": "ドリームボール",
+"src": "pokeapi"
+},
+"Oval Charm": {
+"ja": "まるいおまもり",
+"src": "pokeapi"
+},
+"Shiny Charm": {
+"ja": "ひかるおまもり",
+"src": "pokeapi"
+},
+"Burn Drive": {
+"ja": "ブレイズカセット",
+"src": "pokeapi"
+},
+"Douse Drive": {
+"ja": "アクアカセット",
+"src": "pokeapi"
+},
+"Shock Drive": {
+"ja": "イナズマカセット",
+"src": "pokeapi"
+},
+"Chill Drive": {
+"ja": "フリーズカセット",
+"src": "pokeapi"
+},
+"Rock Memory": {
+"ja": "ロックメモリ",
+"src": "pokeapi"
+},
+"Bug Memory": {
+"ja": "バグメモリ",
+"src": "pokeapi"
+},
+"Ghost Memory": {
+"ja": "ゴーストメモリ",
+"src": "pokeapi"
+},
+"Steel Memory": {
+"ja": "スチールメモリ",
+"src": "pokeapi"
+},
+"Fire Memory": {
+"ja": "ファイヤーメモリ",
+"src": "pokeapi"
+},
+"Water Memory": {
+"ja": "ウオーターメモリ",
+"src": "pokeapi"
+},
+"Grass Memory": {
+"ja": "グラスメモリ",
+"src": "pokeapi"
+},
+"Ice Memory": {
+"ja": "アイスメモリ",
+"src": "pokeapi"
+},
+"Dark Memory": {
+"ja": "ダークメモリ",
+"src": "pokeapi"
+},
+"Fairy Memory": {
+"ja": "フェアリーメモリ",
+"src": "pokeapi"
+},
+"Rainbow Wing": {
+"ja": "にじいろのはね",
+"src": "pokeapi"
+},
+"Silver Wing": {
+"ja": "ぎんいろのはね",
+"src": "pokeapi"
+},
+"Sun Flute": {
+"ja": "たいようのふえ",
+"src": "pokeapi"
+},
+"Moon Flute": {
+"ja": "つきのふえ",
+"src": "pokeapi"
+},
+"Light Stone": {
+"ja": "ライトストーン",
+"src": "pokeapi"
+},
+"Dark Stone": {
+"ja": "ダークストーン",
+"src": "pokeapi"
+},
+"Relic Copper": {
+"ja": "こだいのどうか",
+"src": "pokeapi"
+},
+"Relic Silver": {
+"ja": "こだいのぎんか",
+"src": "pokeapi"
+},
+"Relic Gold": {
+"ja": "こだいのきんか",
+"src": "pokeapi"
+},
+"Relic Vase": {
+"ja": "こだいのツボ",
+"src": "pokeapi"
+},
+"Relic Band": {
+"ja": "こだいのうでわ",
+"src": "pokeapi"
+},
+"Relic Statue": {
+"ja": "こだいのせきぞう",
+"src": "pokeapi"
+},
+"Relic Crown": {
+"ja": "こだいのおうかん",
+"src": "pokeapi"
+},
+"Eject Pack": {
+"ja": "だっしゅつパック",
+"src": "pokeapi"
+},
+"Room Service": {
+"ja": "ルームサービス",
+"src": "pokeapi"
+},
+"Throat Spray": {
+"ja": "のどスプレー",
+"src": "pokeapi"
+},
+"Sweet Apple": {
+"ja": "あまーいりんご",
+"src": "pokeapi"
+},
+"Tart Apple": {
+"ja": "すっぱいりんご",
+"src": "pokeapi"
+},
+"Cracked Pot": {
+"ja": "われたポット",
+"src": "pokeapi"
+},
+"Chipped Pot": {
+"ja": "かけたポット",
+"src": "pokeapi"
+},
+"Berry Sweet": {
+"ja": "ベリーアメざいく",
+"src": "pokeapi"
+},
+"Love Sweet": {
+"ja": "ハートアメざいく",
+"src": "pokeapi"
+},
+"Clover Sweet": {
+"ja": "よつばアメざいく",
+"src": "pokeapi"
+},
+"Flower Sweet": {
+"ja": "おはなアメざいく",
+"src": "pokeapi"
+},
+"Ribbon Sweet": {
+"ja": "リボンアメざいく",
+"src": "pokeapi"
+},
+"Star Sweet": {
+"ja": "スターアメざいく",
+"src": "pokeapi"
+}
+},
+"move_names": {
+"Pound": {
+"ja": "はたく",
+"src": "applied"
+},
+"Karate Chop": {
+"ja": "からてチョップ",
+"src": "applied"
+},
+"Double Slap": {
+"ja": "おうふくビンタ",
+"src": "applied"
+},
+"Comet Punch": {
+"ja": "れんぞくパンチ",
+"src": "applied"
+},
+"Mega Punch": {
+"ja": "メガトンパンチ",
+"src": "applied"
+},
+"Pay Day": {
+"ja": "ネコにこばん",
+"src": "applied"
+},
+"Fire Punch": {
+"ja": "ほのおのパンチ",
+"src": "applied"
+},
+"Ice Punch": {
+"ja": "れいとうパンチ",
+"src": "applied"
+},
+"ThunderPunch": {
+"ja": "かみなりパンチ",
+"src": "applied"
+},
+"Scratch": {
+"ja": "ひっかく",
+"src": "applied"
+},
+"Vise Grip": {
+"ja": "はさむ",
+"src": "applied"
+},
+"Guillotine": {
+"ja": "ハサミギロチン",
+"src": "applied"
+},
+"Razor Wind": {
+"ja": "かまいたち",
+"src": "applied"
+},
+"Swords Dance": {
+"ja": "つるぎのまい",
+"src": "applied"
+},
+"Cut": {
+"ja": "いあいぎり",
+"src": "applied"
+},
+"Gust": {
+"ja": "かぜおこし",
+"src": "applied"
+},
+"Wing Attack": {
+"ja": "つばさでうつ",
+"src": "applied"
+},
+"Whirlwind": {
+"ja": "ふきとばし",
+"src": "applied"
+},
+"Fly": {
+"ja": "そらをとぶ",
+"src": "applied"
+},
+"Bind": {
+"ja": "しめつける",
+"src": "applied"
+},
+"Slam": {
+"ja": "たたきつける",
+"src": "applied"
+},
+"Vine Whip": {
+"ja": "つるのムチ",
+"src": "applied"
+},
+"Stomp": {
+"ja": "ふみつけ",
+"src": "applied"
+},
+"Double Kick": {
+"ja": "にどげり",
+"src": "applied"
+},
+"Mega Kick": {
+"ja": "メガトンキック",
+"src": "applied"
+},
+"Jump Kick": {
+"ja": "とびげり",
+"src": "applied"
+},
+"Rolling Kick": {
+"ja": "まわしげり",
+"src": "applied"
+},
+"Sand Attack": {
+"ja": "すなかけ",
+"src": "applied"
+},
+"Headbutt": {
+"ja": "ずつき",
+"src": "applied"
+},
+"Horn Attack": {
+"ja": "つのでつく",
+"src": "applied"
+},
+"Fury Attack": {
+"ja": "みだれづき",
+"src": "applied"
+},
+"Horn Drill": {
+"ja": "つのドリル",
+"src": "applied"
+},
+"Tackle": {
+"ja": "たいあたり",
+"src": "applied"
+},
+"Body Slam": {
+"ja": "のしかかり",
+"src": "applied"
+},
+"Wrap": {
+"ja": "まきつく",
+"src": "applied"
+},
+"Take Down": {
+"ja": "とっしん",
+"src": "applied"
+},
+"Thrash": {
+"ja": "あばれる",
+"src": "applied"
+},
+"Double-Edge": {
+"ja": "すてみタックル",
+"src": "applied"
+},
+"Tail Whip": {
+"ja": "しっぽをふる",
+"src": "applied"
+},
+"Poison Sting": {
+"ja": "どくばり",
+"src": "applied"
+},
+"Twineedle": {
+"ja": "ダブルニードル",
+"src": "applied"
+},
+"Pin Missile": {
+"ja": "ミサイルばり",
+"src": "applied"
+},
+"Leer": {
+"ja": "にらみつける",
+"src": "applied"
+},
+"Bite": {
+"ja": "かみつく",
+"src": "applied"
+},
+"Growl": {
+"ja": "なきごえ",
+"src": "applied"
+},
+"Roar": {
+"ja": "ほえる",
+"src": "applied"
+},
+"Sing": {
+"ja": "うたう",
+"src": "applied"
+},
+"Supersonic": {
+"ja": "ちょうおんぱ",
+"src": "applied"
+},
+"Sonic Boom": {
+"ja": "ソニックブーム",
+"src": "applied"
+},
+"Disable": {
+"ja": "かなしばり",
+"src": "applied"
+},
+"Acid": {
+"ja": "ようかいえき",
+"src": "applied"
+},
+"Ember": {
+"ja": "ひのこ",
+"src": "applied"
+},
+"Flamethrower": {
+"ja": "かえんほうしゃ",
+"src": "applied"
+},
+"Mist": {
+"ja": "しろいきり",
+"src": "applied"
+},
+"Water Gun": {
+"ja": "みずでっぽう",
+"src": "applied"
+},
+"Hydro Pump": {
+"ja": "ハイドロポンプ",
+"src": "applied"
+},
+"Surf": {
+"ja": "なみのり",
+"src": "applied"
+},
+"Ice Beam": {
+"ja": "れいとうビーム",
+"src": "applied"
+},
+"Blizzard": {
+"ja": "ふぶき",
+"src": "applied"
+},
+"Psybeam": {
+"ja": "サイケこうせん",
+"src": "applied"
+},
+"Bubble Beam": {
+"ja": "バブルこうせん",
+"src": "applied"
+},
+"Aurora Beam": {
+"ja": "オーロラビーム",
+"src": "applied"
+},
+"Hyper Beam": {
+"ja": "はかいこうせん",
+"src": "applied"
+},
+"Peck": {
+"ja": "つつく",
+"src": "applied"
+},
+"Drill Peck": {
+"ja": "ドリルくちばし",
+"src": "applied"
+},
+"Submission": {
+"ja": "じごくぐるま",
+"src": "applied"
+},
+"Low Kick": {
+"ja": "けたぐり",
+"src": "applied"
+},
+"Counter": {
+"ja": "カウンター",
+"src": "applied"
+},
+"Seismic Toss": {
+"ja": "ちきゅうなげ",
+"src": "applied"
+},
+"Strength": {
+"ja": "かいりき",
+"src": "applied"
+},
+"Absorb": {
+"ja": "すいとる",
+"src": "applied"
+},
+"Mega Drain": {
+"ja": "メガドレイン",
+"src": "applied"
+},
+"Leech Seed": {
+"ja": "やどりぎのタネ",
+"src": "applied"
+},
+"Growth": {
+"ja": "せいちょう",
+"src": "applied"
+},
+"Razor Leaf": {
+"ja": "はっぱカッター",
+"src": "applied"
+},
+"Solar Beam": {
+"ja": "ソーラービーム",
+"src": "applied"
+},
+"PoisonPowder": {
+"ja": "どくのこな",
+"src": "applied"
+},
+"Stun Spore": {
+"ja": "しびれごな",
+"src": "applied"
+},
+"Thunderbolt": {
+"ja": "10まんボルト",
+"src": "applied"
+},
+"Sleep Powder": {
+"ja": "ねむりごな",
+"src": "pokeapi"
+},
+"Petal Dance": {
+"ja": "はなびらのまい",
+"src": "pokeapi"
+},
+"String Shot": {
+"ja": "いとをはく",
+"src": "pokeapi"
+},
+"Dragon Rage": {
+"ja": "りゅうのいかり",
+"src": "pokeapi"
+},
+"Fire Spin": {
+"ja": "ほのおのうず",
+"src": "pokeapi"
+},
+"ThunderShock": {
+"ja": "でんきショック",
+"src": "pokeapi"
+},
+"Thunder Wave": {
+"ja": "でんじは",
+"src": "pokeapi"
+},
+"Thunder": {
+"ja": "かみなり",
+"src": "pokeapi"
+},
+"Rock Throw": {
+"ja": "いわおとし",
+"src": "pokeapi"
+},
+"Earthquake": {
+"ja": "じしん",
+"src": "pokeapi"
+},
+"Fissure": {
+"ja": "じわれ",
+"src": "pokeapi"
+},
+"Dig": {
+"ja": "あなをほる",
+"src": "pokeapi"
+},
+"Toxic": {
+"ja": "どくどく",
+"src": "pokeapi"
+},
+"Confusion": {
+"ja": "ねんりき",
+"src": "pokeapi"
+},
+"Psychic": {
+"ja": "サイコキネシス",
+"src": "pokeapi"
+},
+"Hypnosis": {
+"ja": "さいみんじゅつ",
+"src": "pokeapi"
+},
+"Meditate": {
+"ja": "ヨガのポーズ",
+"src": "pokeapi"
+},
+"Agility": {
+"ja": "こうそくいどう",
+"src": "pokeapi"
+},
+"Quick Attack": {
+"ja": "でんこうせっか",
+"src": "pokeapi"
+},
+"Rage": {
+"ja": "いかり",
+"src": "pokeapi"
+},
+"Teleport": {
+"ja": "テレポート",
+"src": "pokeapi"
+},
+"Night Shade": {
+"ja": "ナイトヘッド",
+"src": "pokeapi"
+},
+"Mimic": {
+"ja": "ものまね",
+"src": "pokeapi"
+},
+"Screech": {
+"ja": "いやなおと",
+"src": "pokeapi"
+},
+"Double Team": {
+"ja": "かげぶんしん",
+"src": "pokeapi"
+},
+"Recover": {
+"ja": "じこさいせい",
+"src": "pokeapi"
+},
+"Harden": {
+"ja": "かたくなる",
+"src": "pokeapi"
+},
+"Minimize": {
+"ja": "ちいさくなる",
+"src": "pokeapi"
+},
+"Smokescreen": {
+"ja": "えんまく",
+"src": "pokeapi"
+},
+"Confuse Ray": {
+"ja": "あやしいひかり",
+"src": "pokeapi"
+},
+"Withdraw": {
+"ja": "からにこもる",
+"src": "pokeapi"
+},
+"Defense Curl": {
+"ja": "まるくなる",
+"src": "pokeapi"
+},
+"Barrier": {
+"ja": "バリアー",
+"src": "pokeapi"
+},
+"Light Screen": {
+"ja": "ひかりのかべ",
+"src": "pokeapi"
+},
+"Haze": {
+"ja": "くろいきり",
+"src": "pokeapi"
+},
+"Reflect": {
+"ja": "リフレクター",
+"src": "pokeapi"
+},
+"Focus Energy": {
+"ja": "きあいだめ",
+"src": "pokeapi"
+},
+"Bide": {
+"ja": "がまん",
+"src": "pokeapi"
+},
+"Metronome": {
+"ja": "ゆびをふる",
+"src": "pokeapi"
+},
+"Mirror Move": {
+"ja": "オウムがえし",
+"src": "pokeapi"
+},
+"Selfdestruct": {
+"ja": "じばく",
+"src": "pokeapi"
+},
+"Egg Bomb": {
+"ja": "タマゴばくだん",
+"src": "pokeapi"
+},
+"Lick": {
+"ja": "したでなめる",
+"src": "pokeapi"
+},
+"Smog": {
+"ja": "スモッグ",
+"src": "pokeapi"
+},
+"Sludge": {
+"ja": "ヘドロこうげき",
+"src": "pokeapi"
+},
+"Bone Club": {
+"ja": "ホネこんぼう",
+"src": "pokeapi"
+},
+"Fire Blast": {
+"ja": "だいもんじ",
+"src": "pokeapi"
+},
+"Waterfall": {
+"ja": "たきのぼり",
+"src": "pokeapi"
+},
+"Clamp": {
+"ja": "からではさむ",
+"src": "pokeapi"
+},
+"Swift": {
+"ja": "スピードスター",
+"src": "pokeapi"
+},
+"Skull Bash": {
+"ja": "ロケットずつき",
+"src": "pokeapi"
+},
+"Spike Cannon": {
+"ja": "とげキャノン",
+"src": "pokeapi"
+},
+"Constrict": {
+"ja": "からみつく",
+"src": "pokeapi"
+},
+"Amnesia": {
+"ja": "ドわすれ",
+"src": "pokeapi"
+},
+"Kinesis": {
+"ja": "スプーンまげ",
+"src": "pokeapi"
+},
+"Soft-Boiled": {
+"ja": "タマゴうみ",
+"src": "pokeapi"
+},
+"Hi Jump Kick": {
+"ja": "とびひざげり",
+"src": "pokeapi"
+},
+"Glare": {
+"ja": "へびにらみ",
+"src": "pokeapi"
+},
+"Dream Eater": {
+"ja": "ゆめくい",
+"src": "pokeapi"
+},
+"Poison Gas": {
+"ja": "どくガス",
+"src": "pokeapi"
+},
+"Barrage": {
+"ja": "たまなげ",
+"src": "pokeapi"
+},
+"Leech Life": {
+"ja": "きゅうけつ",
+"src": "pokeapi"
+},
+"Lovely Kiss": {
+"ja": "あくまのキッス",
+"src": "pokeapi"
+},
+"Sky Attack": {
+"ja": "ゴッドバード",
+"src": "pokeapi"
+},
+"Transform": {
+"ja": "へんしん",
+"src": "pokeapi"
+},
+"Bubble": {
+"ja": "あわ",
+"src": "pokeapi"
+},
+"Dizzy Punch": {
+"ja": "ピヨピヨパンチ",
+"src": "pokeapi"
+},
+"Spore": {
+"ja": "キノコのほうし",
+"src": "pokeapi"
+},
+"Flash": {
+"ja": "フラッシュ",
+"src": "pokeapi"
+},
+"Psywave": {
+"ja": "サイコウェーブ",
+"src": "pokeapi"
+},
+"Splash": {
+"ja": "はねる",
+"src": "pokeapi"
+},
+"Acid Armor": {
+"ja": "とける",
+"src": "pokeapi"
+},
+"Crabhammer": {
+"ja": "クラブハンマー",
+"src": "pokeapi"
+},
+"Explosion": {
+"ja": "だいばくはつ",
+"src": "pokeapi"
+},
+"Fury Swipes": {
+"ja": "みだれひっかき",
+"src": "pokeapi"
+},
+"Bonemerang": {
+"ja": "ホネブーメラン",
+"src": "pokeapi"
+},
+"Rest": {
+"ja": "ねむる",
+"src": "pokeapi"
+},
+"Rock Slide": {
+"ja": "いわなだれ",
+"src": "pokeapi"
+},
+"Hyper Fang": {
+"ja": "ひっさつまえば",
+"src": "pokeapi"
+},
+"Sharpen": {
+"ja": "かくばる",
+"src": "pokeapi"
+},
+"Conversion": {
+"ja": "テクスチャー",
+"src": "pokeapi"
+},
+"Tri Attack": {
+"ja": "トライアタック",
+"src": "pokeapi"
+},
+"Super Fang": {
+"ja": "いかりのまえば",
+"src": "pokeapi"
+},
+"Slash": {
+"ja": "きりさく",
+"src": "pokeapi"
+},
+"Substitute": {
+"ja": "みがわり",
+"src": "pokeapi"
+},
+"Struggle": {
+"ja": "わるあがき",
+"src": "pokeapi"
+},
+"Sketch": {
+"ja": "スケッチ",
+"src": "pokeapi"
+},
+"Triple Kick": {
+"ja": "トリプルキック",
+"src": "pokeapi"
+},
+"Thief": {
+"ja": "どろぼう",
+"src": "pokeapi"
+},
+"Spider Web": {
+"ja": "クモのす",
+"src": "pokeapi"
+},
+"Mind Reader": {
+"ja": "こころのめ",
+"src": "pokeapi"
+},
+"Nightmare": {
+"ja": "あくむ",
+"src": "pokeapi"
+},
+"Flame Wheel": {
+"ja": "かえんぐるま",
+"src": "pokeapi"
+},
+"Snore": {
+"ja": "いびき",
+"src": "pokeapi"
+},
+"Curse": {
+"ja": "のろい",
+"src": "pokeapi"
+},
+"Flail": {
+"ja": "じたばた",
+"src": "pokeapi"
+},
+"Conversion 2": {
+"ja": "テクスチャー2",
+"src": "pokeapi"
+},
+"Aeroblast": {
+"ja": "エアロブラスト",
+"src": "pokeapi"
+},
+"Cotton Spore": {
+"ja": "わたほうし",
+"src": "pokeapi"
+},
+"Reversal": {
+"ja": "きしかいせい",
+"src": "pokeapi"
+},
+"Spite": {
+"ja": "うらみ",
+"src": "pokeapi"
+},
+"Powder Snow": {
+"ja": "こなゆき",
+"src": "pokeapi"
+},
+"Protect": {
+"ja": "まもる",
+"src": "pokeapi"
+},
+"Mach Punch": {
+"ja": "マッハパンチ",
+"src": "pokeapi"
+},
+"Scary Face": {
+"ja": "こわいかお",
+"src": "pokeapi"
+},
+"Feint Attack": {
+"ja": "だましうち",
+"src": "pokeapi"
+},
+"Sweet Kiss": {
+"ja": "てんしのキッス",
+"src": "pokeapi"
+},
+"Belly Drum": {
+"ja": "はらだいこ",
+"src": "pokeapi"
+},
+"Sludge Bomb": {
+"ja": "ヘドロばくだん",
+"src": "pokeapi"
+},
+"Mud-Slap": {
+"ja": "どろかけ",
+"src": "pokeapi"
+},
+"Octazooka": {
+"ja": "オクタンほう",
+"src": "pokeapi"
+},
+"Spikes": {
+"ja": "まきびし",
+"src": "pokeapi"
+},
+"Zap Cannon": {
+"ja": "でんじほう",
+"src": "pokeapi"
+},
+"Foresight": {
+"ja": "みやぶる",
+"src": "pokeapi"
+},
+"Destiny Bond": {
+"ja": "みちづれ",
+"src": "pokeapi"
+},
+"Perish Song": {
+"ja": "ほろびのうた",
+"src": "pokeapi"
+},
+"Icy Wind": {
+"ja": "こごえるかぜ",
+"src": "pokeapi"
+},
+"Detect": {
+"ja": "みきり",
+"src": "pokeapi"
+},
+"Bone Rush": {
+"ja": "ボーンラッシュ",
+"src": "pokeapi"
+},
+"Lock-On": {
+"ja": "ロックオン",
+"src": "pokeapi"
+},
+"Outrage": {
+"ja": "げきりん",
+"src": "pokeapi"
+},
+"Sandstorm": {
+"ja": "すなあらし",
+"src": "pokeapi"
+},
+"Giga Drain": {
+"ja": "ギガドレイン",
+"src": "pokeapi"
+},
+"Endure": {
+"ja": "こらえる",
+"src": "pokeapi"
+},
+"Charm": {
+"ja": "あまえる",
+"src": "pokeapi"
+},
+"Rollout": {
+"ja": "ころがる",
+"src": "pokeapi"
+},
+"False Swipe": {
+"ja": "みねうち",
+"src": "pokeapi"
+},
+"Swagger": {
+"ja": "いばる",
+"src": "pokeapi"
+},
+"Milk Drink": {
+"ja": "ミルクのみ",
+"src": "pokeapi"
+},
+"Spark": {
+"ja": "スパーク",
+"src": "pokeapi"
+},
+"Fury Cutter": {
+"ja": "れんぞくぎり",
+"src": "pokeapi"
+},
+"Steel Wing": {
+"ja": "はがねのつばさ",
+"src": "pokeapi"
+},
+"Mean Look": {
+"ja": "くろいまなざし",
+"src": "pokeapi"
+},
+"Attract": {
+"ja": "メロメロ",
+"src": "pokeapi"
+},
+"Sleep Talk": {
+"ja": "ねごと",
+"src": "pokeapi"
+},
+"Heal Bell": {
+"ja": "いやしのすず",
+"src": "pokeapi"
+},
+"Return": {
+"ja": "おんがえし",
+"src": "pokeapi"
+},
+"Present": {
+"ja": "プレゼント",
+"src": "pokeapi"
+},
+"Frustration": {
+"ja": "やつあたり",
+"src": "pokeapi"
+},
+"Safeguard": {
+"ja": "しんぴのまもり",
+"src": "pokeapi"
+},
+"Pain Split": {
+"ja": "いたみわけ",
+"src": "pokeapi"
+},
+"Sacred Fire": {
+"ja": "せいなるほのお",
+"src": "pokeapi"
+},
+"Magnitude": {
+"ja": "マグニチュード",
+"src": "pokeapi"
+},
+"DynamicPunch": {
+"ja": "ばくれつパンチ",
+"src": "pokeapi"
+},
+"Megahorn": {
+"ja": "メガホーン",
+"src": "pokeapi"
+},
+"DragonBreath": {
+"ja": "りゅうのいぶき",
+"src": "pokeapi"
+},
+"Baton Pass": {
+"ja": "バトンタッチ",
+"src": "pokeapi"
+},
+"Encore": {
+"ja": "アンコール",
+"src": "pokeapi"
+},
+"Pursuit": {
+"ja": "おいうち",
+"src": "pokeapi"
+},
+"Rapid Spin": {
+"ja": "こうそくスピン",
+"src": "pokeapi"
+},
+"Sweet Scent": {
+"ja": "あまいかおり",
+"src": "pokeapi"
+},
+"Iron Tail": {
+"ja": "アイアンテール",
+"src": "pokeapi"
+},
+"Metal Claw": {
+"ja": "メタルクロー",
+"src": "pokeapi"
+},
+"Vital Throw": {
+"ja": "あてみなげ",
+"src": "pokeapi"
+},
+"Morning Sun": {
+"ja": "あさのひざし",
+"src": "pokeapi"
+},
+"Synthesis": {
+"ja": "こうごうせい",
+"src": "pokeapi"
+},
+"Moonlight": {
+"ja": "つきのひかり",
+"src": "pokeapi"
+},
+"Hidden Power": {
+"ja": "めざめるパワー",
+"src": "pokeapi"
+},
+"Cross Chop": {
+"ja": "クロスチョップ",
+"src": "pokeapi"
+},
+"Twister": {
+"ja": "たつまき",
+"src": "pokeapi"
+},
+"Rain Dance": {
+"ja": "あまごい",
+"src": "pokeapi"
+},
+"Sunny Day": {
+"ja": "にほんばれ",
+"src": "pokeapi"
+},
+"Crunch": {
+"ja": "かみくだく",
+"src": "pokeapi"
+},
+"Mirror Coat": {
+"ja": "ミラーコート",
+"src": "pokeapi"
+},
+"Psych Up": {
+"ja": "じこあんじ",
+"src": "pokeapi"
+},
+"ExtremeSpeed": {
+"ja": "しんそく",
+"src": "pokeapi"
+},
+"AncientPower": {
+"ja": "げんしのちから",
+"src": "pokeapi"
+},
+"Shadow Ball": {
+"ja": "シャドーボール",
+"src": "pokeapi"
+},
+"Future Sight": {
+"ja": "みらいよち",
+"src": "pokeapi"
+},
+"Rock Smash": {
+"ja": "いわくだき",
+"src": "pokeapi"
+},
+"Whirlpool": {
+"ja": "うずしお",
+"src": "pokeapi"
+},
+"Beat Up": {
+"ja": "ふくろだたき",
+"src": "pokeapi"
+},
+"Fake Out": {
+"ja": "ねこだまし",
+"src": "pokeapi"
+},
+"Uproar": {
+"ja": "さわぐ",
+"src": "pokeapi"
+},
+"Stockpile": {
+"ja": "たくわえる",
+"src": "pokeapi"
+},
+"Spit Up": {
+"ja": "はきだす",
+"src": "pokeapi"
+},
+"Swallow": {
+"ja": "のみこむ",
+"src": "pokeapi"
+},
+"Heat Wave": {
+"ja": "ねっぷう",
+"src": "pokeapi"
+},
+"Hail": {
+"ja": "あられ",
+"src": "pokeapi"
+},
+"Torment": {
+"ja": "いちゃもん",
+"src": "pokeapi"
+},
+"Flatter": {
+"ja": "おだてる",
+"src": "pokeapi"
+},
+"Will-O-Wisp": {
+"ja": "おにび",
+"src": "pokeapi"
+},
+"Memento": {
+"ja": "おきみやげ",
+"src": "pokeapi"
+},
+"Facade": {
+"ja": "からげんき",
+"src": "pokeapi"
+},
+"Focus Punch": {
+"ja": "きあいパンチ",
+"src": "pokeapi"
+},
+"SmellingSalt": {
+"ja": "きつけ",
+"src": "pokeapi"
+},
+"Follow Me": {
+"ja": "このゆびとまれ",
+"src": "pokeapi"
+},
+"Nature Power": {
+"ja": "しぜんのちから",
+"src": "pokeapi"
+},
+"Charge": {
+"ja": "じゅうでん",
+"src": "pokeapi"
+},
+"Taunt": {
+"ja": "ちょうはつ",
+"src": "pokeapi"
+},
+"Helping Hand": {
+"ja": "てだすけ",
+"src": "pokeapi"
+},
+"Trick": {
+"ja": "トリック",
+"src": "pokeapi"
+},
+"Role Play": {
+"ja": "なりきり",
+"src": "pokeapi"
+},
+"Wish": {
+"ja": "ねがいごと",
+"src": "pokeapi"
+},
+"Assist": {
+"ja": "ねこのて",
+"src": "pokeapi"
+},
+"Ingrain": {
+"ja": "ねをはる",
+"src": "pokeapi"
+},
+"Superpower": {
+"ja": "ばかぢから",
+"src": "pokeapi"
+},
+"Magic Coat": {
+"ja": "マジックコート",
+"src": "pokeapi"
+},
+"Recycle": {
+"ja": "リサイクル",
+"src": "pokeapi"
+},
+"Revenge": {
+"ja": "リベンジ",
+"src": "pokeapi"
+},
+"Brick Break": {
+"ja": "かわらわり",
+"src": "pokeapi"
+},
+"Yawn": {
+"ja": "あくび",
+"src": "pokeapi"
+},
+"Knock Off": {
+"ja": "はたきおとす",
+"src": "pokeapi"
+},
+"Endeavor": {
+"ja": "がむしゃら",
+"src": "pokeapi"
+},
+"Eruption": {
+"ja": "ふんか",
+"src": "pokeapi"
+},
+"Skill Swap": {
+"ja": "スキルスワップ",
+"src": "pokeapi"
+},
+"Imprison": {
+"ja": "ふういん",
+"src": "pokeapi"
+},
+"Refresh": {
+"ja": "リフレッシュ",
+"src": "pokeapi"
+},
+"Grudge": {
+"ja": "おんねん",
+"src": "pokeapi"
+},
+"Snatch": {
+"ja": "よこどり",
+"src": "pokeapi"
+},
+"Secret Power": {
+"ja": "ひみつのちから",
+"src": "pokeapi"
+},
+"Dive": {
+"ja": "ダイビング",
+"src": "pokeapi"
+},
+"Arm Thrust": {
+"ja": "つっぱり",
+"src": "pokeapi"
+},
+"Camouflage": {
+"ja": "ほごしょく",
+"src": "pokeapi"
+},
+"Tail Glow": {
+"ja": "ほたるび",
+"src": "pokeapi"
+},
+"Luster Purge": {
+"ja": "ラスターパージ",
+"src": "pokeapi"
+},
+"Mist Ball": {
+"ja": "ミストボール",
+"src": "pokeapi"
+},
+"FeatherDance": {
+"ja": "フェザーダンス",
+"src": "pokeapi"
+},
+"Teeter Dance": {
+"ja": "フラフラダンス",
+"src": "pokeapi"
+},
+"Blaze Kick": {
+"ja": "ブレイズキック",
+"src": "pokeapi"
+},
+"Mud Sport": {
+"ja": "どろあそび",
+"src": "pokeapi"
+},
+"Ice Ball": {
+"ja": "アイスボール",
+"src": "pokeapi"
+},
+"Needle Arm": {
+"ja": "ニードルアーム",
+"src": "pokeapi"
+},
+"Slack Off": {
+"ja": "なまける",
+"src": "pokeapi"
+},
+"Hyper Voice": {
+"ja": "ハイパーボイス",
+"src": "pokeapi"
+},
+"Poison Fang": {
+"ja": "どくどくのキバ",
+"src": "pokeapi"
+},
+"Crush Claw": {
+"ja": "ブレイククロー",
+"src": "pokeapi"
+},
+"Blast Burn": {
+"ja": "ブラストバーン",
+"src": "pokeapi"
+},
+"Hydro Cannon": {
+"ja": "ハイドロカノン",
+"src": "pokeapi"
+},
+"Meteor Mash": {
+"ja": "コメットパンチ",
+"src": "pokeapi"
+},
+"Astonish": {
+"ja": "おどろかす",
+"src": "pokeapi"
+},
+"Weather Ball": {
+"ja": "ウェザーボール",
+"src": "pokeapi"
+},
+"Aromatherapy": {
+"ja": "アロマセラピー",
+"src": "pokeapi"
+},
+"Fake Tears": {
+"ja": "うそなき",
+"src": "pokeapi"
+},
+"Air Cutter": {
+"ja": "エアカッター",
+"src": "pokeapi"
+},
+"Overheat": {
+"ja": "オーバーヒート",
+"src": "pokeapi"
+},
+"Odor Sleuth": {
+"ja": "かぎわける",
+"src": "pokeapi"
+},
+"Rock Tomb": {
+"ja": "がんせきふうじ",
+"src": "pokeapi"
+},
+"Silver Wind": {
+"ja": "ぎんいろのかぜ",
+"src": "pokeapi"
+},
+"Metal Sound": {
+"ja": "きんぞくおん",
+"src": "pokeapi"
+},
+"Grasswhistle": {
+"ja": "くさぶえ",
+"src": "pokeapi"
+},
+"Tickle": {
+"ja": "くすぐる",
+"src": "pokeapi"
+},
+"Cosmic Power": {
+"ja": "コスモパワー",
+"src": "pokeapi"
+},
+"Water Spout": {
+"ja": "しおふき",
+"src": "pokeapi"
+},
+"Signal Beam": {
+"ja": "シグナルビーム",
+"src": "pokeapi"
+},
+"Shadow Punch": {
+"ja": "シャドーパンチ",
+"src": "pokeapi"
+},
+"Extrasensory": {
+"ja": "じんつうりき",
+"src": "pokeapi"
+},
+"Sky Uppercut": {
+"ja": "スカイアッパー",
+"src": "pokeapi"
+},
+"Sand Tomb": {
+"ja": "すなじごく",
+"src": "pokeapi"
+},
+"Sheer Cold": {
+"ja": "ぜったいれいど",
+"src": "pokeapi"
+},
+"Muddy Water": {
+"ja": "だくりゅう",
+"src": "pokeapi"
+},
+"Bullet Seed": {
+"ja": "タネマシンガン",
+"src": "pokeapi"
+},
+"Aerial Ace": {
+"ja": "つばめがえし",
+"src": "pokeapi"
+},
+"Icicle Spear": {
+"ja": "つららばり",
+"src": "pokeapi"
+},
+"Iron Defense": {
+"ja": "てっぺき",
+"src": "pokeapi"
+},
+"Block": {
+"ja": "とおせんぼう",
+"src": "pokeapi"
+},
+"Howl": {
+"ja": "とおぼえ",
+"src": "pokeapi"
+},
+"Dragon Claw": {
+"ja": "ドラゴンクロー",
+"src": "pokeapi"
+},
+"Frenzy Plant": {
+"ja": "ハードプラント",
+"src": "pokeapi"
+},
+"Bulk Up": {
+"ja": "ビルドアップ",
+"src": "pokeapi"
+},
+"Bounce": {
+"ja": "とびはねる",
+"src": "pokeapi"
+},
+"Mud Shot": {
+"ja": "マッドショット",
+"src": "pokeapi"
+},
+"Poison Tail": {
+"ja": "ポイズンテール",
+"src": "pokeapi"
+},
+"Covet": {
+"ja": "ほしがる",
+"src": "pokeapi"
+},
+"Volt Tackle": {
+"ja": "ボルテッカー",
+"src": "pokeapi"
+},
+"Magical Leaf": {
+"ja": "マジカルリーフ",
+"src": "pokeapi"
+},
+"Water Sport": {
+"ja": "みずあそび",
+"src": "pokeapi"
+},
+"Calm Mind": {
+"ja": "めいそう",
+"src": "pokeapi"
+},
+"Leaf Blade": {
+"ja": "リーフブレード",
+"src": "pokeapi"
+},
+"Dragon Dance": {
+"ja": "りゅうのまい",
+"src": "pokeapi"
+},
+"Rock Blast": {
+"ja": "ロックブラスト",
+"src": "pokeapi"
+},
+"Shock Wave": {
+"ja": "でんげきは",
+"src": "pokeapi"
+},
+"Water Pulse": {
+"ja": "みずのはどう",
+"src": "pokeapi"
+},
+"Doom Desire": {
+"ja": "はめつのねがい",
+"src": "pokeapi"
+},
+"Psycho Boost": {
+"ja": "サイコブースト",
+"src": "pokeapi"
+},
+"Air Slash": {
+"ja": "エアスラッシュ",
+"src": "pokeapi"
+},
+"Aqua Jet": {
+"ja": "アクアジェット",
+"src": "pokeapi"
+},
+"Aqua Tail": {
+"ja": "アクアテール",
+"src": "pokeapi"
+},
+"Aura Sphere": {
+"ja": "はどうだん",
+"src": "pokeapi"
+},
+"Avalanche": {
+"ja": "ゆきなだれ",
+"src": "pokeapi"
+},
+"Brave Bird": {
+"ja": "ブレイブバード",
+"src": "pokeapi"
+},
+"Bug Buzz": {
+"ja": "むしのさざめき",
+"src": "pokeapi"
+},
+"Bullet Punch": {
+"ja": "バレットパンチ",
+"src": "pokeapi"
+},
+"Charge Beam": {
+"ja": "チャージビーム",
+"src": "pokeapi"
+},
+"Close Combat": {
+"ja": "インファイト",
+"src": "pokeapi"
+},
+"Cross Poison": {
+"ja": "クロスポイズン",
+"src": "pokeapi"
+},
+"Dark Pulse": {
+"ja": "あくのはどう",
+"src": "pokeapi"
+},
+"Discharge": {
+"ja": "ほうでん",
+"src": "pokeapi"
+},
+"Draco Meteor": {
+"ja": "りゅうせいぐん",
+"src": "pokeapi"
+},
+"Dragon Pulse": {
+"ja": "りゅうのはどう",
+"src": "pokeapi"
+},
+"Drain Punch": {
+"ja": "ドレインパンチ",
+"src": "pokeapi"
+},
+"Earth Power": {
+"ja": "だいちのちから",
+"src": "pokeapi"
+},
+"Energy Ball": {
+"ja": "エナジーボール",
+"src": "pokeapi"
+},
+"Focus Blast": {
+"ja": "きあいだま",
+"src": "pokeapi"
+},
+"Force Palm": {
+"ja": "はっけい",
+"src": "pokeapi"
+},
+"Giga Impact": {
+"ja": "ギガインパクト",
+"src": "pokeapi"
+},
+"Grass Knot": {
+"ja": "くさむすび",
+"src": "pokeapi"
+},
+"Gunk Shot": {
+"ja": "ダストシュート",
+"src": "pokeapi"
+},
+"Hammer Arm": {
+"ja": "アームハンマー",
+"src": "pokeapi"
+},
+"Head Smash": {
+"ja": "もろはのずつき",
+"src": "pokeapi"
+},
+"Ice Shard": {
+"ja": "こおりのつぶて",
+"src": "pokeapi"
+},
+"Iron Head": {
+"ja": "アイアンヘッド",
+"src": "pokeapi"
+},
+"Lava Plume": {
+"ja": "ふんえん",
+"src": "pokeapi"
+},
+"Magnet Bomb": {
+"ja": "マグネットボム",
+"src": "pokeapi"
+},
+"Mud Bomb": {
+"ja": "どろばくだん",
+"src": "pokeapi"
+},
+"Nasty Plot": {
+"ja": "わるだくみ",
+"src": "pokeapi"
+},
+"Night Slash": {
+"ja": "つじぎり",
+"src": "pokeapi"
+},
+"Ominous Wind": {
+"ja": "あやしいかぜ",
+"src": "pokeapi"
+},
+"Power Gem": {
+"ja": "パワージェム",
+"src": "pokeapi"
+},
+"Power Whip": {
+"ja": "パワーウィップ",
+"src": "pokeapi"
+},
+"Psycho Cut": {
+"ja": "サイコカッター",
+"src": "pokeapi"
+},
+"Rock Climb": {
+"ja": "ロッククライム",
+"src": "pokeapi"
+},
+"Rock Polish": {
+"ja": "ロックカット",
+"src": "pokeapi"
+},
+"Rock Wrecker": {
+"ja": "がんせきほう",
+"src": "pokeapi"
+},
+"Roost": {
+"ja": "はねやすめ",
+"src": "pokeapi"
+},
+"Seed Bomb": {
+"ja": "タネばくだん",
+"src": "pokeapi"
+},
+"Shadow Claw": {
+"ja": "シャドークロー",
+"src": "pokeapi"
+},
+"Shadow Sneak": {
+"ja": "かげうち",
+"src": "pokeapi"
+},
+"Vacuum Wave": {
+"ja": "しんくうは",
+"src": "pokeapi"
+},
+"X-Scissor": {
+"ja": "シザークロス",
+"src": "pokeapi"
+},
+"Zen Headbutt": {
+"ja": "しねんのずつき",
+"src": "pokeapi"
+},
+"Switcheroo": {
+"ja": "すりかえ",
+"src": "pokeapi"
+},
+"Drill Run": {
+"ja": "ドリルライナー",
+"src": "pokeapi"
+},
+"Bulldoze": {
+"ja": "じならし",
+"src": "pokeapi"
+},
+"Electroweb": {
+"ja": "エレキネット",
+"src": "pokeapi"
+},
+"Flame Charge": {
+"ja": "ニトロチャージ",
+"src": "pokeapi"
+},
+"Frost Breath": {
+"ja": "こおりのいぶき",
+"src": "pokeapi"
+},
+"Heart Stamp": {
+"ja": "ハートスタンプ",
+"src": "pokeapi"
+},
+"Hone Claws": {
+"ja": "つめとぎ",
+"src": "pokeapi"
+},
+"Horn Leech": {
+"ja": "ウッドホーン",
+"src": "pokeapi"
+},
+"Coil": {
+"ja": "とぐろをまく",
+"src": "pokeapi"
+},
+"Hurricane": {
+"ja": "ぼうふう",
+"src": "pokeapi"
+},
+"Icicle Crash": {
+"ja": "つららおとし",
+"src": "pokeapi"
+},
+"Work Up": {
+"ja": "ふるいたてる",
+"src": "pokeapi"
+},
+"Quiver Dance": {
+"ja": "ちょうのまい",
+"src": "pokeapi"
+},
+"Leaf Tornado": {
+"ja": "グラスミキサー",
+"src": "pokeapi"
+},
+"Low Sweep": {
+"ja": "ローキック",
+"src": "pokeapi"
+},
+"Snarl": {
+"ja": "バークアウト",
+"src": "pokeapi"
+},
+"Struggle Bug": {
+"ja": "むしのていこう",
+"src": "pokeapi"
+},
+"Steamroller": {
+"ja": "ハードローラー",
+"src": "pokeapi"
+},
+"Storm Throw": {
+"ja": "やまあらし",
+"src": "pokeapi"
+},
+"Venoshock": {
+"ja": "ベノムショック",
+"src": "pokeapi"
+},
+"Wild Charge": {
+"ja": "ワイルドボルト",
+"src": "pokeapi"
+},
+"Poison Jab": {
+"ja": "どくづき",
+"src": "pokeapi"
+},
+"Acid Spray": {
+"ja": "アシッドボム",
+"src": "pokeapi"
+},
+"Fiery Dance": {
+"ja": "ほのおのまい",
+"src": "pokeapi"
+},
+"Clear Smog": {
+"ja": "クリアスモッグ",
+"src": "pokeapi"
+},
+"Leaf Storm": {
+"ja": "リーフストーム",
+"src": "pokeapi"
+},
+"Stone Edge": {
+"ja": "ストーンエッジ",
+"src": "pokeapi"
+},
+"Payback": {
+"ja": "しっぺがえし",
+"src": "pokeapi"
+},
+"Fire Fang": {
+"ja": "ほのおのキバ",
+"src": "pokeapi"
+},
+"Ice Fang": {
+"ja": "こおりのキバ",
+"src": "pokeapi"
+},
+"Thunder Fang": {
+"ja": "かみなりのキバ",
+"src": "pokeapi"
+},
+"Flare Blitz": {
+"ja": "フレアドライブ",
+"src": "pokeapi"
+},
+"Inferno": {
+"ja": "れんごく",
+"src": "pokeapi"
+},
+"Hex": {
+"ja": "たたりめ",
+"src": "pokeapi"
+},
+"Dual Chop": {
+"ja": "ダブルチョップ",
+"src": "pokeapi"
+},
+"Double Hit": {
+"ja": "ダブルアタック",
+"src": "pokeapi"
+},
+"Cotton Guard": {
+"ja": "コットンガード",
+"src": "pokeapi"
+},
+"Acrobatics": {
+"ja": "アクロバット",
+"src": "pokeapi"
+},
+"Flame Burst": {
+"ja": "はじけるほのお",
+"src": "pokeapi"
+},
+"U-turn": {
+"ja": "とんぼがえり",
+"src": "pokeapi"
+},
+"Volt Switch": {
+"ja": "ボルトチェンジ",
+"src": "pokeapi"
+},
+"Dragon Tail": {
+"ja": "ドラゴンテール",
+"src": "pokeapi"
+},
+"Circle Throw": {
+"ja": "ともえなげ",
+"src": "pokeapi"
+},
+"Mirror Shot": {
+"ja": "ミラーショット",
+"src": "pokeapi"
+},
+"Wood Hammer": {
+"ja": "ウッドハンマー",
+"src": "pokeapi"
+},
+"Heal Pulse": {
+"ja": "いやしのはどう",
+"src": "pokeapi"
+},
+"Flash Cannon": {
+"ja": "ラスターカノン",
+"src": "pokeapi"
+},
+"Bug Bite": {
+"ja": "むしくい",
+"src": "pokeapi"
+},
+"Pluck": {
+"ja": "ついばむ",
+"src": "pokeapi"
+},
+"Shell Smash": {
+"ja": "からをやぶる",
+"src": "pokeapi"
+},
+"Rage Powder": {
+"ja": "いかりのこな",
+"src": "pokeapi"
+},
+"Wake-Up Slap": {
+"ja": "めざましビンタ",
+"src": "pokeapi"
+},
+"Razor Shell": {
+"ja": "シェルブレード",
+"src": "pokeapi"
+},
+"Copycat": {
+"ja": "まねっこ",
+"src": "pokeapi"
+},
+"Miracle Eye": {
+"ja": "ミラクルアイ",
+"src": "pokeapi"
+},
+"Sucker Punch": {
+"ja": "ふいうち",
+"src": "pokeapi"
+},
+"Scald": {
+"ja": "ねっとう",
+"src": "pokeapi"
+},
+"Brine": {
+"ja": "しおみず",
+"src": "pokeapi"
+},
+"Fairy Wind": {
+"ja": "ようせいのかぜ",
+"src": "pokeapi"
+},
+"Doll Eyes": {
+"ja": "つぶらなひとみ",
+"src": "pokeapi"
+},
+"Play Rough": {
+"ja": "じゃれつく",
+"src": "pokeapi"
+},
+"Moonblast": {
+"ja": "ムーンフォース",
+"src": "pokeapi"
+},
+"Dazzle Gleam": {
+"ja": "マジカルシャイン",
+"src": "pokeapi"
+},
+"Stealth Rock": {
+"ja": "ステルスロック",
+"src": "pokeapi"
+},
+"Toxic Spikes": {
+"ja": "どくびし",
+"src": "pokeapi"
+},
+"Healing Wish": {
+"ja": "いやしのねがい",
+"src": "pokeapi"
+},
+"Lunar Dance": {
+"ja": "みかづきのまい",
+"src": "pokeapi"
+},
+"Tailwind": {
+"ja": "おいかぜ",
+"src": "pokeapi"
+},
+"Boomburst": {
+"ja": "ばくおんぱ",
+"src": "pokeapi"
+},
+"Incinerate": {
+"ja": "やきつくす",
+"src": "pokeapi"
+},
+"Worry Seed": {
+"ja": "なやみのタネ",
+"src": "pokeapi"
+},
+"Gastro Acid": {
+"ja": "いえき",
+"src": "pokeapi"
+},
+"Geomancy": {
+"ja": "ジオコントロール",
+"src": "pokeapi"
+},
+"Rototiller": {
+"ja": "たがやす",
+"src": "pokeapi"
+},
+"Shift Gear": {
+"ja": "ギアチェンジ",
+"src": "pokeapi"
+},
+"Sticky Web": {
+"ja": "ねばねばネット",
+"src": "pokeapi"
+},
+"Stored Power": {
+"ja": "アシストパワー",
+"src": "pokeapi"
+},
+"Acupressure": {
+"ja": "つぼをつく",
+"src": "pokeapi"
+},
+"Punishment": {
+"ja": "おしおき",
+"src": "pokeapi"
+},
+"Assurance": {
+"ja": "ダメおし",
+"src": "pokeapi"
+},
+"Dragon Rush": {
+"ja": "ドラゴンダイブ",
+"src": "pokeapi"
+},
+"Dark Void": {
+"ja": "ダークホール",
+"src": "pokeapi"
+},
+"Feint": {
+"ja": "フェイント",
+"src": "pokeapi"
+},
+"PhantomForce": {
+"ja": "ゴーストダイブ",
+"src": "pokeapi"
+},
+"Play Nice": {
+"ja": "なかよくする",
+"src": "pokeapi"
+},
+"Roar of Time": {
+"ja": "ときのほうこう",
+"src": "pokeapi"
+},
+"Spacial Rend": {
+"ja": "あくうせつだん",
+"src": "pokeapi"
+},
+"Magma Storm": {
+"ja": "マグマストーム",
+"src": "pokeapi"
+},
+"Final Gambit": {
+"ja": "いのちがけ",
+"src": "pokeapi"
+},
+"Shadow Force": {
+"ja": "シャドーダイブ",
+"src": "pokeapi"
+},
+"Nuzzle": {
+"ja": "ほっぺすりすり",
+"src": "pokeapi"
+},
+"Retaliate": {
+"ja": "かたきうち",
+"src": "pokeapi"
+},
+"Judgment": {
+"ja": "さばきのつぶて",
+"src": "pokeapi"
+},
+"Freeze-Dry": {
+"ja": "フリーズドライ",
+"src": "pokeapi"
+},
+"Psyshock": {
+"ja": "サイコショック",
+"src": "pokeapi"
+},
+"Round": {
+"ja": "りんしょう",
+"src": "pokeapi"
+},
+"Tail Slap": {
+"ja": "スイープビンタ",
+"src": "pokeapi"
+},
+"Gear Grind": {
+"ja": "ギアソーサー",
+"src": "pokeapi"
+},
+"Natural Gift": {
+"ja": "しぜんのめぐみ",
+"src": "pokeapi"
+},
+"Chip Away": {
+"ja": "なしくずし",
+"src": "pokeapi"
+},
+"Smack Down": {
+"ja": "うちおとす",
+"src": "pokeapi"
+},
+"Space Hole": {
+"ja": "いじげんホール",
+"src": "pokeapi"
+},
+"Gyro Ball": {
+"ja": "ジャイロボール",
+"src": "pokeapi"
+},
+"Space Fury": {
+"ja": "いじげんラッシュ",
+"src": "pokeapi"
+},
+"Attack Order": {
+"ja": "こうげきしれい",
+"src": "pokeapi"
+},
+"Defend Order": {
+"ja": "ぼうぎょしれい",
+"src": "pokeapi"
+},
+"Heal Order": {
+"ja": "かいふくしれい",
+"src": "pokeapi"
+},
+"Captivate": {
+"ja": "ゆうわく",
+"src": "pokeapi"
+},
+"Defog": {
+"ja": "きりばらい",
+"src": "pokeapi"
+},
+"Origin Pulse": {
+"ja": "こんげんのはどう",
+"src": "pokeapi"
+},
+"Guard Swap": {
+"ja": "ガードスワップ",
+"src": "pokeapi"
+},
+"Metal Burst": {
+"ja": "メタルバースト",
+"src": "pokeapi"
+},
+"Me First": {
+"ja": "さきどり",
+"src": "pokeapi"
+},
+"Power Swap": {
+"ja": "パワースワップ",
+"src": "pokeapi"
+},
+"Power Trick": {
+"ja": "パワートリック",
+"src": "pokeapi"
+},
+"Psycho Shift": {
+"ja": "サイコシフト",
+"src": "pokeapi"
+},
+"Wring Out": {
+"ja": "しぼりとる",
+"src": "pokeapi"
+},
+"Kings Shield": {
+"ja": "キングシールド",
+"src": "pokeapi"
+},
+"Psystrike": {
+"ja": "サイコブレイク",
+"src": "pokeapi"
+},
+"Autotomize": {
+"ja": "ボディパージ",
+"src": "pokeapi"
+},
+"DiamondStorm": {
+"ja": "ダイヤストーム",
+"src": "pokeapi"
+},
+"Sludge Wave": {
+"ja": "ヘドロウェーブ",
+"src": "pokeapi"
+},
+"Heavy Slam": {
+"ja": "ヘビーボンバー",
+"src": "pokeapi"
+},
+"Synchronoise": {
+"ja": "シンクロノイズ",
+"src": "pokeapi"
+},
+"Electro Ball": {
+"ja": "エレキボール",
+"src": "pokeapi"
+},
+"Foul Play": {
+"ja": "イカサマ",
+"src": "pokeapi"
+},
+"Entrainment": {
+"ja": "なかまづくり",
+"src": "pokeapi"
+},
+"Night Daze": {
+"ja": "ナイトバースト",
+"src": "pokeapi"
+},
+"Echoed Voice": {
+"ja": "エコーボイス",
+"src": "pokeapi"
+},
+"Land’s Wrath": {
+"ja": "グランドフォース",
+"src": "pokeapi"
+},
+"OblivionWing": {
+"ja": "デスウイング",
+"src": "pokeapi"
+},
+"Heart Swap": {
+"ja": "ハートスワップ",
+"src": "pokeapi"
+},
+"Crush Grip": {
+"ja": "にぎりつぶす",
+"src": "pokeapi"
+},
+"Sacred Sword": {
+"ja": "せいなるつるぎ",
+"src": "pokeapi"
+},
+"Heat Crash": {
+"ja": "ヒートスタンプ",
+"src": "pokeapi"
+},
+"Head Charge": {
+"ja": "アフロブレイク",
+"src": "pokeapi"
+},
+"Techno Blast": {
+"ja": "テクノバスター",
+"src": "pokeapi"
+},
+"Relic Song": {
+"ja": "いにしえのうた",
+"src": "pokeapi"
+},
+"Secret Sword": {
+"ja": "しんぴのつるぎ",
+"src": "pokeapi"
+},
+"Glaciate": {
+"ja": "こごえるせかい",
+"src": "pokeapi"
+},
+"Bolt Strike": {
+"ja": "らいげき",
+"src": "pokeapi"
+},
+"Blue Flare": {
+"ja": "あおいほのお",
+"src": "pokeapi"
+},
+"Freeze Shock": {
+"ja": "フリーズボルト",
+"src": "pokeapi"
+},
+"Ice Burn": {
+"ja": "コールドフレア",
+"src": "pokeapi"
+},
+"V-create": {
+"ja": "Vジェネレート",
+"src": "pokeapi"
+},
+"Fusion Flare": {
+"ja": "クロスフレイム",
+"src": "pokeapi"
+},
+"Fusion Bolt": {
+"ja": "クロスサンダー",
+"src": "pokeapi"
+},
+"Fell Stinger": {
+"ja": "とどめばり",
+"src": "pokeapi"
+},
+"Noble Roar": {
+"ja": "おたけび",
+"src": "pokeapi"
+},
+"DragonAscent": {
+"ja": "ガリョウテンセイ",
+"src": "pokeapi"
+},
+"Parting Shot": {
+"ja": "すてゼリフ",
+"src": "pokeapi"
+},
+"Topsy-Turvy": {
+"ja": "ひっくりかえす",
+"src": "pokeapi"
+},
+"Core Enforce": {
+"ja": "コアパニッシャー",
+"src": "pokeapi"
+},
+"Chatter": {
+"ja": "おしゃべり",
+"src": "pokeapi"
+},
+"Confide": {
+"ja": "ないしょばなし",
+"src": "pokeapi"
+},
+"Mystic Fire": {
+"ja": "マジカルフレイム",
+"src": "pokeapi"
+},
+"Spiky Shield": {
+"ja": "ニードルガード",
+"src": "pokeapi"
+},
+"EerieImpulse": {
+"ja": "かいでんぱ",
+"src": "pokeapi"
+},
+"Hold Back": {
+"ja": "てかげん",
+"src": "pokeapi"
+},
+"Infestation": {
+"ja": "まとわりつく",
+"src": "pokeapi"
+},
+"1000 Waves": {
+"ja": "サウザンウェーブ",
+"src": "pokeapi"
+},
+"Para Charge": {
+"ja": "パラボラチャージ",
+"src": "pokeapi"
+},
+"Searing Shot": {
+"ja": "かえんだん",
+"src": "pokeapi"
+},
+"Seed Flare": {
+"ja": "シードフレア",
+"src": "pokeapi"
+},
+"Accelerock": {
+"ja": "アクセルロック",
+"src": "pokeapi"
+},
+"Anchor Shot": {
+"ja": "アンカーショット",
+"src": "pokeapi"
+},
+"Aurora Veil": {
+"ja": "オーロラベール",
+"src": "pokeapi"
+},
+"Baneful Bunk": {
+"ja": "トーチカ",
+"src": "pokeapi"
+},
+"Beak Blast": {
+"ja": "くちばしキャノン",
+"src": "pokeapi"
+},
+"Brutal Swing": {
+"ja": "ぶんまわす",
+"src": "pokeapi"
+},
+"Burn Up": {
+"ja": "もえつきる",
+"src": "pokeapi"
+},
+"Clang Scales": {
+"ja": "スケイルノイズ",
+"src": "pokeapi"
+},
+"Dark Lariat": {
+"ja": "DDラリアット",
+"src": "pokeapi"
+},
+"Draco Hammer": {
+"ja": "ドラゴンハンマー",
+"src": "pokeapi"
+},
+"Fire Lash": {
+"ja": "ほのおのムチ",
+"src": "pokeapi"
+},
+"First Press": {
+"ja": "であいがしら",
+"src": "pokeapi"
+},
+"Fleur Cannon": {
+"ja": "フルールカノン",
+"src": "pokeapi"
+},
+"Gear Up": {
+"ja": "アシストギア",
+"src": "pokeapi"
+},
+"Ice Hammer": {
+"ja": "アイスハンマー",
+"src": "pokeapi"
+},
+"Laser Focus": {
+"ja": "とぎすます",
+"src": "pokeapi"
+},
+"Leafage": {
+"ja": "このは",
+"src": "pokeapi"
+},
+"Liquidation": {
+"ja": "アクアブレイク",
+"src": "pokeapi"
+},
+"Lunge": {
+"ja": "とびかかる",
+"src": "pokeapi"
+},
+"Geist Beam": {
+"ja": "シャドーレイ",
+"src": "pokeapi"
+},
+"Multi-Attack": {
+"ja": "マルチアタック",
+"src": "pokeapi"
+},
+"Pollen Puff": {
+"ja": "かふんだんご",
+"src": "pokeapi"
+},
+"Power Trip": {
+"ja": "つけあがる",
+"src": "pokeapi"
+},
+"Prism Laser": {
+"ja": "プリズムレーザー",
+"src": "pokeapi"
+},
+"Psychic Fang": {
+"ja": "サイコファング",
+"src": "pokeapi"
+},
+"Purify": {
+"ja": "じょうか",
+"src": "pokeapi"
+},
+"Revel Dance": {
+"ja": "めざめるダンス",
+"src": "pokeapi"
+},
+"Shadow Bone": {
+"ja": "シャドーボーン",
+"src": "pokeapi"
+},
+"Shell Trap": {
+"ja": "トラップシェル",
+"src": "pokeapi"
+},
+"Shore Up": {
+"ja": "すなあつめ",
+"src": "pokeapi"
+},
+"Smart Strike": {
+"ja": "スマートホーン",
+"src": "pokeapi"
+},
+"Solar Blade": {
+"ja": "ソーラーブレード",
+"src": "pokeapi"
+},
+"Sparkle Aria": {
+"ja": "うたかたのアリア",
+"src": "pokeapi"
+},
+"Spect Thief": {
+"ja": "シャドースチール",
+"src": "pokeapi"
+},
+"Speed Swap": {
+"ja": "スピードスワップ",
+"src": "pokeapi"
+},
+"Spotlight": {
+"ja": "スポットライト",
+"src": "pokeapi"
+},
+"Strength Sap": {
+"ja": "ちからをすいとる",
+"src": "pokeapi"
+},
+"Sunsteel Ram": {
+"ja": "メテオドライブ",
+"src": "pokeapi"
+},
+"Teary Look": {
+"ja": "なみだめ",
+"src": "pokeapi"
+},
+"Throat Chop": {
+"ja": "じごくづき",
+"src": "pokeapi"
+},
+"Toxic Thread": {
+"ja": "どくのいと",
+"src": "pokeapi"
+},
+"Trop Kick": {
+"ja": "トロピカルキック",
+"src": "pokeapi"
+},
+"Zing Zap": {
+"ja": "びりびりちくちく",
+"src": "pokeapi"
+},
+"Elec Terrain": {
+"ja": "エレキフィールド",
+"src": "pokeapi"
+},
+"GrassTerrain": {
+"ja": "グラスフィールド",
+"src": "pokeapi"
+},
+"Mist Terrain": {
+"ja": "ミストフィールド",
+"src": "pokeapi"
+},
+"Psyc Terrain": {
+"ja": "サイコフィールド",
+"src": "pokeapi"
+},
+"Grass Pledge": {
+"ja": "くさのちかい",
+"src": "pokeapi"
+},
+"Fire Pledge": {
+"ja": "ほのおのちかい",
+"src": "pokeapi"
+},
+"Water Pledge": {
+"ja": "みずのちかい",
+"src": "pokeapi"
+},
+"Trick Room": {
+"ja": "トリックルーム",
+"src": "pokeapi"
+},
+"Magic Room": {
+"ja": "マジックルーム",
+"src": "pokeapi"
+},
+"Wonder Room": {
+"ja": "ワンダールーム",
+"src": "pokeapi"
+},
+"Mat Block": {
+"ja": "たたみがえし",
+"src": "pokeapi"
+},
+"Quick Guard": {
+"ja": "ファストガード",
+"src": "pokeapi"
+},
+"Wide Guard": {
+"ja": "ワイドガード",
+"src": "pokeapi"
+},
+"Aqua Ring": {
+"ja": "アクアリング",
+"src": "pokeapi"
+},
+"Aroma Mist": {
+"ja": "アロマミスト",
+"src": "pokeapi"
+},
+"Belch": {
+"ja": "ゲップ",
+"src": "pokeapi"
+},
+"Bestow": {
+"ja": "ギフトパス",
+"src": "pokeapi"
+},
+"Fling": {
+"ja": "なげつける",
+"src": "pokeapi"
+},
+"Flying Press": {
+"ja": "フライングプレス",
+"src": "pokeapi"
+},
+"Gravity": {
+"ja": "じゅうりょく",
+"src": "pokeapi"
+},
+"Guard Split": {
+"ja": "ガードシェア",
+"src": "pokeapi"
+},
+"Heal Block": {
+"ja": "かいふくふうじ",
+"src": "pokeapi"
+},
+"Ion Deluge": {
+"ja": "プラズマシャワー",
+"src": "pokeapi"
+},
+"Lucky Chant": {
+"ja": "おまじない",
+"src": "pokeapi"
+},
+"Magnet Rise": {
+"ja": "でんじふゆう",
+"src": "pokeapi"
+},
+"Magnet Flux": {
+"ja": "じばそうさ",
+"src": "pokeapi"
+},
+"Powder": {
+"ja": "ふんじん",
+"src": "pokeapi"
+},
+"Power Split": {
+"ja": "パワーシェア",
+"src": "pokeapi"
+},
+"Reflect Type": {
+"ja": "ミラータイプ",
+"src": "pokeapi"
+},
+"Simple Beam": {
+"ja": "シンプルビーム",
+"src": "pokeapi"
+},
+"Soak": {
+"ja": "みずびたし",
+"src": "pokeapi"
+},
+"Telekinesis": {
+"ja": "テレキネシス",
+"src": "pokeapi"
+},
+"TrickoTreat": {
+"ja": "ハロウィン",
+"src": "pokeapi"
+},
+"Venom Drench": {
+"ja": "ベノムトラップ",
+"src": "pokeapi"
+},
+"Woods Curse": {
+"ja": "もりののろい",
+"src": "pokeapi"
+},
+"Mind Blown": {
+"ja": "ビックリヘッド",
+"src": "pokeapi"
+},
+"PhotonGeyser": {
+"ja": "フォトンゲイザー",
+"src": "pokeapi"
+},
+"Plasma Fists": {
+"ja": "プラズマフィスト",
+"src": "pokeapi"
+},
+"Electrify": {
+"ja": "そうでん",
+"src": "pokeapi"
+},
+"Embargo": {
+"ja": "さしおさえ",
+"src": "pokeapi"
+},
+"Fairy Lock": {
+"ja": "フェアリーロック",
+"src": "pokeapi"
+},
+"Light o Ruin": {
+"ja": "はめつのひかり",
+"src": "pokeapi"
+},
+"Trump Card": {
+"ja": "きりふだ",
+"src": "pokeapi"
+},
+"After You": {
+"ja": "おさきにどうぞ",
+"src": "pokeapi"
+},
+"Instruct": {
+"ja": "さいはい",
+"src": "pokeapi"
+},
+"Quash": {
+"ja": "さきおくり",
+"src": "pokeapi"
+},
+"Happy Hour": {
+"ja": "ハッピータイム",
+"src": "pokeapi"
+},
+"Double Iron": {
+"ja": "ダブルパンツァー",
+"src": "pokeapi"
+},
+"Last Resort": {
+"ja": "とっておき",
+"src": "pokeapi"
+},
+"Sky Drop": {
+"ja": "フリーフォール",
+"src": "pokeapi"
+},
+"Celebrate": {
+"ja": "おいわい",
+"src": "pokeapi"
+},
+"Hold Hands": {
+"ja": "てをつなぐ",
+"src": "pokeapi"
+},
+"Snipe Shot": {
+"ja": "ねらいうち",
+"src": "pokeapi"
+},
+"Jaw Lock": {
+"ja": "くらいつく",
+"src": "pokeapi"
+},
+"Stuff Cheeks": {
+"ja": "ほおばる",
+"src": "pokeapi"
+},
+"No Retreat": {
+"ja": "はいすいのじん",
+"src": "pokeapi"
+},
+"Tar Shot": {
+"ja": "タールショット",
+"src": "pokeapi"
+},
+"Magic Powder": {
+"ja": "まほうのこな",
+"src": "pokeapi"
+},
+"Dragon Darts": {
+"ja": "ドラゴンアロー",
+"src": "pokeapi"
+},
+"Teatime": {
+"ja": "おちゃかい",
+"src": "pokeapi"
+},
+"Octolock": {
+"ja": "たこがため",
+"src": "pokeapi"
+},
+"Bolt Beak": {
+"ja": "でんげきくちばし",
+"src": "pokeapi"
+},
+"FishiousRend": {
+"ja": "エラがみ",
+"src": "pokeapi"
+},
+"Court Change": {
+"ja": "コートチェンジ",
+"src": "pokeapi"
+},
+"Clang Soul": {
+"ja": "ソウルビート",
+"src": "pokeapi"
+},
+"Body Press": {
+"ja": "ボディプレス",
+"src": "pokeapi"
+},
+"Decorate": {
+"ja": "デコレーション",
+"src": "pokeapi"
+},
+"Drum Beating": {
+"ja": "ドラムアタック",
+"src": "pokeapi"
+},
+"Snap Trap": {
+"ja": "トラバサミ",
+"src": "pokeapi"
+},
+"Pyro Ball": {
+"ja": "かえんボール",
+"src": "pokeapi"
+},
+"Aura Wheel": {
+"ja": "オーラぐるま",
+"src": "pokeapi"
+},
+"Break Swipe": {
+"ja": "ワイドブレイカー",
+"src": "pokeapi"
+},
+"Branch Poke": {
+"ja": "えだづき",
+"src": "pokeapi"
+},
+"Overdrive": {
+"ja": "オーバードライブ",
+"src": "pokeapi"
+},
+"Apple Acid": {
+"ja": "りんごさん",
+"src": "pokeapi"
+},
+"Grav Apple": {
+"ja": "Gのちから",
+"src": "pokeapi"
+},
+"Spirit Break": {
+"ja": "ソウルクラッシュ",
+"src": "pokeapi"
+},
+"Life Dew": {
+"ja": "いのちのしずく",
+"src": "pokeapi"
+},
+"Obstruct": {
+"ja": "ブロッキング",
+"src": "pokeapi"
+},
+"Eternabeam": {
+"ja": "ムゲンダイビーム",
+"src": "pokeapi"
+},
+"Steel Beam": {
+"ja": "てっていこうせん",
+"src": "pokeapi"
+},
+"Expand Force": {
+"ja": "ワイドフォース",
+"src": "pokeapi"
+},
+"Steel Roller": {
+"ja": "アイアンローラー",
+"src": "pokeapi"
+},
+"Scale Shot": {
+"ja": "スケイルショット",
+"src": "pokeapi"
+},
+"Meteor Beam": {
+"ja": "メテオビーム",
+"src": "pokeapi"
+},
+"ShellSideArm": {
+"ja": "シェルアームズ",
+"src": "pokeapi"
+},
+"MistyExplode": {
+"ja": "ミストバースト",
+"src": "pokeapi"
+},
+"Grassy Glide": {
+"ja": "グラススライダー",
+"src": "pokeapi"
+},
+"Rising Volt": {
+"ja": "ライジングボルト",
+"src": "pokeapi"
+},
+"TerrainPulse": {
+"ja": "だいちのはどう",
+"src": "pokeapi"
+},
+"SkitterSmack": {
+"ja": "はいよるいちげき",
+"src": "pokeapi"
+},
+"Lash Out": {
+"ja": "うっぷんばらし",
+"src": "pokeapi"
+},
+"Poltergeist": {
+"ja": "ポルターガイスト",
+"src": "pokeapi"
+},
+"Coaching": {
+"ja": "コーチング",
+"src": "pokeapi"
+},
+"Flip Turn": {
+"ja": "クイックターン",
+"src": "pokeapi"
+},
+"Triple Axel": {
+"ja": "トリプルアクセル",
+"src": "pokeapi"
+},
+"DualWingbeat": {
+"ja": "ダブルウイング",
+"src": "pokeapi"
+},
+"Scorch Sands": {
+"ja": "ねっさのだいち",
+"src": "pokeapi"
+},
+"Jungle Heal": {
+"ja": "ジャングルヒール",
+"src": "pokeapi"
+},
+"Wicked Blow": {
+"ja": "あんこくきょうだ",
+"src": "pokeapi"
+},
+"SurgeStrikes": {
+"ja": "すいりゅうれんだ",
+"src": "pokeapi"
+},
+"Thunder Kick": {
+"ja": "らいめいげり",
+"src": "pokeapi"
+},
+"Fiery Wrath": {
+"ja": "もえあがるいかり",
+"src": "pokeapi"
+},
+"Eerie Spell": {
+"ja": "ぶきみなじゅもん",
+"src": "pokeapi"
+},
+"Thunder Cage": {
+"ja": "サンダープリズン",
+"src": "pokeapi"
+},
+"DragonEnergy": {
+"ja": "ドラゴンエナジー",
+"src": "pokeapi"
+},
+"GlacialLance": {
+"ja": "ブリザードランス",
+"src": "pokeapi"
+},
+"Dire Claw": {
+"ja": "フェイタルクロー",
+"src": "pokeapi"
+},
+"PsyshieldRam": {
+"ja": "バリアーラッシュ",
+"src": "pokeapi"
+},
+"Power Shift": {
+"ja": "パワーシフト",
+"src": "pokeapi"
+},
+"Stone Axe": {
+"ja": "がんせきアックス",
+"src": "pokeapi"
+},
+"Mystic Power": {
+"ja": "しんぴのちから",
+"src": "pokeapi"
+},
+"Raging Fury": {
+"ja": "だいふんげき",
+"src": "pokeapi"
+},
+"Wave Crash": {
+"ja": "ウェーブタックル",
+"src": "pokeapi"
+},
+"Chloroblast": {
+"ja": "クロロブラスト",
+"src": "pokeapi"
+},
+"MountainGale": {
+"ja": "ひょうざんおろし",
+"src": "pokeapi"
+},
+"VictoryDance": {
+"ja": "しょうりのまい",
+"src": "pokeapi"
+},
+"HeadlongRush": {
+"ja": "ぶちかまし",
+"src": "pokeapi"
+},
+"Barb Barrage": {
+"ja": "どくばりセンボン",
+"src": "pokeapi"
+},
+"Esper Wing": {
+"ja": "オーラウイング",
+"src": "pokeapi"
+},
+"BitterMalice": {
+"ja": "うらみつらみ",
+"src": "pokeapi"
+},
+"Shelter": {
+"ja": "たてこもる",
+"src": "pokeapi"
+},
+"TripleArrows": {
+"ja": "3ぼんのや",
+"src": "pokeapi"
+},
+"InfernalRage": {
+"ja": "ひゃっきやこう",
+"src": "pokeapi"
+},
+"Endless Edge": {
+"ja": "ひけん‧ちえなみ",
+"src": "pokeapi"
+},
+"Lunar Bless": {
+"ja": "みかづきのいのり",
+"src": "pokeapi"
+},
+"Take Heart": {
+"ja": "ブレイブチャージ",
+"src": "pokeapi"
+}
+},
+"ability_names": {
+"Stench": {
+"ja": "あくしゅう",
+"src": "applied"
+},
+"Drizzle": {
+"ja": "あめふらし",
+"src": "applied"
+},
+"Speed Boost": {
+"ja": "かそく",
+"src": "applied"
+},
+"Battle Armor": {
+"ja": "カブトアーマー",
+"src": "applied"
+},
+"Sturdy": {
+"ja": "がんじょう",
+"src": "applied"
+},
+"Damp": {
+"ja": "しめりけ",
+"src": "applied"
+},
+"Limber": {
+"ja": "じゅうなん",
+"src": "applied"
+},
+"Sand Veil": {
+"ja": "すながくれ",
+"src": "applied"
+},
+"Static": {
+"ja": "せいでんき",
+"src": "applied"
+},
+"Volt Absorb": {
+"ja": "ちくでん",
+"src": "applied"
+},
+"Water Absorb": {
+"ja": "ちょすい",
+"src": "applied"
+},
+"Oblivious": {
+"ja": "どんかん",
+"src": "applied"
+},
+"Cloud Nine": {
+"ja": "ノーてんき",
+"src": "applied"
+},
+"Compound Eyes": {
+"ja": "ふくがん",
+"src": "applied"
+},
+"Insomnia": {
+"ja": "ふみん",
+"src": "applied"
+},
+"Color Change": {
+"ja": "へんしょく",
+"src": "applied"
+},
+"Immunity": {
+"ja": "めんえき",
+"src": "applied"
+},
+"Flash Fire": {
+"ja": "もらいび",
+"src": "applied"
+},
+"Shield Dust": {
+"ja": "りんぷん",
+"src": "applied"
+},
+"Own Tempo": {
+"ja": "マイペース",
+"src": "applied"
+},
+"Suction Cups": {
+"ja": "きゅうばん",
+"src": "applied"
+},
+"Intimidate": {
+"ja": "いかく",
+"src": "applied"
+},
+"Shadow Tag": {
+"ja": "かげふみ",
+"src": "applied"
+},
+"Rough Skin": {
+"ja": "さめはだ",
+"src": "applied"
+},
+"Wonder Guard": {
+"ja": "ふしぎなまもり",
+"src": "applied"
+},
+"Levitate": {
+"ja": "ふゆう",
+"src": "applied"
+},
+"Effect Spore": {
+"ja": "ほうし",
+"src": "applied"
+},
+"Synchronize": {
+"ja": "シンクロ",
+"src": "applied"
+},
+"Clear Body": {
+"ja": "クリアボディ",
+"src": "applied"
+},
+"Natural Cure": {
+"ja": "しぜんかいふく",
+"src": "applied"
+},
+"Lightning Rod": {
+"ja": "ひらいしん",
+"src": "applied"
+},
+"Serene Grace": {
+"ja": "てんのめぐみ",
+"src": "applied"
+},
+"Swift Swim": {
+"ja": "すいすい",
+"src": "applied"
+},
+"Chlorophyll": {
+"ja": "ようりょくそ",
+"src": "applied"
+},
+"Illuminate": {
+"ja": "はっこう",
+"src": "applied"
+},
+"Trace": {
+"ja": "トレース",
+"src": "applied"
+},
+"Huge Power": {
+"ja": "ちからもち",
+"src": "applied"
+},
+"Poison Point": {
+"ja": "どくのトゲ",
+"src": "applied"
+},
+"Inner Focus": {
+"ja": "せいしんりょく",
+"src": "applied"
+},
+"Magma Armor": {
+"ja": "マグマのよろい",
+"src": "applied"
+},
+"Water Veil": {
+"ja": "みずのベール",
+"src": "applied"
+},
+"Magnet Pull": {
+"ja": "じりょく",
+"src": "applied"
+},
+"Soundproof": {
+"ja": "ぼうおん",
+"src": "applied"
+},
+"Rain Dish": {
+"ja": "あめうけざら",
+"src": "applied"
+},
+"Sand Stream": {
+"ja": "すなおこし",
+"src": "applied"
+},
+"Pressure": {
+"ja": "プレッシャー",
+"src": "applied"
+},
+"Thick Fat": {
+"ja": "あついしぼう",
+"src": "applied"
+},
+"Early Bird": {
+"ja": "はやおき",
+"src": "applied"
+},
+"Flame Body": {
+"ja": "ほのおのからだ",
+"src": "applied"
+},
+"Run Away": {
+"ja": "にげあし",
+"src": "pokeapi"
+},
+"Keen Eye": {
+"ja": "するどいめ",
+"src": "pokeapi"
+},
+"Hyper Cutter": {
+"ja": "かいりきバサミ",
+"src": "pokeapi"
+},
+"Pickup": {
+"ja": "ものひろい",
+"src": "pokeapi"
+},
+"Truant": {
+"ja": "なまけ",
+"src": "pokeapi"
+},
+"Hustle": {
+"ja": "はりきり",
+"src": "pokeapi"
+},
+"Cute Charm": {
+"ja": "メロメロボディ",
+"src": "pokeapi"
+},
+"Plus": {
+"ja": "プラス",
+"src": "pokeapi"
+},
+"Minus": {
+"ja": "マイナス",
+"src": "pokeapi"
+},
+"Forecast": {
+"ja": "てんきや",
+"src": "pokeapi"
+},
+"Sticky Hold": {
+"ja": "ねんちゃく",
+"src": "pokeapi"
+},
+"Shed Skin": {
+"ja": "だっぴ",
+"src": "pokeapi"
+},
+"Guts": {
+"ja": "こんじょう",
+"src": "pokeapi"
+},
+"Marvel Scale": {
+"ja": "ふしぎなうろこ",
+"src": "pokeapi"
+},
+"Liquid Ooze": {
+"ja": "ヘドロえき",
+"src": "pokeapi"
+},
+"Overgrow": {
+"ja": "しんりょく",
+"src": "pokeapi"
+},
+"Blaze": {
+"ja": "もうか",
+"src": "pokeapi"
+},
+"Torrent": {
+"ja": "げきりゅう",
+"src": "pokeapi"
+},
+"Swarm": {
+"ja": "むしのしらせ",
+"src": "pokeapi"
+},
+"Rock Head": {
+"ja": "いしあたま",
+"src": "pokeapi"
+},
+"Drought": {
+"ja": "ひでり",
+"src": "pokeapi"
+},
+"Arena Trap": {
+"ja": "ありじごく",
+"src": "pokeapi"
+},
+"Transistor": {
+"ja": "トランジスタ",
+"src": "pokeapi"
+},
+"Dragon’s Maw": {
+"ja": "りゅうのあぎと",
+"src": "pokeapi"
+},
+"Neutralize Gas": {
+"ja": "かがくへんかガス",
+"src": "pokeapi"
+},
+"Shell Armor": {
+"ja": "シェルアーマー",
+"src": "pokeapi"
+},
+"Hunger Switch": {
+"ja": "はらぺこスイッチ",
+"src": "pokeapi"
+},
+"Sweet Veil": {
+"ja": "スイートベール",
+"src": "pokeapi"
+},
+"Skill Link": {
+"ja": "スキルリンク",
+"src": "pokeapi"
+},
+"Motor Drive": {
+"ja": "でんきエンジン",
+"src": "pokeapi"
+},
+"Multiscale": {
+"ja": "マルチスケイル",
+"src": "pokeapi"
+},
+"Technician": {
+"ja": "テクニシャン",
+"src": "pokeapi"
+},
+"Scrappy": {
+"ja": "きもったま",
+"src": "pokeapi"
+},
+"Super Luck": {
+"ja": "きょううん",
+"src": "pokeapi"
+},
+"Sniper": {
+"ja": "スナイパー",
+"src": "pokeapi"
+},
+"Regenerator": {
+"ja": "さいせいりょく",
+"src": "pokeapi"
+},
+"Prankster": {
+"ja": "いたずらごころ",
+"src": "pokeapi"
+},
+"Adaptability": {
+"ja": "てきおうりょく",
+"src": "pokeapi"
+},
+"Big Pecks": {
+"ja": "はとむね",
+"src": "pokeapi"
+},
+"Magic Bounce": {
+"ja": "マジックミラー",
+"src": "pokeapi"
+},
+"Reckless": {
+"ja": "すてみ",
+"src": "pokeapi"
+},
+"Sheer Force": {
+"ja": "ちからずく",
+"src": "pokeapi"
+},
+"Iron Fist": {
+"ja": "てつのこぶし",
+"src": "pokeapi"
+},
+"Rivalry": {
+"ja": "とうそうしん",
+"src": "pokeapi"
+},
+"Sand Force": {
+"ja": "すなのちから",
+"src": "pokeapi"
+},
+"Solar Power": {
+"ja": "サンパワー",
+"src": "pokeapi"
+},
+"Heatproof": {
+"ja": "たいねつ",
+"src": "pokeapi"
+},
+"Dry Skin": {
+"ja": "かんそうはだ",
+"src": "pokeapi"
+},
+"Tinted Lens": {
+"ja": "いろめがね",
+"src": "pokeapi"
+},
+"Unseen Fist": {
+"ja": "ふかしのこぶし",
+"src": "pokeapi"
+},
+"Filter": {
+"ja": "フィルター",
+"src": "pokeapi"
+},
+"Infiltrator": {
+"ja": "すりぬけ",
+"src": "pokeapi"
+},
+"Download": {
+"ja": "ダウンロード",
+"src": "pokeapi"
+},
+"Poison Heal": {
+"ja": "ポイズンヒール",
+"src": "pokeapi"
+},
+"Ice Body": {
+"ja": "アイスボディ",
+"src": "pokeapi"
+},
+"Moody": {
+"ja": "ムラっけ",
+"src": "pokeapi"
+},
+"Hydration": {
+"ja": "うるおいボディ",
+"src": "pokeapi"
+},
+"Healer": {
+"ja": "いやしのこころ",
+"src": "pokeapi"
+},
+"Snow Cloak": {
+"ja": "ゆきがくれ",
+"src": "pokeapi"
+},
+"Tangled Feet": {
+"ja": "ちどりあし",
+"src": "pokeapi"
+},
+"Snow Warning": {
+"ja": "ゆきふらし",
+"src": "pokeapi"
+},
+"Quick Feet": {
+"ja": "はやあし",
+"src": "pokeapi"
+},
+"Sap Sipper": {
+"ja": "そうしょく",
+"src": "pokeapi"
+},
+"Overcoat": {
+"ja": "ぼうじん",
+"src": "pokeapi"
+},
+"Magic Guard": {
+"ja": "マジックガード",
+"src": "pokeapi"
+},
+"Bulletproof": {
+"ja": "ぼうだん",
+"src": "pokeapi"
+},
+"Gale Wings": {
+"ja": "はやてのつばさ",
+"src": "pokeapi"
+},
+"Moxie": {
+"ja": "じしんかじょう",
+"src": "pokeapi"
+},
+"Aftermath": {
+"ja": "ゆうばく",
+"src": "pokeapi"
+},
+"Cursed Body": {
+"ja": "のろわれボディ",
+"src": "pokeapi"
+},
+"Gooey": {
+"ja": "ぬめぬめ",
+"src": "pokeapi"
+},
+"Mummy": {
+"ja": "ミイラ",
+"src": "pokeapi"
+},
+"Grim Neigh": {
+"ja": "くろのいななき",
+"src": "pokeapi"
+},
+"Sand Rush": {
+"ja": "すなかき",
+"src": "pokeapi"
+},
+"Analytic": {
+"ja": "アナライズ",
+"src": "pokeapi"
+},
+"No Guard": {
+"ja": "ノーガード",
+"src": "pokeapi"
+},
+"Mega Launcher": {
+"ja": "メガランチャー",
+"src": "pokeapi"
+},
+"Tough Claws": {
+"ja": "かたいツメ",
+"src": "pokeapi"
+},
+"Strong Jaw": {
+"ja": "がんじょうあご",
+"src": "pokeapi"
+},
+"Victory Star": {
+"ja": "しょうりのほし",
+"src": "pokeapi"
+},
+"Storm Drain": {
+"ja": "よびみず",
+"src": "pokeapi"
+},
+"Dark Aura": {
+"ja": "ダークオーラ",
+"src": "pokeapi"
+},
+"Fairy Aura": {
+"ja": "フェアリーオーラ",
+"src": "pokeapi"
+},
+"Aura Break": {
+"ja": "オーラブレイク",
+"src": "pokeapi"
+},
+"Refrigerate": {
+"ja": "フリーズスキン",
+"src": "pokeapi"
+},
+"Pixilate": {
+"ja": "フェアリースキン",
+"src": "pokeapi"
+},
+"Aerilate": {
+"ja": "スカイスキン",
+"src": "pokeapi"
+},
+"Normalize": {
+"ja": "ノーマルスキン",
+"src": "pokeapi"
+},
+"Unburden": {
+"ja": "かるわざ",
+"src": "pokeapi"
+},
+"Simple": {
+"ja": "たんじゅん",
+"src": "pokeapi"
+},
+"Unaware": {
+"ja": "てんねん",
+"src": "pokeapi"
+},
+"Defiant": {
+"ja": "まけんき",
+"src": "pokeapi"
+},
+"Competitive": {
+"ja": "かちき",
+"src": "pokeapi"
+},
+"Defeatist": {
+"ja": "よわき",
+"src": "pokeapi"
+},
+"Slow Start": {
+"ja": "スロースタート",
+"src": "pokeapi"
+},
+"Toxic Boost": {
+"ja": "どくぼうそう",
+"src": "pokeapi"
+},
+"Flare Boost": {
+"ja": "ねつぼうそう",
+"src": "pokeapi"
+},
+"Fur Coat": {
+"ja": "ファーコート",
+"src": "pokeapi"
+},
+"Wonder Skin": {
+"ja": "ミラクルスキン",
+"src": "pokeapi"
+},
+"Protean": {
+"ja": "へんげんじざい",
+"src": "pokeapi"
+},
+"Parental Bond": {
+"ja": "おやこあい",
+"src": "pokeapi"
+},
+"Mold Breaker": {
+"ja": "かたやぶり",
+"src": "pokeapi"
+},
+"Zen Mode": {
+"ja": "ダルマモード",
+"src": "pokeapi"
+},
+"Battle Bond": {
+"ja": "きずなへんげ",
+"src": "pokeapi"
+},
+"Beast Boost": {
+"ja": "ビーストブースト",
+"src": "pokeapi"
+},
+"Corrosion": {
+"ja": "ふしょく",
+"src": "pokeapi"
+},
+"Disguise": {
+"ja": "ばけのかわ",
+"src": "pokeapi"
+},
+"Emergency Exit": {
+"ja": "ききかいひ",
+"src": "pokeapi"
+},
+"Fluffy": {
+"ja": "もふもふ",
+"src": "pokeapi"
+},
+"Steely Spirit": {
+"ja": "はがねのせいしん",
+"src": "pokeapi"
+},
+"Perish Body": {
+"ja": "ほろびのボディ",
+"src": "pokeapi"
+},
+"Power Construct": {
+"ja": "スワームチェンジ",
+"src": "pokeapi"
+},
+"Prism Armor": {
+"ja": "プリズムアーマー",
+"src": "pokeapi"
+},
+"RKS System": {
+"ja": "ARシステム",
+"src": "pokeapi"
+},
+"Schooling": {
+"ja": "ぎょぐん",
+"src": "pokeapi"
+},
+"Shadow Shield": {
+"ja": "ファントムガード",
+"src": "pokeapi"
+},
+"Shields Down": {
+"ja": "リミットシールド",
+"src": "pokeapi"
+},
+"Slush Rush": {
+"ja": "ゆきかき",
+"src": "pokeapi"
+},
+"Soul-Heart": {
+"ja": "ソウルハート",
+"src": "pokeapi"
+},
+"Stamina": {
+"ja": "じきゅうりょく",
+"src": "pokeapi"
+},
+"Steelworker": {
+"ja": "はがねつかい",
+"src": "pokeapi"
+},
+"Full Metal Body": {
+"ja": "メタルプロテクト",
+"src": "pokeapi"
+},
+"Triage": {
+"ja": "ヒーリングシフト",
+"src": "pokeapi"
+},
+"Water Bubble": {
+"ja": "すいほう",
+"src": "pokeapi"
+},
+"Water Compact": {
+"ja": "みずがため",
+"src": "pokeapi"
+},
+"Stall": {
+"ja": "あとだし",
+"src": "pokeapi"
+},
+"Multitype": {
+"ja": "マルチタイプ",
+"src": "pokeapi"
+},
+"Electric Surge": {
+"ja": "エレキメイカー",
+"src": "pokeapi"
+},
+"Grassy Surge": {
+"ja": "グラスメイカー",
+"src": "pokeapi"
+},
+"Misty Surge": {
+"ja": "ミストメイカー",
+"src": "pokeapi"
+},
+"Psychic Surge": {
+"ja": "サイコメイカー",
+"src": "pokeapi"
+},
+"Surge Surfer": {
+"ja": "サーフテール",
+"src": "pokeapi"
+},
+"Grass Pelt": {
+"ja": "くさのけがわ",
+"src": "pokeapi"
+},
+"Anger Point": {
+"ja": "いかりのつぼ",
+"src": "pokeapi"
+},
+"Anticipation": {
+"ja": "きけんよち",
+"src": "pokeapi"
+},
+"Forewarn": {
+"ja": "よちむ",
+"src": "pokeapi"
+},
+"Frisk": {
+"ja": "おみとおし",
+"src": "pokeapi"
+},
+"Contrary": {
+"ja": "あまのじゃく",
+"src": "pokeapi"
+},
+"Unnerve": {
+"ja": "きんちょうかん",
+"src": "pokeapi"
+},
+"Weak Armor": {
+"ja": "くだけるよろい",
+"src": "pokeapi"
+},
+"Heavy Metal": {
+"ja": "ヘビィメタル",
+"src": "pokeapi"
+},
+"Light Metal": {
+"ja": "ライトメタル",
+"src": "pokeapi"
+},
+"Steadfast": {
+"ja": "ふくつのこころ",
+"src": "pokeapi"
+},
+"Imposter": {
+"ja": "かわりもの",
+"src": "pokeapi"
+},
+"Justified": {
+"ja": "せいぎのこころ",
+"src": "pokeapi"
+},
+"Rattled": {
+"ja": "びびり",
+"src": "pokeapi"
+},
+"Merciless": {
+"ja": "ひとでなし",
+"src": "pokeapi"
+},
+"Aroma Veil": {
+"ja": "アロマベール",
+"src": "pokeapi"
+},
+"Flower Veil": {
+"ja": "フラワーベール",
+"src": "pokeapi"
+},
+"Leaf Guard": {
+"ja": "リーフガード",
+"src": "pokeapi"
+},
+"Klutz": {
+"ja": "ぶきよう",
+"src": "pokeapi"
+},
+"Flower Gift": {
+"ja": "フラワーギフト",
+"src": "pokeapi"
+},
+"Bad Dreams": {
+"ja": "ナイトメア",
+"src": "pokeapi"
+},
+"Pickpocket": {
+"ja": "わるいてぐせ",
+"src": "pokeapi"
+},
+"Poison Touch": {
+"ja": "どくしゅ",
+"src": "pokeapi"
+},
+"Magician": {
+"ja": "マジシャン",
+"src": "pokeapi"
+},
+"Stance Change": {
+"ja": "バトルスイッチ",
+"src": "pokeapi"
+},
+"Primordial Sea": {
+"ja": "はじまりのうみ",
+"src": "pokeapi"
+},
+"Desolate Land": {
+"ja": "おわりのだいち",
+"src": "pokeapi"
+},
+"Delta Stream": {
+"ja": "デルタストリーム",
+"src": "pokeapi"
+},
+"Gorilla Tactics": {
+"ja": "ごりむちゅう",
+"src": "pokeapi"
+},
+"Berserk": {
+"ja": "ぎゃくじょう",
+"src": "pokeapi"
+},
+"Long Reach": {
+"ja": "えんかく",
+"src": "pokeapi"
+},
+"Liquid Voice": {
+"ja": "うるおいボイス",
+"src": "pokeapi"
+},
+"Quick Draw": {
+"ja": "クイックドロウ",
+"src": "pokeapi"
+},
+"Innards Out": {
+"ja": "とびだすなかみ",
+"src": "pokeapi"
+},
+"Dazzling": {
+"ja": "ビビッドボディ",
+"src": "pokeapi"
+},
+"Gluttony": {
+"ja": "くいしんぼう",
+"src": "pokeapi"
+},
+"Honey Gather": {
+"ja": "みつあつめ",
+"src": "pokeapi"
+},
+"Friend Guard": {
+"ja": "フレンドガード",
+"src": "pokeapi"
+},
+"Harvest": {
+"ja": "しゅうかく",
+"src": "pokeapi"
+},
+"Telepathy": {
+"ja": "テレパシー",
+"src": "pokeapi"
+},
+"Illusion": {
+"ja": "イリュージョン",
+"src": "pokeapi"
+},
+"Cheek Pouch": {
+"ja": "ほおぶくろ",
+"src": "pokeapi"
+},
+"Symbiosis": {
+"ja": "きょうせい",
+"src": "pokeapi"
+},
+"Stakeout": {
+"ja": "はりこみ",
+"src": "pokeapi"
+},
+"Comatose": {
+"ja": "ぜったいねむり",
+"src": "pokeapi"
+},
+"Dancer": {
+"ja": "おどりこ",
+"src": "pokeapi"
+},
+"Battery": {
+"ja": "バッテリー",
+"src": "pokeapi"
+},
+"Receiver": {
+"ja": "レシーバー",
+"src": "pokeapi"
+},
+"Neuroforce": {
+"ja": "ブレインフォース",
+"src": "pokeapi"
+},
+"Galvanize": {
+"ja": "エレキスキン",
+"src": "pokeapi"
+},
+"Intrepid Sword": {
+"ja": "ふとうのけん",
+"src": "pokeapi"
+},
+"Ball Fetch": {
+"ja": "たまひろい",
+"src": "pokeapi"
+},
+"Cotton Down": {
+"ja": "わたげ",
+"src": "pokeapi"
+},
+"Mirror Armor": {
+"ja": "ミラーアーマー",
+"src": "pokeapi"
+},
+"Gulp Missile": {
+"ja": "うのミサイル",
+"src": "pokeapi"
+},
+"Stalwart": {
+"ja": "すじがねいり",
+"src": "pokeapi"
+},
+"Steam Engine": {
+"ja": "じょうききかん",
+"src": "pokeapi"
+},
+"Punk Rock": {
+"ja": "パンクロック",
+"src": "pokeapi"
+},
+"Sand Spit": {
+"ja": "すなはき",
+"src": "pokeapi"
+},
+"Ice Scales": {
+"ja": "こおりのりんぷん",
+"src": "pokeapi"
+},
+"Ripen": {
+"ja": "じゅくせい",
+"src": "pokeapi"
+},
+"Ice Face": {
+"ja": "アイスフェイス",
+"src": "pokeapi"
+},
+"Power Spot": {
+"ja": "パワースポット",
+"src": "pokeapi"
+},
+"Mimicry": {
+"ja": "ぎたい",
+"src": "pokeapi"
+},
+"Screen Cleaner": {
+"ja": "バリアフリー",
+"src": "pokeapi"
+},
+"Pastel Veil": {
+"ja": "パステルベール",
+"src": "pokeapi"
+},
+"Air Lock": {
+"ja": "エアロック",
+"src": "pokeapi"
+},
+"Vital Spirit": {
+"ja": "やるき",
+"src": "pokeapi"
+},
+"White Smoke": {
+"ja": "しろいけむり",
+"src": "pokeapi"
+},
+"Pure Power": {
+"ja": "ヨガパワー",
+"src": "pokeapi"
+},
+"Iron Barbs": {
+"ja": "てつのトゲ",
+"src": "pokeapi"
+},
+"Solid Rock": {
+"ja": "ハードロック",
+"src": "pokeapi"
+},
+"Turboblaze": {
+"ja": "ターボブレイズ",
+"src": "pokeapi"
+},
+"Teravolt": {
+"ja": "テラボルテージ",
+"src": "pokeapi"
+},
+"Chilling Neigh": {
+"ja": "しろのいななき",
+"src": "pokeapi"
+},
+"Libero": {
+"ja": "リベロ",
+"src": "pokeapi"
+},
+"Tangling Hair": {
+"ja": "カーリーヘアー",
+"src": "pokeapi"
+},
+"Wimp Out": {
+"ja": "にげごし",
+"src": "pokeapi"
+},
+"Queenly Majesty": {
+"ja": "じょおうのいげん",
+"src": "pokeapi"
+},
+"Propeller Tail": {
+"ja": "スクリューおびれ",
+"src": "pokeapi"
+}
+},
+"trainer_classes": {
+"[pokemon-glyph-1][pokemon-glyph-2] Trainer": {
+"ja": "\\pk\\mnトレーナー",
+"src": "applied"
+},
+"Light of Ruin Leader": {
+"ja": "はめつのひかりリーダー",
+"src": "applied"
+},
+"Agent": {
+"ja": "エージェント",
+"src": "applied"
+},
+"Waiter": {
+"ja": "ウェイター",
+"src": "applied"
+},
+"Waitress": {
+"ja": "ウェイトレス",
+"src": "applied"
+},
+"Interviewer": {
+"ja": "インタビュアー",
+"src": "applied"
+},
+"Idol": {
+"ja": "アイドル",
+"src": "applied"
+},
+"Terror Granbull": {
+"ja": "きょうふのグランブル",
+"src": "applied"
+},
+"Black Ferrothorn": {
+"ja": "ブラックナットレイ",
+"src": "applied"
+},
+"Black Ferrothorn Boss": {
+"ja": "ブラックナットレイのボス",
+"src": "applied"
+},
+"Frontier Brain": {
+"ja": "フロンティアブレーン",
+"src": "applied"
+},
+"Science Society": {
+"ja": "かがくきょうかい",
+"src": "applied"
+},
+"Sinnoh Leader": {
+"ja": "シンオウリーダー",
+"src": "applied"
+},
+"Light of Ruin Admin": {
+"ja": "はめつのひかりだんかんぶ",
+"src": "applied"
+},
+"Light of Ruin": {
+"ja": "はめつのひかり",
+"src": "applied"
+}
+},
+"nature_names": {
+"Hardy": {
+"ja": "がんばりや",
+"src": "applied"
+},
+"Lonely": {
+"ja": "さみしがり",
+"src": "applied"
+},
+"Brave": {
+"ja": "ゆうかん",
+"src": "applied"
+},
+"Adamant": {
+"ja": "いじっぱり",
+"src": "applied"
+},
+"Naughty": {
+"ja": "やんちゃ",
+"src": "applied"
+},
+"Bold": {
+"ja": "ずぶとい",
+"src": "applied"
+},
+"Docile": {
+"ja": "すなお",
+"src": "applied"
+},
+"Relaxed": {
+"ja": "のんき",
+"src": "applied"
+},
+"Impish": {
+"ja": "わんぱく",
+"src": "applied"
+},
+"Lax": {
+"ja": "のうてんき",
+"src": "applied"
+},
+"Timid": {
+"ja": "おくびょう",
+"src": "applied"
+},
+"Hasty": {
+"ja": "せっかち",
+"src": "applied"
+},
+"Serious": {
+"ja": "まじめ",
+"src": "applied"
+},
+"Jolly": {
+"ja": "ようき",
+"src": "applied"
+},
+"Naive": {
+"ja": "むじゃき",
+"src": "applied"
+},
+"Modest": {
+"ja": "ひかえめ",
+"src": "applied"
+},
+"Mild": {
+"ja": "おっとり",
+"src": "applied"
+},
+"Quiet": {
+"ja": "れいせい",
+"src": "applied"
+},
+"Bashful": {
+"ja": "てれや",
+"src": "applied"
+},
+"Rash": {
+"ja": "うっかりや",
+"src": "applied"
+},
+"Calm": {
+"ja": "おだやか",
+"src": "applied"
+},
+"Gentle": {
+"ja": "おとなしい",
+"src": "applied"
+},
+"Sassy": {
+"ja": "なまいき",
+"src": "applied"
+},
+"Careful": {
+"ja": "しんちょう",
+"src": "pokeapi"
+},
+"Quirky": {
+"ja": "きまぐれ",
+"src": "pokeapi"
+}
+},
+"habitat_names": {
+"Grassland Pokémon": {
+"ja": "そうげんの ポケモン",
+"src": "applied"
+},
+"Forest Pokémon": {
+"ja": "もりの ポケモン",
+"src": "applied"
+},
+"Water’s-edge Pokémon": {
+"ja": "みずべの ポケモン",
+"src": "applied"
+}
+},
+"map_names": {
+"Frozen Heights": {
+"ja": "フローズンハイツ",
+"src": "applied"
+},
+"Bellin Town": {
+"ja": "ベリンタウン",
+"src": "applied"
+},
+"Dresco Town": {
+"ja": "ドレスコタウン",
+"src": "applied"
+},
+"Crater Town": {
+"ja": "クレータータウン",
+"src": "applied"
+},
+"Blizzard City": {
+"ja": "ブリザードシティ",
+"src": "applied"
+},
+"Tehl Town": {
+"ja": "テルタウン",
+"src": "applied"
+},
+"Fallshore City": {
+"ja": "フォールショアシティ",
+"src": "applied"
+},
+"Epidimy Town": {
+"ja": "エピディミータウン",
+"src": "applied"
+},
+"Tarmigan Town": {
+"ja": "ターミガンタウン",
+"src": "applied"
+},
+"INDIGO PLATEAU": {
+"ja": "セキエイこうげん",
+"src": "applied"
+},
+"Dehara City": {
+"ja": "デハラシティ",
+"src": "applied"
+},
+"Route 4": {
+"ja": "4ばんどうろ",
+"src": "applied"
+},
+"Route 10": {
+"ja": "10ばんどうろ",
+"src": "applied"
+},
+"Route 1": {
+"ja": "1ばんどうろ",
+"src": "applied"
+},
+"Route 2": {
+"ja": "2ばんどうろ",
+"src": "applied"
+},
+"Route 3": {
+"ja": "3ばんどうろ",
+"src": "applied"
+},
+"Ruins of Void": {
+"ja": "ボイドいせき",
+"src": "applied"
+},
+"Route 5": {
+"ja": "5ばんどうろ",
+"src": "applied"
+},
+"Route 6": {
+"ja": "6ばんどうろ",
+"src": "applied"
+},
+"Route 7": {
+"ja": "7ばんどうろ",
+"src": "applied"
+},
+"Route 8": {
+"ja": "8ばんどうろ",
+"src": "applied"
+},
+"Route 9": {
+"ja": "9ばんどうろ",
+"src": "applied"
+},
+"ROUTE 10": {
+"ja": "10ばんどうろ",
+"src": "applied"
+},
+"Route 11": {
+"ja": "11ばんどうろ",
+"src": "applied"
+},
+"Route 12": {
+"ja": "12ばんどうろ",
+"src": "applied"
+},
+"Route 13": {
+"ja": "13ばんどうろ",
+"src": "applied"
+},
+"Route 14": {
+"ja": "14ばんどうろ",
+"src": "applied"
+},
+"Route 15": {
+"ja": "15ばんどうろ",
+"src": "applied"
+},
+"Route 16": {
+"ja": "16ばんどうろ",
+"src": "applied"
+},
+"Route 17": {
+"ja": "17ばんどうろ",
+"src": "applied"
+},
+"Route 18": {
+"ja": "18ばんどうろ",
+"src": "applied"
+},
+"Seaport City": {
+"ja": "シーポートシティ",
+"src": "applied"
+},
+"Antisis City": {
+"ja": "アンティシスシティ",
+"src": "applied"
+}
+},
+"glossary": {
+"Borrius Region": {
+"ja": "ボーリウスちほう",
+"src": "region"
+},
+"Borrius": {
+"ja": "ボーリウス",
+"src": "region"
+},
+"Dehara City": {
+"ja": "デハラシティ",
+"src": "place"
+},
+"Pokémon Unbound": {
+"ja": "ポケモン アンバウンド",
+"src": "title"
+},
+"Unbound": {
+"ja": "アンバウンド",
+"src": "title"
+},
+"A Hero's Journey": {
+"ja": "ヒーローのたび",
+"src": "mission"
+},
+"A Hero’s Journey": {
+"ja": "ヒーローのたび",
+"src": "mission"
+},
+"A Heroine's Journey": {
+"ja": "ヒロインのたび",
+"src": "mission"
+},
+"A Heroine’s Journey": {
+"ja": "ヒロインのたび",
+"src": "mission"
+},
+"Missions": {
+"ja": "ミッション",
+"src": "ui"
+},
+"difficulty": {
+"ja": "むずかしさ",
+"src": "term"
+},
+"boulder puzzle": {
+"ja": "いわを おす なぞとき",
+"src": "term"
+},
+"puzzle": {
+"ja": "なぞとき",
+"src": "term"
+},
+"stealth": {
+"ja": "こっそり すすむ",
+"src": "term"
+},
+"character": {
+"ja": "キャラ",
+"src": "term"
+},
+"journey": {
+"ja": "たび",
+"src": "term"
+},
+"type matchup": {
+"ja": "タイプあいしょう",
+"src": "term"
+},
+"reward": {
+"ja": "ごほうび",
+"src": "term"
+},
+"Active": {
+"ja": "しんこうちゅう",
+"src": "ui"
+},
+"Location": {
+"ja": "ばしょ",
+"src": "ui"
+},
+"Type": {
+"ja": "しゅるい",
+"src": "ui"
+},
+"Save": {
+"ja": "レポート",
+"src": "ui"
+},
+"Option": {
+"ja": "せってい",
+"src": "ui"
+},
+"Options": {
+"ja": "せってい",
+"src": "ui"
+},
+"Text Speed": {
+"ja": "はなしのはやさ",
+"src": "ui"
+},
+"Jax": {
+"ja": "ジャックス",
+"src": "person"
+},
+"Marlon": {
+"ja": "マーロン",
+"src": "person"
+},
+"Zeph": {
+"ja": "ゼフ",
+"src": "person"
+},
+"Ivory": {
+"ja": "アイボリー",
+"src": "person"
+},
+"Aklove": {
+"ja": "アクラブ",
+"src": "person"
+},
+"Prof. Log": {
+"ja": "ログはかせ",
+"src": "person"
+},
+"Log": {
+"ja": "ログ",
+"src": "person"
+},
+"Véga": {
+"ja": "ベガ",
+"src": "person"
+},
+"Arthur": {
+"ja": "アーサー",
+"src": "person"
+},
+"Aros": {
+"ja": "アロス",
+"src": "person"
+},
+"Krook": {
+"ja": "クルック",
+"src": "person"
+},
+"Tessy": {
+"ja": "テッシー",
+"src": "person"
+},
+"Alice": {
+"ja": "アリス",
+"src": "person"
+},
+"Mel": {
+"ja": "メル",
+"src": "person"
+},
+"Mirskle": {
+"ja": "ミルスクル",
+"src": "person"
+},
+"Galavan": {
+"ja": "ギャラバン",
+"src": "person"
+},
+"Big Mo": {
+"ja": "ビッグモー",
+"src": "person"
+},
+"James": {
+"ja": "ジェームズ",
+"src": "person"
+},
+"Benjamin": {
+"ja": "ベンジャミン",
+"src": "person"
+},
+"Eldon": {
+"ja": "エルドン",
+"src": "person"
+},
+"Zygardia": {
+"ja": "ジガルディア",
+"src": "person"
+},
+"Zygfried": {
+"ja": "ジグフリード",
+"src": "person"
+},
+"Fred": {
+"ja": "フレッド",
+"src": "person"
+},
+"Milo": {
+"ja": "マイロ",
+"src": "person"
+},
+"Francis": {
+"ja": "フランシス",
+"src": "person"
+},
+"Fresia": {
+"ja": "フレシア",
+"src": "person"
+},
+"Ace": {
+"ja": "エース",
+"src": "person"
+},
+"Nerd": {
+"ja": "オタク",
+"src": "npc_label"
+},
+"Bellin Town": {
+"ja": "ベリンタウン",
+"src": "location"
+},
+"Crater Town": {
+"ja": "クレータータウン",
+"src": "location"
+},
+"Dresco Town": {
+"ja": "ドレスコタウン",
+"src": "location"
+},
+"Frozen Heights": {
+"ja": "フローズンハイツ",
+"src": "location"
+},
+"Tehl Town": {
+"ja": "テルタウン",
+"src": "location"
+},
+"Blizzard City": {
+"ja": "ブリザードシティ",
+"src": "location"
+},
+"Fallshore City": {
+"ja": "フォールショアシティ",
+"src": "location"
+},
+"Epidimy Town": {
+"ja": "エピディミータウン",
+"src": "location"
+},
+"Tarmigan Town": {
+"ja": "ターミガンタウン",
+"src": "location"
+},
+"Vivill Town": {
+"ja": "ビビルタウン",
+"src": "location"
+},
+"Vivill Woods": {
+"ja": "ビビルのもり",
+"src": "location"
+},
+"Icicle Cave": {
+"ja": "つららのどうくつ",
+"src": "location"
+},
+"Valley Cave": {
+"ja": "たにまのどうくつ",
+"src": "location"
+},
+"Cinder Volcano": {
+"ja": "シンダーかざん",
+"src": "location"
+},
+"Thundercap Mt.": {
+"ja": "サンダーキャップやま",
+"src": "location"
+},
+"KBT Expressway": {
+"ja": "KBTハイウェイ",
+"src": "location"
+},
+"SES Expressway": {
+"ja": "SESハイウェイ",
+"src": "location"
+},
+"Crystal Peak": {
+"ja": "クリスタルピーク",
+"src": "location"
+},
+"Flower Paradise": {
+"ja": "フラワーパラダイス",
+"src": "location"
+},
+"Seaport City": {
+"ja": "シーポートシティ",
+"src": "location"
+},
+"Challenge Road": {
+"ja": "チャレンジロード",
+"src": "location"
+},
+"Dehara Game Corner": {
+"ja": "デハラゲームコーナー",
+"src": "location"
+},
+"Antisis": {
+"ja": "アンティシス",
+"src": "location"
+},
+"Route [N]": {
+"ja": "[N]ばんどうろ",
+"src": "location"
+},
+"The Shadows": {
+"ja": "シャドウズ",
+"src": "organization"
+},
+"Black Ferrothorn": {
+"ja": "ブラックナットレイ",
+"src": "organization"
+},
+"The Black Emboar": {
+"ja": "ブラックエンブオー",
+"src": "organization"
+},
+"Black [player]": {
+"ja": "ブラック[player]",
+"src": "template_term"
+},
+"Light of Ruin": {
+"ja": "はめつのひかり",
+"src": "organization"
+},
+"Undying Lucario": {
+"ja": "ふじみのルカリオ",
+"src": "organization"
+},
+"Gem Family": {
+"ja": "ジュエルファミリー",
+"src": "organization"
+},
+"The Terror Granbull": {
+"ja": "きょうふのグランブル",
+"src": "mission_title"
+},
+"The Endless Nightmare": {
+"ja": "おわらないあくむ",
+"src": "mission_title"
+},
+"Home for a Hobo": {
+"ja": "やどなしにすみかを",
+"src": "mission_title"
+},
+"Extreme Hyperosmia": {
+"ja": "スーパーきゅうかく",
+"src": "mission_title"
+},
+"Seasonal Research": {
+"ja": "きせつのちょうさ",
+"src": "mission_title"
+},
+"Tomb Raider": {
+"ja": "トゥームレイダー",
+"src": "mission_title"
+},
+"The Battle of Antisis": {
+"ja": "アンティシスのたたかい",
+"src": "mission_title"
+},
+"A Rift in Space": {
+"ja": "くうかんのさけめ",
+"src": "mission_title"
+},
+"The Rogue Electivire": {
+"ja": "あばれエレキブル",
+"src": "mission_title"
+},
+"Wingin’ It": {
+"ja": "はねをのばして",
+"src": "mission_title"
+},
+"Shark Bait": {
+"ja": "サメのえさ",
+"src": "mission_title"
+},
+"Pangs of Hunger": {
+"ja": "しょくよくふしん",
+"src": "mission_title"
+},
+"Odd Odd Docks": {
+"ja": "ナゾナゾふとう",
+"src": "mission_title"
+},
+"The West Borrius Pokédex": {
+"ja": "にしボーリウスずかん",
+"src": "mission_title"
+},
+"Light of Ruin Leader": {
+"ja": "はめつのひかりリーダー",
+"src": "trainer_class"
+},
+"Terror Granbull": {
+"ja": "きょうふのグランブル",
+"src": "trainer_class"
+},
+"Black Ferrothorn Boss": {
+"ja": "ブラックナットレイのボス",
+"src": "trainer_class"
+},
+"Grunt": {
+"ja": "したっぱ",
+"src": "trainer_class"
+},
+"Scientist": {
+"ja": "けんきゅういん",
+"src": "trainer_class"
+},
+"Officer": {
+"ja": "おまわりさん",
+"src": "trainer_class"
+},
+"Battle Difficulty": {
+"ja": "バトルのむずかしさ",
+"src": "difficulty"
+},
+"Puzzle Difficulty": {
+"ja": "なぞときのむずかしさ",
+"src": "difficulty"
+},
+"Vanilla": {
+"ja": "バニラ",
+"src": "difficulty"
+},
+"Difficult": {
+"ja": "ハード",
+"src": "difficulty"
+},
+"Expert": {
+"ja": "エキスパート",
+"src": "difficulty"
+},
+"Insane": {
+"ja": "インセイン",
+"src": "difficulty"
+},
+"Easy": {
+"ja": "イージー",
+"src": "difficulty"
+},
+"Challenging": {
+"ja": "チャレンジ",
+"src": "difficulty"
+},
+"Hard": {
+"ja": "ハード",
+"src": "difficulty"
+},
+"Medium": {
+"ja": "ノーマル",
+"src": "difficulty"
+},
+"Sandbox Mode": {
+"ja": "サンドボックスモード",
+"src": "game_mode"
+},
+"New Game \\+": {
+"ja": "ニューゲーム\\+",
+"src": "game_mode"
+},
+"randomizer": {
+"ja": "ランダマイザー",
+"src": "feature"
+},
+"rebalanced variant": {
+"ja": "リバランスばん",
+"src": "feature"
+},
+"hard level cap": {
+"ja": "レベルじょうげん",
+"src": "feature"
+},
+"lighter version": {
+"ja": "ライトばん",
+"src": "feature"
+},
+"darker version": {
+"ja": "ダークばん",
+"src": "feature"
+},
+"Costume Box": {
+"ja": "いしょうボックス",
+"src": "feature"
+},
+"Available Partners": {
+"ja": "えらべるパートナー",
+"src": "ui_term"
+},
+"Mining Scan": {
+"ja": "マイニングスキャン",
+"src": "feature"
+},
+"Cube": {
+"ja": "キューブ",
+"src": "feature"
+},
+"Cube Space": {
+"ja": "キューブスペース",
+"src": "feature"
+},
+"Cloud Burst": {
+"ja": "クラウドバースト",
+"src": "feature"
+},
+"Mission Log": {
+"ja": "ミッションログ",
+"src": "ui_term"
+},
+"Default": {
+"ja": "デフォルト",
+"src": "ui_term"
+},
+"DexNav": {
+"ja": "ずかんナビ",
+"src": "feature"
+},
+"Darkness Badge": {
+"ja": "ダークネスバッジ",
+"src": "item"
+},
+"Oddish Leaves": {
+"ja": "ナゾノクサのはっぱ",
+"src": "item"
+},
+"Stat Scanner": {
+"ja": "ステータススキャナー",
+"src": "item"
+},
+"Porta-PC": {
+"ja": "ポータブルPC",
+"src": "item"
+},
+"Time Turner": {
+"ja": "タイムターナー",
+"src": "item"
+},
+"Baby Monitor": {
+"ja": "ベビーモニター",
+"src": "item"
+},
+"Trainer Catalogue": {
+"ja": "トレーナーカタログ",
+"src": "item"
+},
+"Catching Charm": {
+"ja": "ほかくのおまもり",
+"src": "item"
+},
+"Frontier Card": {
+"ja": "フロンティアカード",
+"src": "item"
+},
+"A Life of No Regrets": {
+"ja": "こうかいのないじんせい",
+"src": "mission_title"
+},
+"ACE TRAINER": {
+"ja": "エリートトレーナー",
+"src": "trainer_class"
+},
+"Agent": {
+"ja": "エージェント",
+"src": "trainer_class"
+},
+"Alan": {
+"ja": "アラン",
+"src": "person"
+},
+"Am I Blind?": {
+"ja": "めがみえない？",
+"src": "mission_title"
+},
+"And Den There Were None": {
+"ja": "そしてすあなもなくなった",
+"src": "mission_title"
+},
+"Antidotes": {
+"ja": "どくけし",
+"src": "item"
+},
+"Antisis City": {
+"ja": "アンティシスシティ",
+"src": "place"
+},
+"As Hard as They Come": {
+"ja": "とびきりかたい",
+"src": "mission_title"
+},
+"Basic Literacy": {
+"ja": "よみかきのきほん",
+"src": "mission_title"
+},
+"Battle Frontier": {
+"ja": "バトルフロンティア",
+"src": "place"
+},
+"Battle Tier": {
+"ja": "バトルティア",
+"src": "feature"
+},
+"Battle Tower Frontier Brain": {
+"ja": "バトルタワーの フロンティアブレーン",
+"src": "trainer_class"
+},
+"Blazing Emeralds": {
+"ja": "もえるエメラルド",
+"src": "mission_title"
+},
+"Braille Converter": {
+"ja": "てんじのへんかんき",
+"src": "item"
+},
+"Bryce & Mag": {
+"ja": "ブライスとマグ",
+"src": "person"
+},
+"Bug-type": {
+"ja": "むしタイプ",
+"src": "item"
+},
+"Butterfly": {
+"ja": "ちょうちょ",
+"src": "item"
+},
+"Bye-Bye, Butterfree": {
+"ja": "バイバイバタフリー",
+"src": "mission_title"
+},
+"Champion": {
+"ja": "チャンピオン",
+"src": "trainer_class"
+},
+"Cliff Cave": {
+"ja": "がけのどうくつ",
+"src": "place"
+},
+"Cocoon": {
+"ja": "さなぎ",
+"src": "item"
+},
+"Cube V3": {
+"ja": "キューブV3",
+"src": "feature"
+},
+"Darwin Was Right": {
+"ja": "ダーウィンはただしかった",
+"src": "mission_title"
+},
+"Day-Care": {
+"ja": "そだてや",
+"src": "feature"
+},
+"Devil Duo": {
+"ja": "デビルデュオ",
+"src": "organization"
+},
+"Dilweed": {
+"ja": "ディルウィード",
+"src": "person"
+},
+"Don’t Turn Off the Power": {
+"ja": "でんげんをきらないで",
+"src": "mission_title"
+},
+"East Borrius": {
+"ja": "ひがしボーリウス",
+"src": "place"
+},
+"Egg": {
+"ja": "タマゴ",
+"src": "item"
+},
+"Elite 4": {
+"ja": "してんのう",
+"src": "trainer_class"
+},
+"Epidimy": {
+"ja": "エピディミー",
+"src": "place"
+},
+"Eternal Flower": {
+"ja": "えいえんのはな",
+"src": "feature"
+},
+"Euler": {
+"ja": "オイラー",
+"src": "person"
+},
+"Exp. Millionaire": {
+"ja": "けいけんちミリオネア",
+"src": "mission_title"
+},
+"Fall Badge": {
+"ja": "フォールバッジ",
+"src": "item"
+},
+"Fey": {
+"ja": "フェイ",
+"src": "person"
+},
+"Fisherman": {
+"ja": "つりびと",
+"src": "trainer_class"
+},
+"Flame": {
+"ja": "かえん",
+"src": "item"
+},
+"FRESH WATER": {
+"ja": "おいしいみず",
+"src": "item"
+},
+"Frontier Brain": {
+"ja": "フロンティアブレーン",
+"src": "trainer_class"
+},
+"Frost Mountain": {
+"ja": "フロストやま",
+"src": "place"
+},
+"Gambler": {
+"ja": "ギャンブラー",
+"src": "trainer_class"
+},
+"Gem": {
+"ja": "ジュエル",
+"src": "item"
+},
+"Gems": {
+"ja": "ジュエル",
+"src": "item"
+},
+"Ghost-type": {
+"ja": "ゴーストタイプ",
+"src": "item"
+},
+"Gigantamaxing": {
+"ja": "キョダイマックス",
+"src": "feature"
+},
+"Gimme a V": {
+"ja": "Vサイン",
+"src": "mission_title"
+},
+"Great Desert": {
+"ja": "だいさばく",
+"src": "place"
+},
+"Grim Woods": {
+"ja": "ぶきみなもり",
+"src": "place"
+},
+"Grudge": {
+"ja": "おんねん",
+"src": "item"
+},
+"Grunt Test": {
+"ja": "したっぱテスト",
+"src": "person"
+},
+"Guardian of Borrius": {
+"ja": "ボーリウスの しゅごしゃ",
+"src": "other"
+},
+"Gurun Town": {
+"ja": "グルンタウン",
+"src": "place"
+},
+"Hairy Bug": {
+"ja": "けむし",
+"src": "item"
+},
+"Happy Hour": {
+"ja": "ハッピーアワー",
+"src": "feature"
+},
+"Hard Stones": {
+"ja": "かたいいし",
+"src": "item"
+},
+"Hidden Grotto": {
+"ja": "かくしあな",
+"src": "feature"
+},
+"Hidden Grotto Raid Battle": {
+"ja": "かくしあなの レイドバトル",
+"src": "feature"
+},
+"Hiker": {
+"ja": "やまおとこ",
+"src": "trainer_class"
+},
+"Hoenn": {
+"ja": "ホウエン",
+"src": "place"
+},
+"Honey Gather": {
+"ja": "みつあつめ",
+"src": "mission_title"
+},
+"Hoopa": {
+"ja": "フーパ",
+"src": "item"
+},
+"Hunter of the Swamp": {
+"ja": "ぬまのハンター",
+"src": "mission_title"
+},
+"Icy Hole": {
+"ja": "こおりのあな",
+"src": "place"
+},
+"Idol": {
+"ja": "アイドル",
+"src": "trainer_class"
+},
+"If We Were Meant to Fly": {
+"ja": "もしもそらをとべたら",
+"src": "mission_title"
+},
+"Incense": {
+"ja": "おこう",
+"src": "item"
+},
+"Interviewer": {
+"ja": "インタビュアー",
+"src": "trainer_class"
+},
+"Inverse Battle": {
+"ja": "さかさバトル",
+"src": "feature"
+},
+"Inverse Trainer House": {
+"ja": "さかさトレーナーハウス",
+"src": "place"
+},
+"Jessica": {
+"ja": "ジェシカ",
+"src": "person"
+},
+"Juicy Pie": {
+"ja": "ジューシーパイ",
+"src": "mission_title"
+},
+"King Borrius the Third": {
+"ja": "ボーリウス3せい",
+"src": "other"
+},
+"Leaf Badge": {
+"ja": "リーフバッジ",
+"src": "item"
+},
+"LEMONADE": {
+"ja": "ミックスオレ",
+"src": "item"
+},
+"Lizard": {
+"ja": "とかげ",
+"src": "item"
+},
+"Lucky Eggs": {
+"ja": "しあわせタマゴ",
+"src": "item"
+},
+"Magnolia Fields": {
+"ja": "マグノリアフィールズ",
+"src": "place"
+},
+"Major Miner": {
+"ja": "メジャーマイナー",
+"src": "mission_title"
+},
+"Maxima": {
+"ja": "マキシマ",
+"src": "person"
+},
+"Mega Evolution": {
+"ja": "メガシンカ",
+"src": "feature"
+},
+"Moomoo Milks": {
+"ja": "モーモーミルク",
+"src": "item"
+},
+"National Pokédex": {
+"ja": "ぜんこくずかん",
+"src": "feature"
+},
+"Neighbourly Assistance": {
+"ja": "となりのひとだすけ",
+"src": "mission_title"
+},
+"No Survivors": {
+"ja": "いきのこりゼロ",
+"src": "mission_title"
+},
+"One Purple Balloon": {
+"ja": "むらさきのふうせん",
+"src": "mission_title"
+},
+"Play Rough": {
+"ja": "じゃれつく",
+"src": "item"
+},
+"Poison Bee": {
+"ja": "どくばち",
+"src": "item"
+},
+"Poké Balls": {
+"ja": "モンスターボール",
+"src": "item"
+},
+"Poké Mart": {
+"ja": "フレンドリィショップ",
+"src": "place"
+},
+"Poké Marts": {
+"ja": "フレンドリィショップ",
+"src": "place"
+},
+"Pokémon Center": {
+"ja": "ポケモンセンター",
+"src": "place"
+},
+"Pokémon League": {
+"ja": "ポケモンリーグ",
+"src": "place"
+},
+"Pokémon Rangers": {
+"ja": "ポケモンレンジャー",
+"src": "organization"
+},
+"Pokémon Wireless Club": {
+"ja": "ポケモンワイヤレスクラブ",
+"src": "place"
+},
+"Polder Town": {
+"ja": "ポルダータウン",
+"src": "place"
+},
+"Population Control": {
+"ja": "こたいすうちょうせい",
+"src": "mission_title"
+},
+"Prof. Euler Log": {
+"ja": "オイラー ログはかせ",
+"src": "person"
+},
+"Psychic": {
+"ja": "サイコキネシス",
+"src": "item"
+},
+"Pyukumuku Chucker": {
+"ja": "ナマコブシなげ",
+"src": "mission_title"
+},
+"Qualot Berry": {
+"ja": "タポルのみ",
+"src": "item"
+},
+"Raid Den": {
+"ja": "レイドの すあな",
+"src": "feature"
+},
+"Random Double Battle": {
+"ja": "ランダムダブルバトル",
+"src": "feature"
+},
+"Random Multi Battle": {
+"ja": "ランダムマルチバトル",
+"src": "feature"
+},
+"Redwood Village": {
+"ja": "レッドウッドビレッジ",
+"src": "place"
+},
+"Ruins of Void": {
+"ja": "ボイドいせき",
+"src": "place"
+},
+"Safari Zone": {
+"ja": "サファリゾーン",
+"src": "place"
+},
+"Science Society": {
+"ja": "かがくきょうかい",
+"src": "organization"
+},
+"Sea Salt": {
+"ja": "うみのしお",
+"src": "item"
+},
+"Sea Shell": {
+"ja": "うみのかいがら",
+"src": "item"
+},
+"Shadow Grunts": {
+"ja": "シャドウズの したっぱ",
+"src": "organization"
+},
+"Shadow Warrior": {
+"ja": "シャドウせんし",
+"src": "organization"
+},
+"Shadow Warrior Project": {
+"ja": "シャドウせんしけいかく",
+"src": "organization"
+},
+"Shadow Warriors": {
+"ja": "シャドウせんし",
+"src": "organization"
+},
+"Shadows": {
+"ja": "シャドウズ",
+"src": "organization"
+},
+"Shellfish": {
+"ja": "こうら",
+"src": "item"
+},
+"Sinnoh Leader": {
+"ja": "シンオウリーダー",
+"src": "trainer_class"
+},
+"Smogon OU": {
+"ja": "スモゴンOU",
+"src": "feature"
+},
+"SODA POP": {
+"ja": "サイコソーダ",
+"src": "item"
+},
+"Surf": {
+"ja": "なみのり",
+"src": "item"
+},
+"Sweet Pie": {
+"ja": "スイートパイ",
+"src": "mission_title"
+},
+"Tarmigan Mansion": {
+"ja": "ターミガンやしき",
+"src": "place"
+},
+"Taunt": {
+"ja": "ちょうはつ",
+"src": "item"
+},
+"The Capitalist Revolution": {
+"ja": "しほんしゅぎかくめい",
+"src": "mission_title"
+},
+"The Communist Revolution": {
+"ja": "きょうさんしゅぎかくめい",
+"src": "mission_title"
+},
+"The Daily Grind": {
+"ja": "まいにちのルーティン",
+"src": "mission_title"
+},
+"The National Pokédex": {
+"ja": "ぜんこくずかん",
+"src": "mission_title"
+},
+"The Strongest There Is": {
+"ja": "さいきょうのそんざい",
+"src": "mission_title"
+},
+"The Trash-Man": {
+"ja": "ゴミマン",
+"src": "mission_title"
+},
+"Tiny Turtle": {
+"ja": "かめのこ",
+"src": "item"
+},
+"TM": {
+"ja": "わざマシン",
+"src": "item"
+},
+"TMs": {
+"ja": "わざマシン",
+"src": "item"
+},
+"Tomb of Borrius": {
+"ja": "ボーリウスのはか",
+"src": "place"
+},
+"Torment": {
+"ja": "いちゃもん",
+"src": "item"
+},
+"Trash-Man": {
+"ja": "ゴミマン",
+"src": "person"
+},
+"Treasure Hunter": {
+"ja": "トレジャーハンター",
+"src": "mission_title"
+},
+"Turtle": {
+"ja": "かめ",
+"src": "item"
+},
+"Ultimate Pie": {
+"ja": "きゅうきょくのパイ",
+"src": "mission_title"
+},
+"Ultimate Weapon": {
+"ja": "さいしゅうへいき",
+"src": "other"
+},
+"Unova": {
+"ja": "イッシュ",
+"src": "place"
+},
+"Uproar": {
+"ja": "さわぐ",
+"src": "item"
+},
+"Vision Badge": {
+"ja": "ビジョンバッジ",
+"src": "item"
+},
+"Waiter": {
+"ja": "ウェイター",
+"src": "trainer_class"
+},
+"Waitress": {
+"ja": "ウェイトレス",
+"src": "trainer_class"
+},
+"Warmonger": {
+"ja": "せんそうずき",
+"src": "mission_title"
+},
+"Weed Whacker": {
+"ja": "くさかりや",
+"src": "mission_title"
+},
+"Wings Badge": {
+"ja": "ウィングスバッジ",
+"src": "item"
+},
+"Worm": {
+"ja": "いもむし",
+"src": "item"
+},
+"Zeph Jr.": {
+"ja": "ゼフジュニア",
+"src": "person"
+}
+}
+}

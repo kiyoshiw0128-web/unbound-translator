@@ -1,0 +1,302 @@
+[
+ {
+  "batch": "001",
+  "entries": 120,
+  "mix": {
+   "story/seg1/scripts": 120
+  }
+ },
+ {
+  "batch": "002",
+  "entries": 120,
+  "mix": {
+   "story/seg1/scripts": 108,
+   "story/seg1/gendered_dialogue_fragments": 12
+  }
+ },
+ {
+  "batch": "003",
+  "entries": 120,
+  "mix": {
+   "story/seg1/scripts": 117,
+   "story/seg1/plain_scripts": 3
+  }
+ },
+ {
+  "batch": "004",
+  "entries": 98,
+  "mix": {
+   "story/seg1/scripts": 98
+  }
+ },
+ {
+  "batch": "005",
+  "entries": 120,
+  "mix": {
+   "story/seg1/scripts": 120
+  }
+ },
+ {
+  "batch": "006",
+  "entries": 59,
+  "mix": {
+   "story/seg1/scripts": 59
+  }
+ },
+ {
+  "batch": "007",
+  "entries": 120,
+  "mix": {
+   "story/seg2/scripts": 120
+  }
+ },
+ {
+  "batch": "008",
+  "entries": 120,
+  "mix": {
+   "story/seg2/scripts": 120
+  }
+ },
+ {
+  "batch": "009",
+  "entries": 120,
+  "mix": {
+   "story/seg2/scripts": 120
+  }
+ },
+ {
+  "batch": "010",
+  "entries": 99,
+  "mix": {
+   "story/seg2/scripts": 99
+  }
+ },
+ {
+  "batch": "011",
+  "entries": 120,
+  "mix": {
+   "story/seg3/gendered_dialogue_fragments": 2,
+   "story/seg3/scripts": 118
+  }
+ },
+ {
+  "batch": "012",
+  "entries": 120,
+  "mix": {
+   "story/seg3/scripts": 120
+  }
+ },
+ {
+  "batch": "013",
+  "entries": 120,
+  "mix": {
+   "story/seg3/scripts": 120
+  }
+ },
+ {
+  "batch": "014",
+  "entries": 8,
+  "mix": {
+   "story/seg3/scripts": 8
+  }
+ },
+ {
+  "batch": "015",
+  "entries": 120,
+  "mix": {
+   "ui/-/battle": 120
+  }
+ },
+ {
+  "batch": "016",
+  "entries": 120,
+  "mix": {
+   "ui/-/battle": 120
+  }
+ },
+ {
+  "batch": "017",
+  "entries": 120,
+  "mix": {
+   "ui/-/battle": 120
+  }
+ },
+ {
+  "batch": "018",
+  "entries": 120,
+  "mix": {
+   "ui/-/battle": 106,
+   "ui/-/menu": 14
+  }
+ },
+ {
+  "batch": "019",
+  "entries": 120,
+  "mix": {
+   "ui/-/menu": 119,
+   "ui/seg1/menu": 1
+  }
+ },
+ {
+  "batch": "020",
+  "entries": 120,
+  "mix": {
+   "ui/-/menu": 120
+  }
+ },
+ {
+  "batch": "021",
+  "entries": 120,
+  "mix": {
+   "ui/-/menu": 120
+  }
+ },
+ {
+  "batch": "022",
+  "entries": 120,
+  "mix": {
+   "ui/-/menu": 8,
+   "ui/-/mission": 99,
+   "ui/seg3/mission": 6,
+   "ui/seg2/mission": 2,
+   "ui/seg1/mission": 5
+  }
+ },
+ {
+  "batch": "023",
+  "entries": 120,
+  "mix": {
+   "ui/-/mission": 4,
+   "ui/seg1/trainer_names": 33,
+   "ui/seg3/trainer_names": 50,
+   "ui/seg2/trainer_names": 33
+  }
+ },
+ {
+  "batch": "024",
+  "entries": 120,
+  "mix": {
+   "ui/-/names": 120
+  }
+ },
+ {
+  "batch": "025",
+  "entries": 120,
+  "mix": {
+   "ui/-/names": 120
+  }
+ },
+ {
+  "batch": "026",
+  "entries": 120,
+  "mix": {
+   "ui/-/names": 120
+  }
+ },
+ {
+  "batch": "027",
+  "entries": 120,
+  "mix": {
+   "ui/-/names": 120
+  }
+ },
+ {
+  "batch": "028",
+  "entries": 120,
+  "mix": {
+   "ui/-/names": 111,
+   "ui/-/descriptions": 9
+  }
+ },
+ {
+  "batch": "029",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "030",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "031",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "032",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "033",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "034",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "035",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "036",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "037",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "038",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "039",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "040",
+  "entries": 120,
+  "mix": {
+   "ui/-/descriptions": 120
+  }
+ },
+ {
+  "batch": "041",
+  "entries": 39,
+  "mix": {
+   "ui/-/descriptions": 39
+  }
+ }
+]

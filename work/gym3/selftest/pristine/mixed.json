@@ -1,0 +1,267 @@
+{
+ "batch": "mixed",
+ "entries": [
+  {
+   "id": "scr_1EE6082",
+   "category": "scripts",
+   "group": "story",
+   "subgroup": "scripts",
+   "segment": "seg1",
+   "maps": [
+    "Bellin Town"
+   ],
+   "ref_tier": "A",
+   "en": "Please, don’t disturb me, citizen. I’m on duty.",
+   "placeholders": [],
+   "en_raw": "Please, don’t disturb me, citizen.\nI’m on duty.",
+   "limits": {
+    "slot_bytes": 48,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_1EE5FF1",
+      "en": "How is my old Pokémon doing? I hope you have spent time showing it around this wonderful …"
+     },
+     {
+      "id": "scr_1EE6051",
+      "en": "[color-black-1][player-name-2] received a [buffer1-3]! It has the [color-green-4][buffer2…",
+      "ja_applied": "[black][player]は[buffer1]を もらった！\\l[green][buffer2][black]な せいかくだ。"
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_1EE60B2",
+      "en": "What’s that, citizen? A stolen package? I’ll let the Pokémon Rangers handle this one. I’m…"
+     },
+     {
+      "id": "scr_1EE6115",
+      "en": "Have you taken a moment to check out the local facilities? The [color-green-1]Pokémon Cen…"
+     }
+    ]
+   },
+   "en_px": 183,
+   "ja": "",
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "scr_1EE5F36",
+   "category": "scripts",
+   "group": "story",
+   "subgroup": "scripts",
+   "segment": "seg1",
+   "maps": [
+    "Bellin Town"
+   ],
+   "ref_tier": "A",
+   "en": "It does not look like you have enough space in your party for this newly hatched Pokémon. Come back when you have made space.",
+   "placeholders": [],
+   "en_raw": "It does not look like you have\nenough space in your party for\\lthis newly hatched Pokémon.\n\nCome back when you have made space.",
+   "limits": {
+    "slot_bytes": 126,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_1EE5E3A",
+      "en": "I have been holding on to this Pokémon Egg for a while now. I think it is finally close t…"
+     },
+     {
+      "id": "scr_1EE5F02",
+      "en": "I guess I will have to find another Trainer for it."
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_1EE5FB4",
+      "en": "It is new to the world, so please take good care of this [buffer1-1]."
+     },
+     {
+      "id": "scr_1EE5FF1",
+      "en": "How is my old Pokémon doing? I hope you have spent time showing it around this wonderful …"
+     }
+    ]
+   },
+   "en_px": 206,
+   "fa_segments": [
+    {
+     "text": "It does not look like you have",
+     "after": "FE"
+    },
+    {
+     "text": "enough space in your party for",
+     "after": "FA"
+    },
+    {
+     "text": "this newly hatched Pokémon.",
+     "after": "FB"
+    },
+    {
+     "text": "Come back when you have made space.",
+     "after": null
+    }
+   ],
+   "ja_segments": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "tbl_move_names_00355_A41C17",
+   "category": "move_names",
+   "group": "ui",
+   "subgroup": "names",
+   "segment": null,
+   "maps": [],
+   "ref_tier": null,
+   "en": "Leech Fang",
+   "placeholders": [],
+   "en_raw": "Leech Fang",
+   "limits": {
+    "slot_bytes": 13,
+    "hard_max_bytes": 13,
+    "renderer": "menu/label (soft px limit)"
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "tbl_move_names_00353_A41BFD",
+      "en": "Doom Desire"
+     },
+     {
+      "id": "tbl_move_names_00354_A41C0A",
+      "en": "Psycho Boost"
+     }
+    ],
+    "next": [
+     {
+      "id": "tbl_move_names_00356_A41C24",
+      "en": "Air Slash"
+     },
+     {
+      "id": "tbl_move_names_00357_A41C31",
+      "en": "Aqua Jet"
+     }
+    ]
+   },
+   "en_px": 59,
+   "ja": "",
+   "skip": "",
+   "can_relocate": false,
+   "reloc_note": "fixed slot"
+  },
+  {
+   "id": "tbl_battle_messages_00001_3FB265",
+   "category": "battle_messages",
+   "group": "ui",
+   "subgroup": "battle",
+   "segment": null,
+   "maps": [],
+   "ref_tier": null,
+   "en": "[raw-escape-1] gained[player-name-2] [raw-escape-3] Exp. Points!",
+   "placeholders": [
+    {
+     "placeholder": "[raw-escape-1]",
+     "token": "\\\\00"
+    },
+    {
+     "placeholder": "[player-name-2]",
+     "token": "[player]"
+    },
+    {
+     "placeholder": "[raw-escape-3]",
+     "token": "\\\\34"
+    }
+   ],
+   "en_raw": "\\\\00 gained[player]\n\\\\34 Exp. Points!\n\n",
+   "limits": {
+    "slot_bytes": 29,
+    "renderer": "battle window",
+    "max_line_px": 222,
+    "max_lines": 2
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "tbl_battle_messages_00000_3FB248",
+      "en": "[raw-escape-1]: [text-token-rival-2] and [raw-escape-3], come back!",
+      "ja_applied": "\\\\1Dは [rival]と \\\\08をひっこめた！"
+     }
+    ],
+    "next": [
+     {
+      "id": "tbl_battle_messages_00002_3FB283",
+      "en": "a boosted"
+     },
+     {
+      "id": "tbl_battle_messages_00003_3FB28E",
+      "en": "[raw-escape-1] grew to Lv. [player-name-2]![text-token-wait-sound-3]",
+      "ja_applied": "\\\\00は レベル [player]にあがった！[wait_sound]"
+     }
+    ]
+   },
+   "en_px": 147,
+   "ja": "",
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "tbl_move_names_00467_A421C7",
+   "category": "move_names",
+   "group": "ui",
+   "subgroup": "names",
+   "segment": null,
+   "maps": [],
+   "ref_tier": null,
+   "en": "Disarm Cry",
+   "placeholders": [],
+   "en_raw": "Disarm Cry",
+   "limits": {
+    "slot_bytes": 13,
+    "hard_max_bytes": 13,
+    "renderer": "menu/label (soft px limit)"
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "tbl_move_names_00465_A421AD",
+      "en": "Drain Kiss"
+     },
+     {
+      "id": "tbl_move_names_00466_A421BA",
+      "en": "Dazzle Gleam"
+     }
+    ],
+    "next": [
+     {
+      "id": "tbl_move_names_00468_A421D4",
+      "en": "Stealth Rock"
+     },
+     {
+      "id": "tbl_move_names_00469_A421E1",
+      "en": "Toxic Spikes"
+     }
+    ]
+   },
+   "en_px": 55,
+   "ja": "",
+   "skip": "",
+   "can_relocate": false,
+   "reloc_note": "fixed slot"
+  }
+ ]
+}
