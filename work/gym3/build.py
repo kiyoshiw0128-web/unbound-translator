@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Stage C build: clean ROM + the 2,403 applied entries (inventory) + new gym3 translations -> out/unbound-ja-gym3.gba
+"""Stage C build: clean ROM + the 2,403 applied entries (inventory) + the translations of one or more rounds -> out/unbound-ja-<last round>.gba
 
     .venv/bin/python work/gym3/build.py --dry-run                 # everything except writing the ROM
-    .venv/bin/python work/gym3/build.py                           # real build (all filled batches + prefilled names)
+    .venv/bin/python work/gym3/build.py                           # real build of round gym3 (all filled batches + prefilled names)
+    GYM=gym6 .venv/bin/python work/gym3/build.py --sets gym3,gym6 # rounds are cumulative: gym3 answers + gym6 answers (work/gym6/build.sh)
     .venv/bin/python work/gym3/build.py --filled DIR --pristine DIR --no-prefill --batches good   # proof run
+GYM (env) only picks the scratch dir (work/$GYM/build) and the proper-noun overlay; --sets names the rounds that are applied.
 
 Pipeline (the project's own tools, in order):
   rebuild base JA ROM from rom/unbound.gba + inventory (asserts MD5 ddaa2cff.. = out/unbound-ja-phase6-cleanup-batch04.gba)
@@ -87,11 +89,12 @@ def diff_ranges(a, b):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--filled", default=str(W / "filled"), help="directory with filled batch files")
-    ap.add_argument("--pristine", default=str(W / "batches"))
+    ap.add_argument("--sets", default="gym3", help="comma separated rounds (work/<name>/{filled,batches,prefilled.json,selection.json}), applied in order")
+    ap.add_argument("--filled", help="one directory with filled batch files (proof runs); replaces --sets")
+    ap.add_argument("--pristine", help="pristine batch dir for --filled (default: batches/ next to it)")
     ap.add_argument("--batches", help="comma separated batch names (default: every *.json in --filled)")
     ap.add_argument("--no-prefill", action="store_true", help="do not add the PokeAPI ja-hrkt names (work/gym3/prefilled.json)")
-    ap.add_argument("--out", default=str(ROOT / "out/unbound-ja-gym3.gba"))
+    ap.add_argument("--out", help="default: out/unbound-ja-<last round>.gba")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--strict", action="store_true", help="abort when any filled entry fails the checker")
     ap.add_argument("--allow-incomplete", action="store_true", default=True)
@@ -107,36 +110,42 @@ def main():
     # ---- gather translations -----------------------------------------------------------------------------
     translations, excluded = {}, {}
     sources = {}
-    if not a.no_prefill:
-        pf = json.loads((W / "prefilled.json").read_text(encoding="utf-8"))["entries"]
-        sel = json.loads((W / "selection.json").read_text(encoding="utf-8"))["entries"]
-        entries, rows = [], {}
-        for i, v in pf.items():
-            rows[i] = {"can_relocate": sel[i]["can_relocate"], "reloc_note": sel[i]["reloc_note"], "en_px": 0}
-            entries.append(make_pipeline_entry(prep[i], rows[i], v["ja"]))
-        fixed, _ = run_controlfix(entries)
-        for i in pf:
-            if fixed.get(i) and fixed[i].get("translated"):
-                translations[i] = fixed[i]["translated"]
-                sources[i] = "pokeapi"
-        print(f"prefilled (PokeAPI ja-hrkt): {len(pf)} -> {len(translations)} usable")
-    fdir, pdir = Path(a.filled), Path(a.pristine)
-    names = a.batches.split(",") if a.batches else sorted(p.stem for p in fdir.glob("*.json"))
-    for name in names:
-        filled, pristine = load_filled(fdir / f"{name}.json", pdir)
-        res = evaluate(pristine, filled, allow_incomplete=True, prep=prep)
-        n_ok = 0
-        for i, r in res.items():
-            if r["status"] == "ok" and "fixed_translated" in r:
-                translations[i] = r["fixed_translated"]
-                sources[i] = f"batch {name}"
-                n_ok += 1
-            elif r["status"] in ("error", "missing"):
-                excluded[i] = r["errors"]
-            if r["warnings"] and r["status"] == "ok":
-                pass
-        print(f"batch {name}: {n_ok} ok, {sum(1 for r in res.values() if r['status'] in ('error','missing'))} rejected, "
-              f"{sum(1 for r in res.values() if r['status'] in ('pending','skipped'))} pending/skipped")
+    if a.filled:
+        rounds = [("custom", Path(a.filled), Path(a.pristine or Path(a.filled).parent / "batches"), None)]
+    else:
+        rounds = [(n, ROOT / "work" / n / "filled", ROOT / "work" / n / "batches", ROOT / "work" / n) for n in a.sets.split(",")]
+    for rname, fdir, pdir, rdir in rounds:
+        if rdir is not None and not a.no_prefill and (rdir / "prefilled.json").exists():
+            pf = json.loads((rdir / "prefilled.json").read_text(encoding="utf-8"))["entries"]
+            sel = json.loads((rdir / "selection.json").read_text(encoding="utf-8"))["entries"]
+            entries, rows = [], {}
+            for i, v in pf.items():
+                rows[i] = {"can_relocate": sel[i]["can_relocate"], "reloc_note": sel[i]["reloc_note"], "en_px": 0}
+                entries.append(make_pipeline_entry(prep[i], rows[i], v["ja"]))
+            fixed, _ = run_controlfix(entries) if entries else ({}, None)
+            usable = 0
+            for i in pf:
+                if fixed.get(i) and fixed[i].get("translated"):
+                    assert i not in translations, f"{i} translated by two rounds"
+                    translations[i] = fixed[i]["translated"]
+                    sources[i] = f"{rname} pokeapi"
+                    usable += 1
+            print(f"{rname}: prefilled (PokeAPI ja-hrkt): {len(pf)} -> {usable} usable")
+        names = a.batches.split(",") if a.batches else sorted(p.stem for p in fdir.glob("*.json"))
+        for name in names:
+            filled, pristine = load_filled(fdir / f"{name}.json", pdir)
+            res = evaluate(pristine, filled, allow_incomplete=True, prep=prep)
+            n_ok = 0
+            for i, r in res.items():
+                if r["status"] == "ok" and "fixed_translated" in r:
+                    assert i not in translations, f"{i} translated twice ({sources[i]} and {rname} batch {name})"
+                    translations[i] = r["fixed_translated"]
+                    sources[i] = f"{rname} batch {name}"
+                    n_ok += 1
+                elif r["status"] in ("error", "missing"):
+                    excluded[i] = r["errors"]
+            print(f"{rname} batch {name}: {n_ok} ok, {sum(1 for r in res.values() if r['status'] in ('error','missing'))} rejected, "
+                  f"{sum(1 for r in res.values() if r['status'] in ('pending','skipped'))} pending/skipped")
     if excluded:
         for i, e in list(excluded.items())[:20]:
             print(f"  REJECTED {i}: {e[0]}")
@@ -155,7 +164,7 @@ def main():
             row["translated"] = translations[i]
         inj_entries.append(row)
     (work / "inject.json").write_text(json.dumps({"entries": inj_entries}, ensure_ascii=False), encoding="utf-8")
-    out = Path(a.out)
+    out = Path(a.out) if a.out else ROOT / f"out/unbound-ja-{rounds[-1][0]}.gba"
     tmp_out = work / "candidate.gba"
     cmd = [sys.executable, str(ROOT / "005_hybrid_injector.py"), str(work / "base.gba"), str(work / "inject.json"),
            "-o", str(tmp_out), "--target-lang", "ja", "--map-output", str(work / "map.json"), "--fail-on-no-space"]

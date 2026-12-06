@@ -170,17 +170,8 @@ def ui_subgroup(cat):
     return None
 
 # ids an earlier round already translated (a non-empty answer in filled/*.json, or a validated PokeAPI prefill)
-prior = {}
-for name in routes.get('exclude_sets', []):
-    d = ROOT / 'work' / name
-    for f in sorted((d / 'filled').glob('*.json')):
-        doc = json.loads(f.read_text())
-        rows = doc['translations'] if 'translations' in doc else {r['id']: (r.get('ja_segments') if r.get('fa_segments') else r.get('ja')) for r in doc['entries']}
-        for i, v in rows.items():
-            if (v if isinstance(v, str) else any(x.strip() for x in v)):
-                prior[i] = name
-    for i in json.loads((d / 'prefilled.json').read_text())['entries']:
-        prior[i] = name
+from gymlib import prior_translations
+prior = prior_translations(routes.get('exclude_sets', []))
 excluded = collections.OrderedDict((k, []) for k in ('applied', 'applied_alias_overlap', 'prior_round', 'keep_english', 'crash', 'no_text', 'out_of_scope'))
 cands = {}
 for e in prep:

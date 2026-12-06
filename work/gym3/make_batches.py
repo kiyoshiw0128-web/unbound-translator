@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gymlib import (CM, DIALOGUE_CATEGORIES, BATTLE_LINE_PX, FIELD_LINE_PX, GYM, ROOT, SHARED, W, STRICT_LINE_CATEGORIES,  # noqa: E402
-                    glossary, line_widths, load_prepared, load_selection, make_pipeline_entry, postcheck,
+                    glossary, line_widths, load_prepared, load_selection, make_pipeline_entry, postcheck, prior_translations,
                     precheck, run_controlfix)
 from lib.gen3_font import text_pixel_width  # noqa: E402
 from lib.pcs_text import Charmap  # noqa: E402
@@ -107,12 +107,18 @@ for n in map_entries:
     map_entries[n] = sorted(set(map_entries[n]), key=lambda i: int(prep[i]["address"], 16))
 
 
+prior_ja = prior_translations(sel["meta"].get("prior_rounds", []))  # earlier rounds' answers: neighbours show them as ja_applied
+
+
 def neighbour(i):
     e = prep[i]
     row = {"id": i, "en": snippet(e, 90)}
     p = inv[i]
     if p["status"] == "APPLIED_JAPANESE":
         row["ja_applied"] = p["candidate_japanese"].replace("[japanese]", "").replace("[latin]", "").replace("\n", "")[:70]
+    elif i in prior_ja:
+        ja = prior_ja[i][1]
+        row["ja_applied"] = (" ".join(ja) if isinstance(ja, list) else ja)[:70]
     return row
 
 

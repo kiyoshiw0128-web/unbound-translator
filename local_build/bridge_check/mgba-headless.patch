@@ -1,0 +1,25 @@
+diff --git a/src/platform/headless-main.c b/src/platform/headless-main.c
+index 61110b1..9452f01 100644
+--- a/src/platform/headless-main.c
++++ b/src/platform/headless-main.c
+@@ -174,9 +174,19 @@ int main(int argc, char * argv[]) {
+ 		mDebuggerAttach(&debugger, core);
+ 		mDebuggerEnter(&debugger, DEBUGGER_ENTER_MANUAL, NULL);
+ 	} else {
+-		mDebuggerDeinit(&debugger);
++		/* driver patch: attach a bare debugger so scripts can set breakpoints/watchpoints */
++		mDebuggerAttach(&debugger, core);
++		hasDebugger = true;
+ 	}
+ #endif
++	{
++		/* driver patch: give the core a video buffer so emu:screenshot works */
++		unsigned w, h;
++		core->baseVideoSize(core, &w, &h);
++		static mColor* vbuf;
++		vbuf = calloc(w * h, sizeof(mColor));
++		core->setVideoBuffer(core, vbuf, w);
++	}
+ 
+ 	core->reset(core);
+ 

@@ -69,6 +69,26 @@ def load_selection():
     return json.loads((W / "selection.json").read_text(encoding="utf-8"))
 
 
+def prior_translations(names):
+    """{id: (round, ja)} for every non-empty answer in the earlier rounds' filled/*.json plus their PokeAPI prefills.
+    ja is the answer as written (a list for FA-segmented entries); a later round never re-selects these ids."""
+    out = {}
+    for name in names:
+        d = ROOT / "work" / name
+        for f in sorted((d / "filled").glob("*.json")):
+            doc = json.loads(f.read_text(encoding="utf-8"))
+            rows = doc["translations"] if "translations" in doc else {
+                r["id"]: (r.get("ja_segments") if r.get("fa_segments") else r.get("ja")) for r in doc["entries"]}
+            for i, v in rows.items():
+                if v if isinstance(v, str) else any(x.strip() for x in v or []):
+                    out[i] = (name, v)
+        pf = d / "prefilled.json"
+        if pf.exists():
+            for i, v in json.loads(pf.read_text(encoding="utf-8"))["entries"].items():
+                out[i] = (name, v["ja"])
+    return out
+
+
 # ------------------------------------------------------------------ encodability
 
 def bad_chars(text: str):

@@ -1,0 +1,187 @@
+[
+ {
+  "batch": "001",
+  "entries": 29,
+  "mix": {
+   "story/seg3b/scripts": 29
+  }
+ },
+ {
+  "batch": "002",
+  "entries": 120,
+  "mix": {
+   "story/seg4/scripts": 118,
+   "story/seg4/gendered_dialogue_fragments": 2
+  }
+ },
+ {
+  "batch": "003",
+  "entries": 120,
+  "mix": {
+   "story/seg4/scripts": 120
+  }
+ },
+ {
+  "batch": "004",
+  "entries": 120,
+  "mix": {
+   "story/seg4/scripts": 119,
+   "story/seg4/gendered_dialogue_fragments": 1
+  }
+ },
+ {
+  "batch": "005",
+  "entries": 120,
+  "mix": {
+   "story/seg4/scripts": 119,
+   "story/seg4/gendered_dialogue_fragments": 1
+  }
+ },
+ {
+  "batch": "006",
+  "entries": 57,
+  "mix": {
+   "story/seg4/scripts": 57
+  }
+ },
+ {
+  "batch": "007",
+  "entries": 120,
+  "mix": {
+   "story/seg5/gendered_dialogue_fragments": 3,
+   "story/seg5/scripts": 117
+  }
+ },
+ {
+  "batch": "008",
+  "entries": 120,
+  "mix": {
+   "story/seg5/scripts": 120
+  }
+ },
+ {
+  "batch": "009",
+  "entries": 120,
+  "mix": {
+   "story/seg5/scripts": 120
+  }
+ },
+ {
+  "batch": "010",
+  "entries": 120,
+  "mix": {
+   "story/seg5/scripts": 120
+  }
+ },
+ {
+  "batch": "011",
+  "entries": 120,
+  "mix": {
+   "story/seg5/scripts": 120
+  }
+ },
+ {
+  "batch": "012",
+  "entries": 120,
+  "mix": {
+   "story/seg5/scripts": 120
+  }
+ },
+ {
+  "batch": "013",
+  "entries": 120,
+  "mix": {
+   "story/seg5/scripts": 120
+  }
+ },
+ {
+  "batch": "014",
+  "entries": 120,
+  "mix": {
+   "story/seg5/scripts": 119,
+   "story/seg5/pointer_texts": 1
+  }
+ },
+ {
+  "batch": "015",
+  "entries": 70,
+  "mix": {
+   "story/seg5/scripts": 70
+  }
+ },
+ {
+  "batch": "016",
+  "entries": 120,
+  "mix": {
+   "story/seg6/gendered_dialogue_fragments": 2,
+   "story/seg6/scripts": 118
+  }
+ },
+ {
+  "batch": "017",
+  "entries": 120,
+  "mix": {
+   "story/seg6/scripts": 120
+  }
+ },
+ {
+  "batch": "018",
+  "entries": 120,
+  "mix": {
+   "story/seg6/scripts": 120
+  }
+ },
+ {
+  "batch": "019",
+  "entries": 120,
+  "mix": {
+   "story/seg6/scripts": 120
+  }
+ },
+ {
+  "batch": "020",
+  "entries": 120,
+  "mix": {
+   "story/seg6/scripts": 120
+  }
+ },
+ {
+  "batch": "021",
+  "entries": 120,
+  "mix": {
+   "story/seg6/scripts": 120
+  }
+ },
+ {
+  "batch": "022",
+  "entries": 120,
+  "mix": {
+   "story/seg6/scripts": 120
+  }
+ },
+ {
+  "batch": "023",
+  "entries": 52,
+  "mix": {
+   "story/seg6/scripts": 52
+  }
+ },
+ {
+  "batch": "024",
+  "entries": 120,
+  "mix": {
+   "ui/seg5/trainer_names": 44,
+   "ui/seg4/trainer_names": 22,
+   "ui/seg6/trainer_names": 54
+  }
+ },
+ {
+  "batch": "025",
+  "entries": 111,
+  "mix": {
+   "ui/seg5/trainer_names": 44,
+   "ui/seg6/trainer_names": 43,
+   "ui/seg4/trainer_names": 24
+  }
+ }
+]

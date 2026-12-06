@@ -1,0 +1,166 @@
+{
+ "batch": "bad",
+ "entries": [
+  {
+   "id": "scr_1EDF883",
+   "category": "scripts",
+   "group": "story",
+   "subgroup": "scripts",
+   "segment": "seg4",
+   "maps": [
+    "Auburn Waterway"
+   ],
+   "ref_tier": "A",
+   "en": "As clear as your victory[game-token-1]",
+   "placeholders": [
+    {
+     "placeholder": "[game-token-1]",
+     "token": "\\."
+    }
+   ],
+   "en_raw": "As clear as your victory\\.",
+   "limits": {
+    "slot_bytes": 26,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_1EDF821",
+      "en": "’Til the rain bringeth us together again, I bid you adieu."
+     },
+     {
+      "id": "scr_1EDF85C",
+      "en": "The water in this lake[game-token-1] It’s so clear!"
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_1EDF89D",
+      "en": "I prefer swimming in a calm lake much more than in the sea."
+     },
+     {
+      "id": "scr_1EDF8D9",
+      "en": "Look at my lips[game-token-1] They’re the colour of Oran Berries!"
+     }
+    ]
+   },
+   "speaker_hint": "trainer battle text; trainer(s): Harold",
+   "en_px": 141,
+   "ja": "",
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "scr_1F1A561",
+   "category": "scripts",
+   "group": "story",
+   "subgroup": "scripts",
+   "segment": "seg5",
+   "maps": [
+    "Dehara City"
+   ],
+   "ref_tier": "A",
+   "en": "The magnetic floor lifts all Electric- and Steel-types right off the ground!",
+   "placeholders": [],
+   "en_raw": "The magnetic floor lifts all\nElectric- and Steel-types right\\loff the ground!",
+   "limits": {
+    "slot_bytes": 77,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_1F1A524",
+      "en": "Are you having trouble coping with the magnetism?"
+     },
+     {
+      "id": "scr_1F1A556",
+      "en": "Seems not!"
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_1F1A5AE",
+      "en": "Ooh[game-token-1] Wrong turn[game-token-2]"
+     },
+     {
+      "id": "scr_1F1A5BF",
+      "en": "You were close, though."
+     }
+    ]
+   },
+   "en_px": 172,
+   "fa_segments": [
+    {
+     "text": "The magnetic floor lifts all",
+     "after": "FE"
+    },
+    {
+     "text": "Electric- and Steel-types right",
+     "after": "FA"
+    },
+    {
+     "text": "off the ground!",
+     "after": null
+    }
+   ],
+   "ja_segments": [
+    "",
+    "",
+    ""
+   ],
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "tbl_trainer_names_00031_23EFA4",
+   "category": "trainer_names",
+   "group": "ui",
+   "subgroup": "trainer_names",
+   "segment": "seg5",
+   "maps": [],
+   "ref_tier": null,
+   "en": "Garth",
+   "placeholders": [],
+   "en_raw": "Garth",
+   "limits": {
+    "slot_bytes": 12,
+    "hard_max_bytes": 12,
+    "renderer": "menu/label (soft px limit)"
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "tbl_trainer_names_00029_23EF54",
+      "en": "Ginger"
+     },
+     {
+      "id": "tbl_trainer_names_00030_23EF7C",
+      "en": "Artred"
+     }
+    ],
+    "next": [
+     {
+      "id": "tbl_trainer_names_00032_23EFCC",
+      "en": "Featred"
+     },
+     {
+      "id": "tbl_trainer_names_00033_23EFF4",
+      "en": "Wyatt"
+     }
+    ]
+   },
+   "en_px": 28,
+   "ja": "",
+   "skip": "",
+   "can_relocate": false,
+   "reloc_note": "fixed slot"
+  }
+ ]
+}

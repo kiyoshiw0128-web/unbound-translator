@@ -1,0 +1,30 @@
+{
+  "note": "Round 2 (badges 4-6). Region-name based map selection, same method as work/gym3/routes.json. Gym order evidence (ROM text): badge lines scr_1F17835 (Fall Badge, Mel, Fallshore City), scr_1F17E86 (Battery Badge, Galavan, Dehara City), scr_1F184CD (Ring Badge, Big Mo, Antisis City); badge-line order in ROM = Leaf, Vision, Wings, Fall, Battery, Ring, Swamp, Time; the gym boards scr_1F1EBCA.. list Dresco, Crater, Blizzard, Fallshore, Dehara, Antisis, Polder, Redwood. Route evidence: route/town signs scr_1F7114F (Route 9: Route 7/Frost Mountain <-> Tehl Town), scr_1F711FF/1F71246 (Route 10: Tehl Town, Auburn Waterway <-> Fallshore City), scr_1F7139B (Route 11: Fallshore City <-> Epidimy Town, Tarmigan Town), scr_1F71685 (Route 12: Dehara City <-> Tarmigan Town, Route 14), scr_1F71AA1 (Great Desert: Dehara City <-> Gurun Town), scr_1F71D04 (Route 16: Gurun Town <-> Antisis City <-> Route 17), scr_1F71BE6 (Vivill Woods: Vivill Town <-> Gurun Town). Order evidence for the side areas: scr_1F419E6 (Shadow Base: get Dehara's badge before regrouping), scr_1F38C8F/1EFDDB3 (Ruins of Void needs Surf = Battery Badge, via Route 14), scr_1F46EF5 (Vivill Town: earn the Antisis badge, then east along Route 17 to Seaport City), scr_1FA3F77 (Tarmigan nightmare quest, boat at Fallshore).",
+  "start_maps": {},
+  "partial_hosts": {},
+  "ui_scope": false,
+  "tierB_window": 64,
+  "exclude_sets": ["gym3"],
+  "backfill": {"from": "gym3", "window": 256, "segment": "seg3b"},
+  "excluded_maps": {
+    "map_004_009": "29-warp hub (Frozen Heights) - same exclusion as gym3; not in any gym6 region anyway"
+  },
+  "segments": {
+    "seg3b": {"label": "gym3-range backfill (pointer owners 65-256 bytes after a parser stop in the gym3 maps)",
+              "regions": []},
+    "seg4": {"label": "badge 3 -> badge 4 (Fallshore City, Mel, Fall Badge)",
+             "regions": ["Route 9", "Autl Woods", "Underground Pass", "Tehl Town", "Auburn Waterway", "Route 10", "Cave of Being", "Fallshore City", "KBT Expressway"]},
+    "seg5": {"label": "badge 4 -> badge 5 (Dehara City, Galavan, Battery Badge)",
+             "regions": ["Route 11", "Cliff Cave", "Epidimy Town", "Thundercap Mt.", "Tarmigan Town", "Tarmigan Mansion", "Fullmoon Island", "Newmoon Island", "Route 12", "Shadow Base", "Dehara City", "Dehara Dept.", "Game Corner"]},
+    "seg6": {"label": "badge 5 -> badge 6 (Antisis City, Big Mo, Ring Badge)",
+             "regions": ["Route 13", "Route 14", "Ruins of Void", "Great Desert", "Desert Ruins", "Gurun Town", "Vivill Woods", "Vivill Town", "Vivill Warehouse", "Route 15", "Route 16", "Antisis City", "Antisis Port", "Antisis Sewers", "Ferrothorn Turf"]}
+  },
+  "left_out_on_purpose": {
+    "Hidden Grotto": "raid-den side maps, same as gym3",
+    "Route 17 / Seaport City / Polder / Redwood / Battleground / Victory Road / Route 18": "after badge 6 or endgame",
+    "Rift Cave / Cube Space / Cube Corp.": "Cube plot, later",
+    "Underwater": "Dive maps (raid dens); needs later HM",
+    "Battle Frontier / Battle Tower / Battle Circus / Battle Mine": "post-game facilities"
+  },
+  "shared_interior_group0": "maps in group 0 (Pokemon Center / Mart / generic interiors) are included when an included map warps into them; entries already translated in gym3 are skipped"
+}
