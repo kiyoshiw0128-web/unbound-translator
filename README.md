@@ -1,3 +1,52 @@
+# Pokémon Unbound — Japanese (kana) fan translation · 日本語化（かな）
+
+> **This branch (`japanese-support`) is a personal, unofficial Japanese build of Pokémon Unbound v2.1.1.1.**
+> It is not affiliated with Skeli Games or the Pokémon Unbound team. **No ROM is included**; bring your own.
+
+**Status**
+
+- The main story is in Japanese from the start to the Hall of Fame: dialogue, menus, items, moves, abilities, battle
+  messages, type names. Side missions, post-game areas and Pokédex descriptions are still partly English.
+- Text is kana only (hiragana/katakana, no kanji), like the original Game Boy titles.
+- Kana are drawn into unused slots of the game's Latin font, so each kana is one byte. Japanese strings then fit the
+  game's fixed-size fields, and no text-engine code is changed. See `work/font/DESIGN.md`.
+- The translations were drafted by AI (Claude Sonnet) in batches. Scripts check every line for control tokens, line
+  width, slot size and RAM buffer size. A headless emulator run checks the prologue. A human plays the result.
+  Expect some unnatural wording.
+
+**Credits**
+
+- [Simopich/unbound-translator](https://github.com/Simopich/unbound-translator): the extraction and injection
+  toolchain this fork is built on (MIT).
+- AKTK-yq: the original Japanese support work
+  ([PR #24](https://github.com/Simopich/unbound-translator/pull/24)), including the first 2,403 kana lines.
+- Skeli Games and the Pokémon Unbound team for the game. Pokémon belongs to Nintendo, Game Freak and The Pokémon
+  Company.
+
+**Building (developers)**
+
+You need your own English Pokémon Unbound v2.1.1.1 ROM (MD5 `9cad8e771940e7f7094d13911552cef0`) at
+`rom/unbound.gba`, and Python 3.10+.
+
+1. Set up the environment and rebuild the 2,403-line base. See `BUILD_JA_LOCAL.md` (Japanese).
+2. Extract the text for the work rounds. See the first rows of `.audit/unbound-ja-gym3.tsv` and `work/gym3/README.md`.
+3. Run `SETS=gym3,gym6,gym8 OUT=out/unbound-ja-hof.gba work/font/build.sh`.
+   The build fails unless every check passes. The bridge check needs a patched headless mGBA; see
+   `local_build/bridge_check/`.
+
+| Folder | Content |
+|---|---|
+| `work/gym3`, `work/gym6`, `work/gym8` | Selection, batches, translations and tools for badges 1–3, 4–6, and 7 to the Hall of Fame |
+| `work/font` | Single-byte kana font: mapping, font patch and build |
+| `local_build` | Base rebuild, overflow audit, post-build reverts, headless prologue check |
+| `.audit/*.tsv` | Decision logs |
+
+**日本語の説明**：Pokémon Unbound を、ひらがなとカタカナで遊べるようにした個人の非公式の日本語化です。ROM は入っていません。
+本編は最初から殿堂入りまで日本語になっています。ミッションや殿堂入りのあと、図鑑の説明の一部はまだ英語です。訳は AI（Claude Sonnet）で作りました。
+不自然な言い回しが残っているかもしれません。
+
+---
+
 # unbound-translator
 
 [![Release patches](https://github.com/Simopich/unbound-translator/actions/workflows/release-ready-translations.yml/badge.svg)](https://github.com/Simopich/unbound-translator/actions/workflows/release-ready-translations.yml)
