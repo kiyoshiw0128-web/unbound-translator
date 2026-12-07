@@ -1,0 +1,530 @@
+[
+ {
+  "batch": "001",
+  "entries": 120,
+  "mix": {
+   "story/A/system_messages": 120
+  }
+ },
+ {
+  "batch": "002",
+  "entries": 120,
+  "mix": {
+   "story/A/system_messages": 120
+  }
+ },
+ {
+  "batch": "003",
+  "entries": 60,
+  "mix": {
+   "story/A/system_messages": 29,
+   "story/A/map_script": 16,
+   "story/A/scripts": 15
+  }
+ },
+ {
+  "batch": "004",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "005",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "006",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "007",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "008",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "009",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "010",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "011",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "012",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "013",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "014",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "015",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "016",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "017",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "018",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "019",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "020",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "021",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "022",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "023",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "024",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "025",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "026",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "027",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "028",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "029",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "030",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "031",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "032",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "033",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "034",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "035",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "036",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "037",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "038",
+  "entries": 120,
+  "mix": {
+   "story/A/scripts": 120
+  }
+ },
+ {
+  "batch": "039",
+  "entries": 43,
+  "mix": {
+   "story/A/scripts": 42,
+   "story/A/script_table": 1
+  }
+ },
+ {
+  "batch": "040",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_species": 150
+  }
+ },
+ {
+  "batch": "041",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_species": 150
+  }
+ },
+ {
+  "batch": "042",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_species": 150
+  }
+ },
+ {
+  "batch": "043",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_species": 150
+  }
+ },
+ {
+  "batch": "044",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_species": 150
+  }
+ },
+ {
+  "batch": "045",
+  "entries": 95,
+  "mix": {
+   "ui/B/dex_species": 95
+  }
+ },
+ {
+  "batch": "046",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_description": 150
+  }
+ },
+ {
+  "batch": "047",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_description": 150
+  }
+ },
+ {
+  "batch": "048",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_description": 150
+  }
+ },
+ {
+  "batch": "049",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_description": 150
+  }
+ },
+ {
+  "batch": "050",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_description": 150
+  }
+ },
+ {
+  "batch": "051",
+  "entries": 150,
+  "mix": {
+   "ui/B/dex_description": 150
+  }
+ },
+ {
+  "batch": "052",
+  "entries": 12,
+  "mix": {
+   "ui/B/dex_description": 12
+  }
+ },
+ {
+  "batch": "053",
+  "entries": 120,
+  "mix": {
+   "story/C/postgame_script": 120
+  }
+ },
+ {
+  "batch": "054",
+  "entries": 120,
+  "mix": {
+   "story/C/postgame_script": 120
+  }
+ },
+ {
+  "batch": "055",
+  "entries": 99,
+  "mix": {
+   "story/C/postgame_script": 99
+  }
+ },
+ {
+  "batch": "056",
+  "entries": 88,
+  "mix": {
+   "story/C/postgame_script": 88
+  }
+ },
+ {
+  "batch": "057",
+  "entries": 65,
+  "mix": {
+   "story/C/postgame_keyword": 65
+  }
+ },
+ {
+  "batch": "058",
+  "entries": 120,
+  "mix": {
+   "story/C/postgame_table": 120
+  }
+ },
+ {
+  "batch": "059",
+  "entries": 120,
+  "mix": {
+   "story/C/postgame_table": 120
+  }
+ },
+ {
+  "batch": "060",
+  "entries": 120,
+  "mix": {
+   "story/C/postgame_table": 120
+  }
+ },
+ {
+  "batch": "061",
+  "entries": 120,
+  "mix": {
+   "story/C/postgame_table": 120
+  }
+ },
+ {
+  "batch": "062",
+  "entries": 120,
+  "mix": {
+   "story/C/postgame_table": 120
+  }
+ },
+ {
+  "batch": "063",
+  "entries": 120,
+  "mix": {
+   "story/C/postgame_table": 120
+  }
+ },
+ {
+  "batch": "064",
+  "entries": 107,
+  "mix": {
+   "story/C/postgame_table": 107
+  }
+ },
+ {
+  "batch": "065",
+  "entries": 150,
+  "mix": {
+   "ui/D/trainer_names": 150
+  }
+ },
+ {
+  "batch": "066",
+  "entries": 68,
+  "mix": {
+   "ui/D/trainer_names": 68
+  }
+ },
+ {
+  "batch": "067",
+  "entries": 103,
+  "mix": {
+   "ui/D/ui_strings": 103
+  }
+ },
+ {
+  "batch": "068",
+  "entries": 150,
+  "mix": {
+   "ui/D/labels": 150
+  }
+ },
+ {
+  "batch": "069",
+  "entries": 150,
+  "mix": {
+   "ui/D/labels": 150
+  }
+ },
+ {
+  "batch": "070",
+  "entries": 150,
+  "mix": {
+   "ui/D/labels": 150
+  }
+ },
+ {
+  "batch": "071",
+  "entries": 150,
+  "mix": {
+   "ui/D/labels": 150
+  }
+ },
+ {
+  "batch": "072",
+  "entries": 150,
+  "mix": {
+   "ui/D/labels": 150
+  }
+ },
+ {
+  "batch": "073",
+  "entries": 150,
+  "mix": {
+   "ui/D/labels": 150
+  }
+ },
+ {
+  "batch": "074",
+  "entries": 150,
+  "mix": {
+   "ui/D/labels": 150
+  }
+ },
+ {
+  "batch": "075",
+  "entries": 62,
+  "mix": {
+   "ui/D/labels": 62
+  }
+ }
+]

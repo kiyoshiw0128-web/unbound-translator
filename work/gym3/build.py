@@ -31,7 +31,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_batch import evaluate, load_filled  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "local_build/font"))
 import textcheck  # noqa: E402
-from gymlib import CM, ROOT, W, injector, load_prepared, make_pipeline_entry, run_controlfix  # noqa: E402
+from gymlib import (CM, DEX_SPECIES_CATEGORY, DEX_SUFFIX, DEX_SUFFIX_ID, ROOT, W, injector, load_prepared,  # noqa: E402
+                    make_pipeline_entry, run_controlfix, strip_dex_suffix)
 
 SOURCE_MD5 = "9cad8e771940e7f7094d13911552cef0"
 BASE_MD5 = "ddaa2cff9931d0d0b71f3eab5fb685b9"
@@ -55,6 +56,19 @@ def rebuild_base(prep):
     applied = [e for e in inv["entries"] if e["status"] == "APPLIED_JAPANESE"]
     assert len(applied) == 2403
     payloads = textcheck.inventory_payloads(applied, injector())
+    # The Pokédex prints the category and then the suffix string (scr_415F8F). The inventory's pokedex_species texts still end in
+    # ポケモン (recorded in the inventory and in batch04); the ROM gets them without it. Only `new` changes: the hash check and the
+    # batch04 comparison below still use the recorded text. `dex_stripped` is the exact set of ids this touches.
+    dex_stripped = set()
+    for e in applied:
+        if e["category"] != DEX_SPECIES_CATEGORY:
+            continue
+        text = e["candidate_japanese"]  # "[japanese]かえんポケモン[latin]"
+        head, tail = (text[:-len("[latin]")], "[latin]") if text.endswith("[latin]") else (text, "")
+        if strip_dex_suffix(head) != head:
+            dex_stripped.add(e["id"])
+            payloads[e["id"]] = (payloads[e["id"]][0],
+                                 textcheck.inventory_payloads([{**e, "candidate_japanese": strip_dex_suffix(head) + tail}], injector())[e["id"]][1])
     rom = bytearray(source)
     footprint = []  # byte ranges owned by the 2,403 existing entries
     for e in applied:
@@ -79,9 +93,13 @@ def rebuild_base(prep):
                 footprint.append((p, p + 4))
         # the decoded text at this placement must equal what the batch04 ROM says (decoded from the ROMs, not from the inputs)
         at = pos if v["placement"] == "IN_PLACE" else dest
-        assert textcheck.same_text(textcheck.c_string(batch04, at), textcheck.c_string(bytes(rom), at)), f"decoded text changed: {e['id']}"
+        was, now = textcheck.c_string(batch04, at), textcheck.c_string(bytes(rom), at)
+        if e["id"] in dex_stripped:  # the one intended difference: batch04 text = new text + the suffix
+            assert textcheck.decoded_old(was) == textcheck.decoded_new(now) + DEX_SUFFIX, f"dex category is not batch04 minus {DEX_SUFFIX}: {e['id']}"
+        else:
+            assert textcheck.same_text(was, now), f"decoded text changed: {e['id']}"
     print(f"inventory: {len(applied)} entries re-encoded, {sum(len(o) for o, _ in payloads.values())} -> "
-          f"{sum(len(n) for _, n in payloads.values())} bytes, decoded text identical to batch04")
+          f"{sum(len(n) for _, n in payloads.values())} bytes, decoded text identical to batch04 except {len(dex_stripped)} Pokédex categories without {DEX_SUFFIX}")
     return bytes(rom), footprint
 
 
@@ -164,6 +182,18 @@ def main():
             print(f"  REJECTED {i}: {e[0]}")
         if a.strict:
             sys.exit("strict: checker errors present")
+    if not a.filled:
+        # The Pokédex draws the category and then this string (" Pokémon", only referenced from the dex code at 0x1058C0).
+        # The build owns it, so no round has to translate it (batch 069's scr_415F8F is then optional); an answer that differs is an error.
+        row = {"can_relocate": False, "reloc_note": "pointer_texts", "en_px": 0}
+        fixed, _ = run_controlfix([make_pipeline_entry(prep[DEX_SUFFIX_ID], row, DEX_SUFFIX)])
+        suffix = fixed[DEX_SUFFIX_ID]["translated"]
+        assert translations.setdefault(DEX_SUFFIX_ID, suffix) == suffix, \
+            f"{DEX_SUFFIX_ID} ({sources.get(DEX_SUFFIX_ID)}) must be {DEX_SUFFIX!r}: the build sets the Pokédex suffix"
+        sources.setdefault(DEX_SUFFIX_ID, "build: Pokédex suffix")
+    doubled = sorted(i for i, t in translations.items() if prep[i]["category"] == DEX_SPECIES_CATEGORY and strip_dex_suffix(t) != t)
+    if doubled:
+        sys.exit(f"{len(doubled)} Pokédex categories end in {DEX_SUFFIX} (the dex prints it again): {doubled[:5]} from {sources[doubled[0]]}")
     print(f"== {len(translations)} new translations go to the injector")
 
     # ---- injector ----------------------------------------------------------------------------------------

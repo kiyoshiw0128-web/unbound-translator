@@ -11,9 +11,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gymlib import (CM, DIALOGUE_CATEGORIES, BATTLE_LINE_PX, FIELD_LINE_PX, GYM, ROOT, SHARED, W, STRICT_LINE_CATEGORIES,  # noqa: E402
+from gymlib import (CM, DEX_SPECIES_CATEGORY, DIALOGUE_CATEGORIES, BATTLE_LINE_PX, FIELD_LINE_PX, GYM, ROOT, SHARED, W, STRICT_LINE_CATEGORIES,  # noqa: E402
                     glossary, line_widths, load_prepared, load_selection, make_pipeline_entry, postcheck, prior_translations,
-                    precheck, run_controlfix)
+                    precheck, run_controlfix, strip_dex_suffix)
 from lib.gen3_font import text_pixel_width  # noqa: E402
 from lib.pcs_text import Charmap  # noqa: E402
 from lib.translation_tokens import strip_hma_quotes  # noqa: E402
@@ -41,6 +41,8 @@ def limits_for(r, e):
     en_lines = max((len([l for l in p.split("\n") if l]) for p in
                     strip_hma_quotes(e["original"]).replace("\\l", "\n").replace("\\p", "\n\n").split("\n\n")), default=1)
     lim = {"slot_bytes": e["byte_length"]}
+    if e["id"] in RAM_COPY:
+        lim["ram_copy_capacity_bytes"] = RAM_COPY[e["id"]]["capacity"]  # game code copies this string into a fixed RAM buffer (FF included)
     if not r["can_relocate"]:
         lim["hard_max_bytes"] = e["byte_length"]  # incl. FF terminator; 1 byte per kana; tokens cost bytes too
     if cat == "battle_messages":
@@ -107,6 +109,7 @@ for n in map_entries:
     map_entries[n] = sorted(set(map_entries[n]), key=lambda i: int(prep[i]["address"], 16))
 
 
+RAM_COPY = json.loads((SHARED / "ram_copy_capacity.json").read_text(encoding="utf-8"))["entries"]
 prior_ja = prior_translations(sel["meta"].get("prior_rounds", []))  # earlier rounds' answers: neighbours show them as ja_applied
 
 
@@ -163,6 +166,8 @@ def row_for(i, r):
             row["prior_draft"] = d
     if r.get("pokeapi_rejected"):
         row["pokeapi_value_rejected"] = r["pokeapi_rejected"]
+    if r.get("pokeapi_verified"):
+        row["pokeapi_value_verified"] = r["pokeapi_verified"]  # official ja-hrkt text that already passes the checker: copy it as ja
     px = en_px(e)
     row["en_px"] = px
     if r.get("fa_segments"):
@@ -188,10 +193,12 @@ def normalise(v):
     return v
 
 
-for r in recs.values():
+for i, r in recs.items():
     if "pokeapi" in r:
         r["pokeapi_raw"] = r["pokeapi"]
         r["pokeapi"] = normalise(r["pokeapi"])
+        if prep[i]["category"] == DEX_SPECIES_CATEGORY:
+            r["pokeapi"] = strip_dex_suffix(r["pokeapi"])  # the Pokédex prints the ポケモン suffix as its own string
 cand = [(i, r) for i, r in recs.items() if "pokeapi" in r]
 entries, rows = [], {}
 for i, r in cand:
@@ -213,6 +220,12 @@ for e in entries:
         pre_bad[i] = "; ".join(errs)
     else:
         pre_ok[i] = {"ja": ja, "source": "PokeAPI ja-hrkt", "bytes": info.get("bytes"), "relocates": bool(info.get("relocates"))}
+if sel["meta"].get("prefill_as_hint"):
+    # round `rest`: a validated PokeAPI value is offered as a hint, not injected, so a build with no answers stays byte-identical to the previous release
+    for i, v in pre_ok.items():
+        recs[i]["pokeapi_verified"] = v["ja"]
+        recs[i].pop("pokeapi", None)
+    pre_ok = {}
 dropped_pokedex = []
 for i, why in pre_bad.items():
     recs[i]["pokeapi_rejected"] = recs[i].pop("pokeapi") + "  (" + why + ")"
@@ -230,8 +243,18 @@ SUB_ORDER = {"scripts": 0, "plain_scripts": 0, "gendered_dialogue_fragments": 0,
              "trainer_names": 4, "names": 5, "descriptions": 6, "pokedex_prefill_only": 7}
 
 
+REST_SUB_ORDER = {"system_messages": 0, "map_script": 1, "scripts": 2, "script_table": 3, "gendered_dialogue_fragments": 4,
+                  "dex_species": 0, "dex_description": 1,
+                  "postgame_script": 0, "postgame_keyword": 1, "postgame_table": 2,
+                  "trainer_names": 0, "ui_strings": 1, "labels": 2}
+BY_SEGMENT = sel["meta"].get("order") == "segment"    # round `rest`: batches follow segment A,B,C,D so translation can stop after any of them
+BATCH_MAX_BY_SUB = sel["meta"].get("batch_max_by_subgroup", {})
+
+
 def sort_key(item):
     i, r = item
+    if BY_SEGMENT:
+        return (r["segment"], REST_SUB_ORDER.get(r["subgroup"], 9), r["maps"][0] if r["maps"] else "", int(prep[i]["address"], 16))
     seg = r["segment"] or "zzz"
     is_story = r["group"] == "story"
     return (0 if is_story else 1, seg if is_story else "", SUB_ORDER.get(r["subgroup"], 9) if not is_story else 0,
@@ -247,12 +270,14 @@ batches, cur, chars = [], [], 0
 for i, r in todo:
     row = row_for(i, r)
     n = len(row["en_raw"]) + 60
-    key = (r["group"], r["segment"] if r["group"] == "story" else None)
-    if cur and (len(cur) >= BATCH_MAX or chars + n > BATCH_MAX_CHARS or cur_key != key):
+    key = (r["segment"],) if BY_SEGMENT else (r["group"], r["segment"] if r["group"] == "story" else None)
+    cap = BATCH_MAX_BY_SUB.get(r["subgroup"], BATCH_MAX) if BY_SEGMENT else BATCH_MAX
+    if cur and (len(cur) >= cap or chars + n > BATCH_MAX_CHARS or cur_key != key
+                or (BY_SEGMENT and cur_sub != r["subgroup"] and len(cur) >= 60)):
         batches.append(cur)
         cur, chars = [], 0
     if not cur:
-        cur_key = key
+        cur_key, cur_sub = key, r["subgroup"]
     cur.append(row)
     chars += n
 if cur:

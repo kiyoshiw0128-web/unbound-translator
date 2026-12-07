@@ -29,6 +29,9 @@ import textcheck  # noqa: E402
 from lib.ja_kana_page import SLOT_TO_JP  # noqa: E402
 from lib.pcs_text import decode_pcs  # noqa: E402
 
+sys.path.insert(0, str(ROOT / "work/gym3"))
+from gymlib import DEX_SPECIES_CATEGORY, DEX_SUFFIX  # noqa: E402
+
 
 def pointer_target(rom: bytes, source: int):
     word = int.from_bytes(rom[source:source + 4], "little")
@@ -93,6 +96,10 @@ def compare(old: bytes, new: bytes, entries: list[dict], source: bytes) -> dict:
             allowed.append((t_new, t_new + len(s_new)))
             if "[japanese]" in decode_pcs(s_old, 0, textcheck.MAX_STRING).text:  # the two-page ROMs wrap every Japanese string in FC15 .. FC16
                 kind = "japanese" if textcheck.same_text(s_old, s_new) else "bad"
+                if kind == "bad" and entry["category"] == DEX_SPECIES_CATEGORY:  # intended: the dex suffix string carries ポケモン
+                    o, n = textcheck.decoded_old(s_old), textcheck.decoded_new(s_new)
+                    if o.endswith(DEX_SUFFIX) and n == o[:-len(DEX_SUFFIX)]:
+                        kind = "japanese"
             elif s_new == textcheck.lookalike_of(s_old):
                 kind = "english"
             elif s_old == english:

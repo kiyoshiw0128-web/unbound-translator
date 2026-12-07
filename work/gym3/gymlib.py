@@ -47,6 +47,18 @@ LAYOUT_RE = re.compile(r"\\[nlp](?![A-Za-z])|\n|\r")
 KANJI_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 
 
+# The Pokédex prints the species category and then, as a separate string (scr_415F8F, " Pokémon"), the suffix.
+# So a pokedex_species text never ends in ポケモン; the build sets the suffix string itself (work/gym3/build.py).
+DEX_SPECIES_CATEGORY = "pokedex_species"
+DEX_SUFFIX_ID = "scr_415F8F"
+DEX_SUFFIX = "ポケモン"
+
+
+def strip_dex_suffix(text):
+    """The category without its trailing ポケモン (the suffix string carries it)."""
+    return text[:-len(DEX_SUFFIX)] if text.endswith(DEX_SUFFIX) and len(text) > len(DEX_SUFFIX) else text
+
+
 def injector():
     global _inj
     if _inj is None:

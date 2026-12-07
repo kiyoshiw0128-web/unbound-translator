@@ -1,0 +1,165 @@
+{
+ "batch": "bad",
+ "entries": [
+  {
+   "id": "scr_41A220",
+   "category": "pointer_texts",
+   "group": "story",
+   "subgroup": "system_messages",
+   "segment": "A",
+   "maps": [],
+   "ref_tier": null,
+   "en": "Used the item [buffer1-1], which was in the Key Items Sector.",
+   "placeholders": [
+    {
+     "placeholder": "[buffer1-1]",
+     "token": "[buffer1]"
+    }
+   ],
+   "en_raw": "Used the item [buffer1], which was\nin the Key Items Sector.",
+   "limits": {
+    "slot_bytes": 53,
+    "hard_max_bytes": 53,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_41A1CD",
+      "en": "Took the item [buffer2-1] from [buffer1-2]."
+     },
+     {
+      "id": "scr_41A1E7",
+      "en": "Used the item [buffer1-1] on [buffer2-2] at this location."
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_41A2B0",
+      "en": "Pokémon were fully restored at a Pokémon CENTER."
+     },
+     {
+      "id": "scr_41A312",
+      "en": "In the end, [control-code-1] sent out [control-code-2] while [control-code-3] countered w…"
+     }
+    ]
+   },
+   "en_px": 195,
+   "ja": "",
+   "skip": "",
+   "can_relocate": false,
+   "reloc_note": "pointer_texts"
+  },
+  {
+   "id": "scr_18671A",
+   "category": "scripts",
+   "group": "story",
+   "subgroup": "scripts",
+   "segment": "A",
+   "maps": [],
+   "ref_tier": null,
+   "en": "You can’t see it from up top, but there’s a passage that goes under the bridge!",
+   "placeholders": [],
+   "en_raw": "You can’t see it from up top, but\nthere’s a passage that goes under\\lthe bridge!",
+   "limits": {
+    "slot_bytes": 80,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_1866D1",
+      "en": "Do you know where you’re going?"
+     },
+     {
+      "id": "scr_186707",
+      "en": "You must know."
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_18678B",
+      "en": "It’s getting hotter out here[game-token-1]"
+     },
+     {
+      "id": "scr_1867C1",
+      "en": "No heat, no help."
+     }
+    ]
+   },
+   "en_px": 185,
+   "fa_segments": [
+    {
+     "text": "You can’t see it from up top, but",
+     "after": "FE"
+    },
+    {
+     "text": "there’s a passage that goes under",
+     "after": "FA"
+    },
+    {
+     "text": "the bridge!",
+     "after": null
+    }
+   ],
+   "ja_segments": [
+    "",
+    "",
+    ""
+   ],
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "tbl_pokedex_descriptions_00016_4452FD",
+   "category": "pokedex_descriptions",
+   "group": "ui",
+   "subgroup": "dex_description",
+   "segment": "B",
+   "maps": [],
+   "ref_tier": null,
+   "en": "It flies over its wide territory in search of prey, downing it with its highly developed claws.",
+   "placeholders": [],
+   "en_raw": "It flies over its wide territory in\nsearch of prey, downing it with its\nhighly developed claws.",
+   "limits": {
+    "slot_bytes": 96,
+    "renderer": "description box",
+    "max_lines": 3
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "tbl_pokedex_descriptions_00014_445234",
+      "en": "It can take down any opponent with its powerful poison stingers. It sometimes attacks in …",
+      "ja_applied": "きょうりょくな どくばりでどんな あいても たおせる。ときには むれで おそうこともある。"
+     },
+     {
+      "id": "tbl_pokedex_descriptions_00015_445296",
+      "en": "Common in grassy areas and forests, it is very docile and will chase off enemies by flapp…",
+      "ja_applied": "くさむらや もりに おおくおとなしい せいかくで てきが きたらすなを まきあげて おいはらう。"
+     }
+    ],
+    "next": [
+     {
+      "id": "tbl_pokedex_descriptions_00017_44535E",
+      "en": "By flapping its wings with all its might, Pidgeot can make a gust of wind capable of bend…"
+     },
+     {
+      "id": "tbl_pokedex_descriptions_00018_4453C8",
+      "en": "Living wherever there is food available, it ceaselessly scavenges for edibles the entire …"
+     }
+    ]
+   },
+   "pokeapi_value_rejected": "ひろい なわばりを とびまわりながらえものを さがす。はったつしたあしの ツメで えものを しとめる。  (4 lines after wrapping, the source has 3)",
+   "en_px": 191,
+   "ja": "",
+   "skip": "",
+   "can_relocate": true
+  }
+ ]
+}

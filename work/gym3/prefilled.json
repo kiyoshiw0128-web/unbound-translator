@@ -15487,267 +15487,267 @@
    "relocates": false
   },
   "tbl_pokedex_species_00016_1A35A54": {
-   "ja": "とりポケモン",
+   "ja": "とり",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 11,
+   "bytes": 7,
    "relocates": false
   },
   "tbl_pokedex_species_00024_1A35B74": {
-   "ja": "ねずみポケモン",
+   "ja": "ねずみ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00025_1A35B98": {
-   "ja": "ねずみポケモン",
+   "ja": "ねずみ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00026_1A35BBC": {
-   "ja": "ねずみポケモン",
+   "ja": "ねずみ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00036_1A35D24": {
-   "ja": "きつねポケモン",
+   "ja": "きつね",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00045_1A35E68": {
-   "ja": "きのこポケモン",
+   "ja": "きのこ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00049_1A35EF8": {
-   "ja": "もぐらポケモン",
+   "ja": "もぐら",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00053_1A35F88": {
-   "ja": "あひるポケモン",
+   "ja": "あひる",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00059_1A36060": {
-   "ja": "おたまポケモン",
+   "ja": "おたま",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00060_1A36084": {
-   "ja": "おたまポケモン",
+   "ja": "おたま",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00071_1A36210": {
-   "ja": "くらげポケモン",
+   "ja": "くらげ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00085_1A36408": {
-   "ja": "あしかポケモン",
+   "ja": "あしか",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00087_1A36450": {
-   "ja": "ヘドロポケモン",
+   "ja": "ヘドロ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00099_1A36600": {
-   "ja": "ボールポケモン",
+   "ja": "ボール",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00139_1A36BA0": {
-   "ja": "こうらポケモン",
+   "ja": "こうら",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00151_1A36D50": {
-   "ja": "はっぱポケモン",
+   "ja": "はっぱ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00155_1A36DE0": {
-   "ja": "かざんポケモン",
+   "ja": "かざん",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00178_1A3711C": {
-   "ja": "わたげポケモン",
+   "ja": "わたげ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00227_1A37800": {
-   "ja": "ダークポケモン",
+   "ja": "ダーク",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00284_1A38004": {
-   "ja": "きのこポケモン",
+   "ja": "きのこ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00312_1A383F4": {
-   "ja": "ほたるポケモン",
+   "ja": "ほたる",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00342_1A3882C": {
-   "ja": "どぐうポケモン",
+   "ja": "どぐう",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00379_1A38D60": {
-   "ja": "むげんポケモン",
+   "ja": "むげん",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00407_1A39150": {
-   "ja": "ずつきポケモン",
+   "ja": "ずつき",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00426_1A393FC": {
-   "ja": "うさぎポケモン",
+   "ja": "うさぎ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00497_1A39DF8": {
-   "ja": "ひぶたポケモン",
+   "ja": "ひぶた",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00584_1A3AA34": {
-   "ja": "きせつポケモン",
+   "ja": "きせつ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00589_1A3AAE8": {
-   "ja": "きのこポケモン",
+   "ja": "きのこ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00591_1A3AB30": {
-   "ja": "ふゆうポケモン",
+   "ja": "ふゆう",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00652_1A3B3C4": {
-   "ja": "キツネポケモン",
+   "ja": "キツネ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00653_1A3B3E8": {
-   "ja": "キツネポケモン",
+   "ja": "キツネ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00671_1A3B670": {
-   "ja": "ライドポケモン",
+   "ja": "ライド",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00713_1A3BC58": {
-   "ja": "おんぱポケモン",
+   "ja": "おんぱ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00724_1A3BDE4": {
-   "ja": "ひねこポケモン",
+   "ja": "ひねこ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00781_1A3C5E8": {
-   "ja": "うろこポケモン",
+   "ja": "うろこ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00782_1A3C60C": {
-   "ja": "うろこポケモン",
+   "ja": "うろこ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00807_1A3C990": {
-   "ja": "ナットポケモン",
+   "ja": "ナット",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00812_1A3CA44": {
-   "ja": "うさぎポケモン",
+   "ja": "うさぎ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00821_1A3CB88": {
-   "ja": "カラスポケモン",
+   "ja": "カラス",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00826_1A3CC3C": {
-   "ja": "きつねポケモン",
+   "ja": "きつね",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00830_1A3CCCC": {
-   "ja": "ひつじポケモン",
+   "ja": "ひつじ",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00879_1A3D3B0": {
-   "ja": "かせきポケモン",
+   "ja": "かせき",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00880_1A3D3D4": {
-   "ja": "かせきポケモン",
+   "ja": "かせき",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_pokedex_species_00881_1A3D3F8": {
-   "ja": "かせきポケモン",
+   "ja": "かせき",
    "source": "PokeAPI ja-hrkt",
-   "bytes": 12,
+   "bytes": 8,
    "relocates": false
   },
   "tbl_nature_names_00023_463E4F": {

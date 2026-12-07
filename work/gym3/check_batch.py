@@ -15,6 +15,7 @@ injector's encoder) and is judged on the controlfixed result:
     its encoded bytes (FF included) must not exceed the listed capacity (the Francis/Fresia prologue crash)
   * widths/lines: field dialogue <=208px, battle <=222px, <=screen, line count not above the English page for
     description categories and battle messages
+  * Pokédex categories (pokedex_species) do not end in ポケモン: the dex draws that suffix as a separate string
   * glossary names/places/titles from glossaries/ja.json appear (generic 'term' words only warn)
   * WARNING only: English proper nouns of work/gym3/proper_nouns.json found in `en` whose Japanese is missing
 Input may be the full batch file with ja/ja_segments filled in, or the compact answer file
@@ -28,7 +29,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gymlib import SHARED, W, load_prepared, make_pipeline_entry, postcheck, precheck, run_controlfix  # noqa: E402
+from gymlib import (DEX_SPECIES_CATEGORY, DEX_SUFFIX, SHARED, W, load_prepared, make_pipeline_entry, postcheck, precheck,  # noqa: E402
+                    run_controlfix, strip_dex_suffix)
 
 def load_filled(path, pristine_dir):
     """Accept the full filled batch file or the compact answer file
@@ -150,6 +152,10 @@ def evaluate(pristine_doc, filled_doc, allow_incomplete=False, prep=None):
         errs = precheck(base, prep[i], ja)
         if errs:
             res["errors"].extend(errs)
+            continue
+        if base["category"] == DEX_SPECIES_CATEGORY and strip_dex_suffix(ja.strip()) != ja.strip():
+            res["errors"].append(f"Pokédex category must not end in {DEX_SUFFIX}: the dex prints that suffix as its own string "
+                                 f"(scr_415F8F); write '{strip_dex_suffix(ja.strip())}'")
             continue
         res["ja"] = ja
         res["warnings"].extend(proper_noun_warnings(base["en"], ja, pn_items))
