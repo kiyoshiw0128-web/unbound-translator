@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Stage C build: clean ROM + the 2,403 applied entries (inventory) + the translations of one or more rounds -> out/unbound-ja-<last round>.gba
+"""Stage C build: clean ROM + the 2,403 applied entries (inventory) + the translations of one or more rounds -> out/unbound-ja-<last round>-nofont.gba
+(single-byte kana: the ROM only displays correctly after local_build/font/font_patch.py; run work/font/build.sh for the whole pipeline)
 
     .venv/bin/python work/gym3/build.py --dry-run                 # everything except writing the ROM
     .venv/bin/python work/gym3/build.py                           # real build of round gym3 (all filled batches + prefilled names)
@@ -8,7 +9,10 @@
 GYM (env) only picks the scratch dir (work/$GYM/build) and the proper-noun overlay; --sets names the rounds that are applied.
 
 Pipeline (the project's own tools, in order):
-  rebuild base JA ROM from rom/unbound.gba + inventory (asserts MD5 ddaa2cff.. = out/unbound-ja-phase6-cleanup-batch04.gba)
+  rebuild base JA ROM from rom/unbound.gba + inventory. Texts are encoded as single-byte kana (lib/ja_kana_page.py). The
+     recorded payload hashes belong to the old two-page bytes, so the check is: the old encoder still reproduces
+     them, and every entry decodes to the same text as the string in out/unbound-ja-phase6-cleanup-batch04.gba
+     (MD5 ddaa2cff.., read from that ROM), at the same placement.
   -> check every filled batch (check_batch.evaluate = 004 controlfix --target-lang ja + fit checks)
   -> 005_hybrid_injector.py on the base ROM with --fail-on-no-space (relocation into vetted FF space)
   -> verify: injector stats clean, every new text reads back, nothing outside the new slots / relocation targets /
@@ -25,6 +29,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_batch import evaluate, load_filled  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "local_build/font"))
+import textcheck  # noqa: E402
 from gymlib import CM, ROOT, W, injector, load_prepared, make_pipeline_entry, run_controlfix  # noqa: E402
 
 SOURCE_MD5 = "9cad8e771940e7f7094d13911552cef0"
@@ -43,22 +49,27 @@ def md5(b):
 def rebuild_base(prep):
     source = (ROOT / "rom/unbound.gba").read_bytes()
     assert md5(source) == SOURCE_MD5, "rom/unbound.gba is not the expected source ROM"
+    batch04 = BATCH04.read_bytes()
+    assert md5(batch04) == BASE_MD5, f"{BATCH04.name} is not the recorded batch04 ROM"
     inv = json.loads((ROOT / "out/phase7/ja_full_localization_inventory.json").read_text(encoding="utf-8"))
     applied = [e for e in inv["entries"] if e["status"] == "APPLIED_JAPANESE"]
     assert len(applied) == 2403
-    inj = injector()
+    payloads = textcheck.inventory_payloads(applied, injector())
     rom = bytearray(source)
     footprint = []  # byte ranges owned by the 2,403 existing entries
     for e in applied:
         v = e["applied_rom_verification"]
-        row = {**e["source"], "translated": e["candidate_japanese"]}
-        payload = inj["encode_text"](CM, inj["translation_for_injection"](row), plain_script=row["category"] == "plain_scripts")
-        assert hashlib.sha256(payload).hexdigest() == v["payload_sha256"], e["id"]
+        old_payload, payload = payloads[e["id"]]
+        assert hashlib.sha256(old_payload).hexdigest() == v["payload_sha256"], e["id"]  # the old encoder still reproduces the inventory
         pos, slot, dest = int(e["source"]["address"], 16), e["source"]["byte_length"], int(v["destination_offset"], 16)
         if v["placement"] == "IN_PLACE":
+            assert len(payload) <= slot
+            assert batch04[pos:pos + len(old_payload)] == old_payload
             rom[pos:pos + slot] = payload.ljust(slot, b"\xff")
             footprint.append((pos, pos + slot))
         else:
+            assert batch04[dest:dest + len(old_payload)] == old_payload
+            assert source[dest:dest + len(old_payload)] == b"\xff" * len(old_payload), e["id"]  # the shorter payload leaves free bytes
             rom[dest:dest + len(payload)] = payload
             footprint.append((dest, dest + len(payload)))
             for p in EXTRA_OWNERS.get(e["id"], e["pointer_ownership"]["recorded_sources"]):
@@ -66,7 +77,11 @@ def rebuild_base(prep):
                 assert source[p:p + 4] == (pos + 0x08000000).to_bytes(4, "little")
                 rom[p:p + 4] = (dest + 0x08000000).to_bytes(4, "little")
                 footprint.append((p, p + 4))
-    assert md5(rom) == BASE_MD5, "rebuilt base ROM differs from batch04 (md5 " + md5(rom) + ")"
+        # the decoded text at this placement must equal what the batch04 ROM says (decoded from the ROMs, not from the inputs)
+        at = pos if v["placement"] == "IN_PLACE" else dest
+        assert textcheck.same_text(textcheck.c_string(batch04, at), textcheck.c_string(bytes(rom), at)), f"decoded text changed: {e['id']}"
+    print(f"inventory: {len(applied)} entries re-encoded, {sum(len(o) for o, _ in payloads.values())} -> "
+          f"{sum(len(n) for _, n in payloads.values())} bytes, decoded text identical to batch04")
     return bytes(rom), footprint
 
 
@@ -103,9 +118,7 @@ def main():
     prep = load_prepared()
     print("== base ROM")
     base, footprint = rebuild_base(prep)
-    assert md5(BATCH04.read_bytes()) == BASE_MD5
-    assert base == BATCH04.read_bytes()
-    print(f"base == {BATCH04.name} (md5 {BASE_MD5}); existing entries own {len(footprint)} ranges")
+    print(f"base = {BATCH04.name} (md5 {BASE_MD5}) with single-byte kana; existing entries own {len(footprint)} ranges")
 
     # ---- gather translations -----------------------------------------------------------------------------
     translations, excluded = {}, {}
@@ -164,7 +177,7 @@ def main():
             row["translated"] = translations[i]
         inj_entries.append(row)
     (work / "inject.json").write_text(json.dumps({"entries": inj_entries}, ensure_ascii=False), encoding="utf-8")
-    out = Path(a.out) if a.out else ROOT / f"out/unbound-ja-{rounds[-1][0]}.gba"
+    out = Path(a.out) if a.out else ROOT / f"out/unbound-ja-{rounds[-1][0]}-nofont.gba"  # never the old two-page ROMs; work/font/build.sh adds the font patch
     tmp_out = work / "candidate.gba"
     cmd = [sys.executable, str(ROOT / "005_hybrid_injector.py"), str(work / "base.gba"), str(work / "inject.json"),
            "-o", str(tmp_out), "--target-lang", "ja", "--map-output", str(work / "map.json"), "--fail-on-no-space"]
@@ -239,7 +252,7 @@ def main():
         return all(ok[a0:b0])
     stray = [d for d in diffs if not covered(*d)]
     overlap = [d for d in diffs if any(d[0] < b and s < d[1] for s, b in footprint)]
-    print(f"diff vs batch04: {len(diffs)} changed ranges, {sum(b - a for a, b in diffs)} bytes; outside new slots/targets: {len(stray)}; "
+    print(f"diff vs base: {len(diffs)} changed ranges, {sum(b - a for a, b in diffs)} bytes; outside new slots/targets: {len(stray)}; "
           f"touching the 2,403 existing entries: {len(overlap)}")
     if stray or overlap:
         sys.exit(f"UNEXPECTED CHANGES stray={stray[:5]} overlap={overlap[:5]}")

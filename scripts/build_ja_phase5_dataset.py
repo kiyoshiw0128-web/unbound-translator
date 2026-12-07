@@ -364,7 +364,7 @@ def capacity_report(rows, original_entries, rom, phase4_controlfix):
     )
     vetted_free = sum(block.end - block.start for block in blocks)
     phase4_by_id = {entry["id"]: entry for entry in phase4_controlfix.get("entries", [])}
-    japanese_codec = Charmap(target_lang="ja")
+    japanese_codec = Charmap(target_lang="ja-pages")
     ratios = []
     for row in rows:
         prior = phase4_by_id.get(row["id"])
@@ -435,7 +435,7 @@ def build(prepared, extracted, phase4, rom, glossary, *, phase4_controlfix=None,
     phase4_translation = {row["id"]: row["japanese"] for row in phase4["entries"]}
     neighbors = context_neighbors(prepared)
     latin_codec = Charmap()
-    japanese_codec = Charmap(target_lang="ja")
+    japanese_codec = Charmap(target_lang="ja-pages")
     rows = []
     for entry in selected:
         offset = address(entry)

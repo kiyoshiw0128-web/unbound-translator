@@ -33,7 +33,7 @@ def max_line_width(text):
     widths = []
     for line in re.split(r"\n|\\l|\\p", text):
         prefix = "[japanese]" if japanese else ""
-        widths.append(text_pixel_width(prefix + line, Charmap("ja")))
+        widths.append(text_pixel_width(prefix + line, Charmap("ja-pages")))
         for token in re.findall(r"\[(?:japanese|latin)\]", line):
             japanese = token == "[japanese]"
     return max(widths, default=0)

@@ -55,7 +55,7 @@ def lookup(localizer, source, kind):
     if not japanese:
         return {**evidence, "result": "unsupported", "notes": "ja-hrkt name unavailable"}
     try:
-        Charmap("ja").encode(f"[japanese]{japanese}[latin]")
+        Charmap("ja-pages").encode(f"[japanese]{japanese}[latin]")
     except (UnicodeEncodeError, ValueError):
         return {**evidence, "result": "unsupported",
                 "notes": "ja-hrkt cannot be encoded by Japanese PCS"}

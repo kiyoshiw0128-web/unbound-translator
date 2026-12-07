@@ -115,11 +115,11 @@
   "tbl_battle_messages_00381_3FD8B9": "[raw-escape-1]の [raw-escape-2]で まひが なおった！",
   "tbl_battle_messages_00382_3FD8D2": "[raw-escape-1]の [raw-escape-2]で どくが なおった！",
   "tbl_battle_messages_00383_3FD8E8": "[raw-escape-1]の [raw-escape-2]で やけどが なおった！",
-  "tbl_battle_messages_00384_3FD901": "[raw-escape-1]は[raw-escape-2]でとけた"
+  "tbl_battle_messages_00384_3FD901": "[raw-escape-1]は[raw-escape-2]でとけた",
+  "tbl_battle_messages_00335_3FD555": "やせいの",
+  "tbl_battle_messages_00336_3FD55B": "あいて"
  },
  "skip": {
-  "tbl_battle_messages_00335_3FD555": "6-byte fixed slot; no Japanese fits (page switch alone is 5 bytes)",
-  "tbl_battle_messages_00336_3FD55B": "5-byte fixed slot; no Japanese fits",
   "tbl_battle_messages_00352_3FD5EF": "fragment starts with a control char Ë that cannot be written in the kana page",
   "tbl_battle_messages_00357_3FD64F": "13-byte fixed slot with 2 runtime names, plus control char Ë",
   "tbl_battle_messages_00309_3FD361": "5-byte fixed fragment 'k!' (tail of 'Darn!'-like phrase)"

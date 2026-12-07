@@ -131,10 +131,14 @@
   "tbl_menu_battle_00023_1F942C3": "GSカップ",
   "tbl_menu_battle_00024_1F942CA": "スモゴン カモモンズ",
   "tbl_menu_battle_00025_1F942DA": "ウーバー カモモンズ",
-  "tbl_menu_battle_00026_1F942E8": "リトルカップ カモモンズ"
+  "tbl_menu_battle_00026_1F942E8": "リトルカップ カモモンズ",
+  "tbl_battle_messages_00000_9678F0": [
+   "\\\\13は",
+   "たおれた！",
+   ""
+  ]
  },
  "skip": {
-  "tbl_battle_messages_00000_9678F0": "13-byte fixed slot with FA segments; even 3 kana overflow because of the japanese page switch",
   "tbl_battle_messages_00001_965C00": "3 runtime tokens alone need 23 bytes, slot is 22",
   "tbl_battle_messages_00006_965C83": "3 runtime tokens alone need 23 bytes, slot is 23 (no room for text)",
   "tbl_battle_messages_00393_3FDA02": "9-byte fixed fragment 'little!' without its sentence"

@@ -247,7 +247,7 @@ def rom_naming_profiles(rom: bytes, species_max: int) -> dict:
 
 def normal_line_widths_with_placeholders(text: str, placeholder_widths: dict[int, int | None]) -> dict:
     """Compute ROM-normal-font advances with control/page state and FD bounds."""
-    raw = Charmap("ja").encode(text)
+    raw = Charmap("ja-pages").encode(text)
     line_widths = []
     static_widths = []
     dynamic_widths = []
@@ -301,7 +301,7 @@ def horizontal_layout_trace(text: str) -> dict:
     Unknown dynamic/font/button controls are recorded and must block fit
     approval. Single-byte ``\\al``/``\\ar`` are arrow glyphs, not alignment.
     """
-    data = Charmap("ja").encode(text)
+    data = Charmap("ja-pages").encode(text)
     x = highest = 0
     lines: list[int] = []
     events: list[dict] = []

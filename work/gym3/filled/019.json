@@ -115,13 +115,12 @@
   "tbl_menu_link_controls_00036_41E0C0": "ポケモンを えらんでください。",
   "tbl_menu_link_controls_00037_41E0D2": "つよさ",
   "tbl_menu_link_controls_00038_41E0DA": "こうかん",
-  "tbl_menu_link_controls_00039_41E0E0": "こうかんを やめますか？"
+  "tbl_menu_link_controls_00039_41E0E0": "こうかんを やめますか？",
+  "tbl_menu_cube_00000_4162CD": "どうぐ",
+  "tbl_menu_cube_00002_4162DE": "たいせつなもの",
+  "tbl_menu_game_settings_00000_1F4DBA5": "ライト",
+  "tbl_menu_game_settings_00001_1F4DBAB": "ダーク",
+  "tbl_menu_link_controls_00033_41E098": "Lv"
  },
- "skip": {
-  "tbl_menu_cube_00000_4162CD": "6-byte no-relocation slot: one kana plus the page switch does not fit",
-  "tbl_menu_cube_00002_4162DE": "10-byte no-relocation slot: だいじなもの needs 11 bytes",
-  "tbl_menu_game_settings_00000_1F4DBA5": "6-byte slot, shortest kana word needs 8",
-  "tbl_menu_game_settings_00001_1F4DBAB": "5-byte slot, shortest kana word needs 8",
-  "tbl_menu_link_controls_00033_41E098": "3-byte slot, 'Lv' already Latin; kana page switch makes it 7"
- }
+ "skip": {}
 }

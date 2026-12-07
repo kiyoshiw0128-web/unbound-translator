@@ -215,7 +215,7 @@ def build():
     handoff = {x["id"]: x for x in read(HANDOFF_V3)["entries"]}
     combined = {x["id"]: x for x in read(COMBINED)["entries"]}
     selection = {x["id"]: x for x in read(FIX / "ja_phase6_selection.json")["entries"]}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
 
     profiles, candidates, unchanged, held = [], [], [], []

@@ -67,7 +67,7 @@ def build(review, phase5e, prepared, extracted, rom):
     if not (EXPECTED_BODY.index("[green]") < EXPECTED_BODY.index("[buffer1]") < EXPECTED_BODY.index("[black]")):
         raise ValueError("Bulb token order changed")
 
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     additions = []
     fit = []
     owner_audit = []

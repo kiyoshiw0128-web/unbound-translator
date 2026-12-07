@@ -67,7 +67,7 @@ def validate(rom, review, source, selected):
         raise ValueError("Review status counts differ")
     if read(FIX / "ja_phase6_batch06_fa_claude_review.json") != []:
         raise ValueError("FA fixture unexpectedly nonempty")
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     by_selection = {x["id"]: x for x in selected}
     failures = []
     fe = 0
@@ -301,7 +301,7 @@ def stage_finalize():
     by_source = {x["id"]: x for x in selected}
     raw_prepared = {x["id"]: x for x in read(ROOT / "out/ja-phase5e-prepared.json")["entries"]}
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     rows, safe_fixed, safe_raw = [], [], []
     for row in review:
         key = row["id"]

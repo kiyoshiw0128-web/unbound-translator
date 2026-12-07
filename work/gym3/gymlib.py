@@ -21,7 +21,7 @@ GYM = os.environ.get("GYM", "gym3")  # round selected by the caller: GYM=gym6 .v
 W = ROOT / "work" / GYM              # this round's selection / batches / filled / build output
 sys.path.insert(0, str(ROOT))
 
-from lib.gen3_font import NORMAL_GLYPH_WIDTHS, NORMAL_JAPANESE_GLYPH_WIDTHS, RUNTIME_BUFFER_WIDTH  # noqa: E402
+from lib.gen3_font import NORMAL_JAPANESE_GLYPH_WIDTHS, RUNTIME_BUFFER_WIDTH, SINGLE_BYTE_GLYPH_WIDTHS  # noqa: E402
 from lib.pcs_text import JAPANESE_CHAR_TO_BYTE, Charmap, fc_arg_count  # noqa: E402
 from lib.translation_glossary import load_glossary  # noqa: E402
 from lib.translation_tokens import (  # noqa: E402
@@ -106,7 +106,7 @@ def bad_chars(text: str):
     return bad
 
 
-# ------------------------------------------------------------------ pixel widths (JA page aware)
+# ------------------------------------------------------------------ pixel widths (single-byte kana; FC15 runs use the JP table)
 
 def line_widths(translated: str, buffer_px: int = RUNTIME_BUFFER_WIDTH):
     """Pixel width of every display line of a final (controlfixed) string. FD buffers count buffer_px (default 54)."""
@@ -136,7 +136,7 @@ def line_widths(translated: str, buffer_px: int = RUNTIME_BUFFER_WIDTH):
             widths.append(cur)
             cur = 0
             continue
-        cur += (10 if b == 0 else NORMAL_JAPANESE_GLYPH_WIDTHS[b]) if ja else NORMAL_GLYPH_WIDTHS[b]
+        cur += (10 if b == 0 else NORMAL_JAPANESE_GLYPH_WIDTHS[b]) if ja else SINGLE_BYTE_GLYPH_WIDTHS[b]  # ja: only the FC15 fallback runs
     widths.append(cur)
     return widths
 

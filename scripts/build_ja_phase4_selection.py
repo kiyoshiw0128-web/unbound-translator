@@ -24,7 +24,7 @@ def build(prepared, selection, *, verify_pokeapi=True, cache_dir=".cache/pokeapi
         raise ValueError("Selection contains an ID absent from prepared extraction")
 
     localizer = PokeAPILocalizer("ja", cache_dir) if verify_pokeapi else None
-    cmap = Charmap(target_lang="ja")
+    cmap = Charmap(target_lang="ja-pages")
     selected = []
     for row in rows:
         entry = dict(by_id[row["id"]])

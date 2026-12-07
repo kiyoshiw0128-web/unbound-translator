@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from lib.ja_kana_page import SLOT_TO_JP
 from lib.pcs_text import Charmap, fc_arg_count
 
 # sFontNormalLatinGlyphWidths from pret/pokefirered src/text.c. Values are
@@ -39,6 +40,13 @@ NORMAL_JAPANESE_GLYPH_WIDTHS = bytes.fromhex(
     "0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 0a 00"
 )
 
+# Single-byte kana build: the slot of each kana carries that kana's Japanese width (local_build/font/font_patch.py copies it
+# into the Latin width table). Everything else keeps the Latin width, including the space (6 px, not 10 px).
+SINGLE_BYTE_GLYPH_WIDTHS = tuple(
+    NORMAL_JAPANESE_GLYPH_WIDTHS[SLOT_TO_JP[byte]] if byte in SLOT_TO_JP else width
+    for byte, width in enumerate(NORMAL_GLYPH_WIDTHS)
+)
+
 RUNTIME_BUFFER_WIDTH = 54
 
 
@@ -49,6 +57,7 @@ def text_pixel_width(text: str, cmap: Charmap | None = None) -> int:
     width = 0
     index = 0
     japanese_page = False
+    latin_widths = SINGLE_BYTE_GLYPH_WIDTHS if cmap.single_byte else NORMAL_GLYPH_WIDTHS
     while index < len(encoded):
         byte = encoded[index]
         index += 1
@@ -75,5 +84,5 @@ def text_pixel_width(text: str, cmap: Charmap | None = None) -> int:
             # a 10-pixel advance even though width-table byte 0 is zero.
             width += 10 if byte == 0 else NORMAL_JAPANESE_GLYPH_WIDTHS[byte]
         else:
-            width += NORMAL_GLYPH_WIDTHS[byte]
+            width += latin_widths[byte]
     return width

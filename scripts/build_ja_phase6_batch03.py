@@ -62,7 +62,7 @@ def review_validation(review, source, selection):
     if len(ids) != len(set(ids)) or ids != [row["id"] for row in source]:
         raise ValueError("Review IDs/order differ from segmented source")
     selected = {row["id"]: row for row in selection}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     details = []
     for row, original in zip(review, source):
         errors = []
@@ -236,7 +236,7 @@ def fa_layout(row, source, owner, rom, segments):
         return result
     rebuilt = reconstruct_reviewed_segments(strip_hma_quotes(source["original"]),
                                              source["control_segments"], segments)
-    payload = Charmap("ja").encode("[japanese]" + rebuilt + "[latin]")
+    payload = Charmap("ja-pages").encode("[japanese]" + rebuilt + "[latin]")
     target_trace = layout_trace(payload)
     widths = line_widths(payload)
     target_controls = boundary_sequence(source["control_segments"])
@@ -289,7 +289,7 @@ def fit_row(review, source, owner, rom, diagnostic):
     if not diagnostic:
         return entry
     try:
-        payload = Charmap("ja").encode("[japanese]" + diagnostic + "[latin]")
+        payload = Charmap("ja-pages").encode("[japanese]" + diagnostic + "[latin]")
     except (UnicodeEncodeError, ValueError) as error:
         entry["measurement_note"] = f"Draft is not Japanese-PCS encodable: {error}"
         return entry
@@ -389,7 +389,7 @@ def build():
     # Preserve Batch 02's already-approved FA placement during a second controlfix.
     baseline = read(OUT / "ja_phase6_batch02_controlfix.json")["entries"]
     baseline_ids = {row["id"] for row in baseline}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     annotated, fa_rows, fit_rows, safe = [], [], [], []
     for row in review:
         entry_id = row["id"]

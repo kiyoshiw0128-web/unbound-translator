@@ -112,16 +112,15 @@
   "tbl_item_names_00698_87D9F8": "ピカチュウZ",
   "tbl_item_names_00699_87DA24": "サトピカZ",
   "tbl_item_names_00700_87DA50": "アシレーヌZ",
-  "tbl_item_names_00701_87DA7C": "カビゴンZ"
+  "tbl_item_names_00701_87DA7C": "カビゴンZ",
+  "tbl_day_names_00000_A4E554": "にち",
+  "tbl_day_names_00001_A4E558": "げつ",
+  "tbl_day_names_00002_A4E55C": "か",
+  "tbl_day_names_00003_A4E560": "すい",
+  "tbl_day_names_00004_A4E564": "もく",
+  "tbl_day_names_00005_A4E568": "きん",
+  "tbl_day_names_00006_A4E56C": "ど",
+  "tbl_item_names_00278_8791C8": "ステータススキャナー"
  },
- "skip": {
-  "tbl_day_names_00000_A4E554": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_day_names_00001_A4E558": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_day_names_00002_A4E55C": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_day_names_00003_A4E560": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_day_names_00004_A4E564": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_day_names_00005_A4E568": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_day_names_00006_A4E56C": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_item_names_00278_8791C8": "fixed 13-byte slot: glossary ステータススキャナー needs 15 bytes, any abbreviation breaks the glossary"
- }
+ "skip": {}
 }

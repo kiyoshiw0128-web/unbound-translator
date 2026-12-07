@@ -381,7 +381,7 @@ def investigate():
         for root in selected['event_root_records']:
             p = int(root['script_pointer_owner']['rom_offset'], 16)
             assert u32(source, p) == 0x08000000 + int(root['script_offset'], 16)
-        payload = Charmap('ja').encode(old['page_controlled_candidate_only'])
+        payload = Charmap('ja-pages').encode(old['page_controlled_candidate_only'])
         assert sha(payload) == old['control_status']['encoded_sha256']
         width = {str(f): measure(payload, tables, f) for f in FONT_DATA}
         name = {str(f): measure(payload, tables, f, name_bound=42) for f in FONT_DATA} if old['buffer_status']['tokens'] else None

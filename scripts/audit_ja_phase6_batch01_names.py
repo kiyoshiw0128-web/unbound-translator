@@ -111,7 +111,7 @@ def lookup(localizer, source, kind):
         return {"status": "ambiguous", "english_pokeapi": english,
                 "japanese_pokeapi": japanese, "entity": f"{endpoint}/{identifier}"}
     try:
-        Charmap(target_lang="ja").encode(f"[japanese]{japanese}[latin]")
+        Charmap(target_lang="ja-pages").encode(f"[japanese]{japanese}[latin]")
     except (UnicodeEncodeError, ValueError):
         return {"status": "not_supported", "english_pokeapi": english,
                 "japanese_pokeapi": japanese, "entity": f"{endpoint}/{identifier}"}

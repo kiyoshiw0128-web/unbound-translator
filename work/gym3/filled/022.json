@@ -119,9 +119,8 @@
   "tbl_mission_objectives_00048_1F569C7": "フーパを たおして さいしゅうへいきへの みちを ひらこう！",
   "tbl_mission_objectives_00049_1F569FB": "さいしゅうへいきを とめよう！",
   "tbl_mission_objectives_00051_1F56A49": "レッドウッドジムに ちょうせんしよう！",
-  "tbl_mission_objectives_00052_1F56A64": "グルンタウンから ひがしへ むかい ポケモンリーグに ちょうせんしよう！"
+  "tbl_mission_objectives_00052_1F56A64": "グルンタウンから ひがしへ むかい ポケモンリーグに ちょうせんしよう！",
+  "tbl_start_menu_labels_00001_A4E4E4": "キューブV3"
  },
- "skip": {
-  "tbl_start_menu_labels_00001_A4E4E4": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)"
- }
+ "skip": {}
 }

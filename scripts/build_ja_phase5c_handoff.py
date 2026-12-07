@@ -318,7 +318,7 @@ def difficulty_audit(extracted, selection, review, resolved, source_rom, phase5b
     selected_by_id = {row["id"]: row for row in selection["entries"]}
     review_by_id = {row["id"]: row for row in review}
     resolved_by_id = {row["id"]: row for row in resolved["entries"]}
-    cmap = Charmap("ja")
+    cmap = Charmap("ja-pages")
     entries = []
     for entry_id, role in DIFFICULTY_ROLES.items():
         source = extracted_by_id[entry_id]

@@ -311,7 +311,7 @@ def prepare_candidates():
     selection = {x["id"]: x for x in read(FIX / "ja_phase6_selection.json")["entries"]}
     prepared = {x["id"]: x for x in read(ROOT / "out/ja-phase5e-prepared.json")["entries"]}
     baseline = read(OUT / "ja_phase6_batch06_combined_controlfix.json")["entries"]
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
     rom = (ROOT / "rom/unbound.gba").read_bytes()
     normal, no_wrap, rejected = [], [], []
@@ -383,7 +383,7 @@ def finalize_candidates():
     rom = (ROOT / "rom/unbound.gba").read_bytes()
     owners = {x["id"]: x for x in owner_audit(all_selected, rom)["entries"]}
     interiors = interior_pointer_hits(rom, all_selected)
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
     safe, rejected = [], []
     for row in rows:
@@ -488,7 +488,7 @@ def audit_rom():
     assert read(OUT / "ja_phase6_cleanup_combined_controlfix.json")["entries"][:2048] == baseline
     assert len(safe) == 170 and len(baseline) == 2048
     relocated = {x["id"]: x for x in built["relocations"]}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
     allowed = {"in_place_text": set(), "relocated_text": set(), "pointer_writes": set()}
     for entry in safe:

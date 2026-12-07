@@ -5,6 +5,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 import re
 
+from lib.ja_kana_page import LOOKALIKE, SLOT_BYTES, SLOT_TO_JP, collapse_pages
+
 
 TERMINATOR = 0xFF
 NEWLINE = 0xFE
@@ -326,7 +328,13 @@ def _raw_byte(byte: int) -> str:
     return f"\\!{byte:02X}"
 
 
-def decode_pcs(data: bytes | bytearray, offset: int = 0, max_length: int = 2048) -> DecodeResult:
+def decode_pcs(
+    data: bytes | bytearray,
+    offset: int = 0,
+    max_length: int = 2048,
+    kana_page: bool = False,
+) -> DecodeResult:
+    """Decode one string. kana_page=True reads the Latin-page kana slots of the single-byte Japanese build."""
     pieces: list[str] = []
     index = offset
     end = min(len(data), offset + max_length)
@@ -418,8 +426,10 @@ def decode_pcs(data: bytes | bytearray, offset: int = 0, max_length: int = 2048)
             pieces.append(F9_MACROS.get(arg, f"\\9{arg:02X}"))
             continue
 
-        char_table = JAPANESE_PCS_CHAR_TABLE if japanese_page else PCS_CHAR_TABLE
-        char = char_table.get(byte)
+        if kana_page and not japanese_page and byte in SLOT_TO_JP:
+            char = JAPANESE_PCS_CHAR_TABLE.get(SLOT_TO_JP[byte])
+        else:
+            char = (JAPANESE_PCS_CHAR_TABLE if japanese_page else PCS_CHAR_TABLE).get(byte)
         if char is None:
             pieces.append(_raw_byte(byte))
             raw_count += 1
@@ -430,7 +440,13 @@ def decode_pcs(data: bytes | bytearray, offset: int = 0, max_length: int = 2048)
 
 
 class Charmap:
-    """Small compatibility wrapper with the methods used by the injectors."""
+    """Small compatibility wrapper with the methods used by the injectors.
+
+    target_lang "ja" is the single-byte kana build (lib/ja_kana_page.py): the [japanese]/[latin] tokens only select
+    which table a character is looked up in, and kana come out as one Latin-page byte. target_lang "ja-pages" is the
+    vanilla two-page encoding (FC15 .. FC16) that the earlier ROMs used; it exists to prove the new encoding keeps
+    the decoded text.
+    """
 
     _FULLWIDTH_MAP = str.maketrans(
         "０１２３４５６７８９"
@@ -459,6 +475,7 @@ class Charmap:
 
     def __init__(self, target_lang: str = "it", **_kwargs):
         self.target_lang = target_lang
+        self.single_byte = target_lang == "ja"
         self.char_to_bytes = {char: bytes([byte]) for char, byte in CHAR_TO_BYTE.items()}
         self.bytes_to_char = dict(PCS_CHAR_TABLE)
 
@@ -467,6 +484,10 @@ class Charmap:
         byte = table.get(char)
         if byte is None:
             return None
+        if self.single_byte and not japanese_page and byte in SLOT_BYTES:
+            byte = LOOKALIKE.get(byte)  # the glyph now holds a kana; accents fall back to the plain letter
+            if byte is None:
+                return None
         return bytes([byte])
 
     def supported_chars(self) -> set[str]:
@@ -549,6 +570,8 @@ class Charmap:
                             and text[index + len(token)] != "\\"
                         ):
                             continue
+                        if self.single_byte and not japanese_page and encoded[0] in SLOT_BYTES:
+                            raise ValueError(f"{token} uses Latin glyph 0x{encoded[0]:02X}, which now holds a kana")
                         result.extend(encoded)
                         index += len(token)
                         matched = True
@@ -624,6 +647,8 @@ class Charmap:
             index += 1
 
         result.append(TERMINATOR)
+        if self.single_byte:
+            return collapse_pages(bytes(result), fc_arg_count)
         return bytes(result)
 
 

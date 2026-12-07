@@ -1,0 +1,1068 @@
+{
+ "slots": {
+  "A_blank_unused": 91,
+  "B_vanilla_glyph_unused": 21,
+  "C_english_users_all_translated": 6,
+  "D_reclaimed_from_rare_english": 35
+ },
+ "mapping": {
+  "ぱ": {
+   "jp_byte": "4B",
+   "slot": "01",
+   "tier": "D",
+   "was": "À"
+  },
+  "ピ": {
+   "jp_byte": "9C",
+   "slot": "02",
+   "tier": "D",
+   "was": "Á"
+  },
+  "ワ": {
+   "jp_byte": "7C",
+   "slot": "03",
+   "tier": "D",
+   "was": "Â"
+  },
+  "ノ": {
+   "jp_byte": "69",
+   "slot": "04",
+   "tier": "D",
+   "was": "Ç"
+  },
+  "ョ": {
+   "jp_byte": "86",
+   "slot": "05",
+   "tier": "D",
+   "was": "È"
+  },
+  "ズ": {
+   "jp_byte": "8E",
+   "slot": "06",
+   "tier": "D",
+   "was": "É"
+  },
+  "ニ": {
+   "jp_byte": "66",
+   "slot": "07",
+   "tier": "D",
+   "was": "Ê"
+  },
+  "ェ": {
+   "jp_byte": "82",
+   "slot": "08",
+   "tier": "D",
+   "was": "Ë"
+  },
+  "ネ": {
+   "jp_byte": "68",
+   "slot": "09",
+   "tier": "D",
+   "was": "Ì"
+  },
+  "い": {
+   "jp_byte": "02",
+   "slot": "0A",
+   "tier": "A",
+   "was": ""
+  },
+  "セ": {
+   "jp_byte": "5E",
+   "slot": "0B",
+   "tier": "D",
+   "was": "Î"
+  },
+  "キ": {
+   "jp_byte": "57",
+   "slot": "0C",
+   "tier": "B",
+   "was": "Ï"
+  },
+  "ギ": {
+   "jp_byte": "88",
+   "slot": "0D",
+   "tier": "D",
+   "was": "Ò"
+  },
+  "ボ": {
+   "jp_byte": "9A",
+   "slot": "0E",
+   "tier": "B",
+   "was": "Ó"
+  },
+  "ャ": {
+   "jp_byte": "84",
+   "slot": "0F",
+   "tier": "B",
+   "was": "Ô"
+  },
+  "づ": {
+   "jp_byte": "43",
+   "slot": "10",
+   "tier": "D",
+   "was": "Œ"
+  },
+  "ツ": {
+   "jp_byte": "62",
+   "slot": "11",
+   "tier": "D",
+   "was": "Ù"
+  },
+  "ぬ": {
+   "jp_byte": "17",
+   "slot": "12",
+   "tier": "D",
+   "was": "Ú"
+  },
+  "ゲ": {
+   "jp_byte": "8A",
+   "slot": "13",
+   "tier": "D",
+   "was": "Û"
+  },
+  "ザ": {
+   "jp_byte": "8C",
+   "slot": "14",
+   "tier": "D",
+   "was": "Ñ"
+  },
+  "ァ": {
+   "jp_byte": "7F",
+   "slot": "15",
+   "tier": "D",
+   "was": "ß"
+  },
+  "ヤ": {
+   "jp_byte": "74",
+   "slot": "16",
+   "tier": "D",
+   "was": "à"
+  },
+  "ホ": {
+   "jp_byte": "6E",
+   "slot": "17",
+   "tier": "D",
+   "was": "á"
+  },
+  "の": {
+   "jp_byte": "19",
+   "slot": "18",
+   "tier": "A",
+   "was": ""
+  },
+  "ブ": {
+   "jp_byte": "98",
+   "slot": "19",
+   "tier": "B",
+   "was": "ç"
+  },
+  "\\qo": {
+   "jp_byte": "B1",
+   "slot": "1A",
+   "tier": "D",
+   "was": "è"
+  },
+  "\\qc": {
+   "jp_byte": "B2",
+   "slot": "1C",
+   "tier": "D",
+   "was": "ê"
+  },
+  "ぎ": {
+   "jp_byte": "38",
+   "slot": "1D",
+   "tier": "B",
+   "was": "ë"
+  },
+  "ぼ": {
+   "jp_byte": "4A",
+   "slot": "1E",
+   "tier": "B",
+   "was": "ì"
+  },
+  "か": {
+   "jp_byte": "06",
+   "slot": "1F",
+   "tier": "A",
+   "was": ""
+  },
+  "ヒ": {
+   "jp_byte": "6B",
+   "slot": "20",
+   "tier": "D",
+   "was": "î"
+  },
+  "ゼ": {
+   "jp_byte": "8F",
+   "slot": "21",
+   "tier": "D",
+   "was": "ï"
+  },
+  "ム": {
+   "jp_byte": "71",
+   "slot": "22",
+   "tier": "B",
+   "was": "ò"
+  },
+  "ィ": {
+   "jp_byte": "80",
+   "slot": "23",
+   "tier": "B",
+   "was": "ó"
+  },
+  "ソ": {
+   "jp_byte": "5F",
+   "slot": "24",
+   "tier": "D",
+   "was": "ô"
+  },
+  "ぴ": {
+   "jp_byte": "4C",
+   "slot": "25",
+   "tier": "D",
+   "was": "œ"
+  },
+  "テ": {
+   "jp_byte": "63",
+   "slot": "26",
+   "tier": "B",
+   "was": "ù"
+  },
+  "び": {
+   "jp_byte": "47",
+   "slot": "27",
+   "tier": "B",
+   "was": "ú"
+  },
+  "ぞ": {
+   "jp_byte": "40",
+   "slot": "28",
+   "tier": "B",
+   "was": "û"
+  },
+  "ガ": {
+   "jp_byte": "87",
+   "slot": "29",
+   "tier": "B",
+   "was": "ñ"
+  },
+  "グ": {
+   "jp_byte": "89",
+   "slot": "2A",
+   "tier": "B",
+   "was": "º"
+  },
+  "チ": {
+   "jp_byte": "61",
+   "slot": "2B",
+   "tier": "B",
+   "was": "ª"
+  },
+  "カ": {
+   "jp_byte": "56",
+   "slot": "2C",
+   "tier": "B",
+   "was": "\\e"
+  },
+  "う": {
+   "jp_byte": "03",
+   "slot": "2F",
+   "tier": "A",
+   "was": ""
+  },
+  "た": {
+   "jp_byte": "10",
+   "slot": "30",
+   "tier": "A",
+   "was": ""
+  },
+  "。": {
+   "jp_byte": "AD",
+   "slot": "31",
+   "tier": "A",
+   "was": ""
+  },
+  "し": {
+   "jp_byte": "0C",
+   "slot": "32",
+   "tier": "A",
+   "was": ""
+  },
+  "ん": {
+   "jp_byte": "2E",
+   "slot": "33",
+   "tier": "A",
+   "was": ""
+  },
+  "サ": {
+   "jp_byte": "5B",
+   "slot": "35",
+   "tier": "C",
+   "was": "="
+  },
+  "ォ": {
+   "jp_byte": "83",
+   "slot": "36",
+   "tier": "D",
+   "was": ";"
+  },
+  "る": {
+   "jp_byte": "29",
+   "slot": "37",
+   "tier": "A",
+   "was": ""
+  },
+  "な": {
+   "jp_byte": "15",
+   "slot": "38",
+   "tier": "A",
+   "was": ""
+  },
+  "て": {
+   "jp_byte": "13",
+   "slot": "39",
+   "tier": "A",
+   "was": ""
+  },
+  "と": {
+   "jp_byte": "14",
+   "slot": "3A",
+   "tier": "A",
+   "was": ""
+  },
+  "を": {
+   "jp_byte": "2D",
+   "slot": "3B",
+   "tier": "A",
+   "was": ""
+  },
+  "に": {
+   "jp_byte": "16",
+   "slot": "3C",
+   "tier": "A",
+   "was": ""
+  },
+  "こ": {
+   "jp_byte": "0A",
+   "slot": "3D",
+   "tier": "A",
+   "was": ""
+  },
+  "き": {
+   "jp_byte": "07",
+   "slot": "3E",
+   "tier": "A",
+   "was": ""
+  },
+  "が": {
+   "jp_byte": "37",
+   "slot": "3F",
+   "tier": "A",
+   "was": ""
+  },
+  "く": {
+   "jp_byte": "08",
+   "slot": "40",
+   "tier": "A",
+   "was": ""
+  },
+  "は": {
+   "jp_byte": "1A",
+   "slot": "41",
+   "tier": "A",
+   "was": ""
+  },
+  "ー": {
+   "jp_byte": "AE",
+   "slot": "42",
+   "tier": "A",
+   "was": ""
+  },
+  "あ": {
+   "jp_byte": "01",
+   "slot": "43",
+   "tier": "A",
+   "was": ""
+  },
+  "だ": {
+   "jp_byte": "41",
+   "slot": "44",
+   "tier": "A",
+   "was": ""
+  },
+  "っ": {
+   "jp_byte": "50",
+   "slot": "45",
+   "tier": "A",
+   "was": ""
+  },
+  "ン": {
+   "jp_byte": "7E",
+   "slot": "46",
+   "tier": "A",
+   "was": ""
+  },
+  "つ": {
+   "jp_byte": "12",
+   "slot": "47",
+   "tier": "A",
+   "was": ""
+  },
+  "も": {
+   "jp_byte": "23",
+   "slot": "48",
+   "tier": "A",
+   "was": "\\r"
+  },
+  "ま": {
+   "jp_byte": "1F",
+   "slot": "49",
+   "tier": "A",
+   "was": ""
+  },
+  "で": {
+   "jp_byte": "44",
+   "slot": "4A",
+   "tier": "A",
+   "was": ""
+  },
+  "お": {
+   "jp_byte": "05",
+   "slot": "4B",
+   "tier": "A",
+   "was": ""
+  },
+  "ら": {
+   "jp_byte": "27",
+   "slot": "4C",
+   "tier": "A",
+   "was": ""
+  },
+  "れ": {
+   "jp_byte": "2A",
+   "slot": "4D",
+   "tier": "A",
+   "was": ""
+  },
+  "す": {
+   "jp_byte": "0D",
+   "slot": "4E",
+   "tier": "A",
+   "was": ""
+  },
+  "わ": {
+   "jp_byte": "2C",
+   "slot": "4F",
+   "tier": "A",
+   "was": ""
+  },
+  "り": {
+   "jp_byte": "28",
+   "slot": "50",
+   "tier": "A",
+   "was": ""
+  },
+  "パ": {
+   "jp_byte": "9B",
+   "slot": "51",
+   "tier": "B",
+   "was": "¿"
+  },
+  "コ": {
+   "jp_byte": "5A",
+   "slot": "52",
+   "tier": "B",
+   "was": "¡"
+  },
+  "ゴ": {
+   "jp_byte": "8B",
+   "slot": "55",
+   "tier": "C",
+   "was": "\\Po"
+  },
+  "エ": {
+   "jp_byte": "54",
+   "slot": "56",
+   "tier": "C",
+   "was": "\\Ke"
+  },
+  "ミ": {
+   "jp_byte": "70",
+   "slot": "57",
+   "tier": "C",
+   "was": "\\Bl"
+  },
+  "ビ": {
+   "jp_byte": "97",
+   "slot": "58",
+   "tier": "C",
+   "was": "\\Lo"
+  },
+  "ゆ": {
+   "jp_byte": "25",
+   "slot": "59",
+   "tier": "C",
+   "was": "\\Ck"
+  },
+  "ハ": {
+   "jp_byte": "6A",
+   "slot": "5A",
+   "tier": "B",
+   "was": "Í"
+  },
+  "さ": {
+   "jp_byte": "0B",
+   "slot": "5E",
+   "tier": "A",
+   "was": ""
+  },
+  "ち": {
+   "jp_byte": "11",
+   "slot": "5F",
+   "tier": "A",
+   "was": ""
+  },
+  "え": {
+   "jp_byte": "04",
+   "slot": "60",
+   "tier": "A",
+   "was": ""
+  },
+  "よ": {
+   "jp_byte": "26",
+   "slot": "61",
+   "tier": "A",
+   "was": ""
+  },
+  "け": {
+   "jp_byte": "09",
+   "slot": "62",
+   "tier": "A",
+   "was": ""
+  },
+  "ど": {
+   "jp_byte": "45",
+   "slot": "63",
+   "tier": "A",
+   "was": ""
+  },
+  "み": {
+   "jp_byte": "20",
+   "slot": "64",
+   "tier": "A",
+   "was": ""
+  },
+  "せ": {
+   "jp_byte": "0E",
+   "slot": "65",
+   "tier": "A",
+   "was": ""
+  },
+  "じ": {
+   "jp_byte": "3D",
+   "slot": "66",
+   "tier": "A",
+   "was": ""
+  },
+  "ょ": {
+   "jp_byte": "36",
+   "slot": "67",
+   "tier": "A",
+   "was": ""
+  },
+  "ぺ": {
+   "jp_byte": "4E",
+   "slot": "68",
+   "tier": "D",
+   "was": "â"
+  },
+  "ペ": {
+   "jp_byte": "9E",
+   "slot": "68",
+   "tier": "D",
+   "was": "â"
+  },
+  "ル": {
+   "jp_byte": "79",
+   "slot": "69",
+   "tier": "A",
+   "was": ""
+  },
+  "そ": {
+   "jp_byte": "0F",
+   "slot": "6A",
+   "tier": "A",
+   "was": ""
+  },
+  "や": {
+   "jp_byte": "24",
+   "slot": "6B",
+   "tier": "A",
+   "was": ""
+  },
+  "モ": {
+   "jp_byte": "73",
+   "slot": "6C",
+   "tier": "A",
+   "was": ""
+  },
+  "ス": {
+   "jp_byte": "5D",
+   "slot": "6D",
+   "tier": "A",
+   "was": ""
+  },
+  "ト": {
+   "jp_byte": "64",
+   "slot": "6E",
+   "tier": "A",
+   "was": ""
+  },
+  "ュ": {
+   "jp_byte": "85",
+   "slot": "6F",
+   "tier": "B",
+   "was": "í"
+  },
+  "ポ": {
+   "jp_byte": "9F",
+   "slot": "70",
+   "tier": "A",
+   "was": ""
+  },
+  "イ": {
+   "jp_byte": "52",
+   "slot": "71",
+   "tier": "A",
+   "was": ""
+  },
+  "ケ": {
+   "jp_byte": "59",
+   "slot": "72",
+   "tier": "A",
+   "was": ""
+  },
+  "ば": {
+   "jp_byte": "46",
+   "slot": "73",
+   "tier": "A",
+   "was": ""
+  },
+  "め": {
+   "jp_byte": "22",
+   "slot": "74",
+   "tier": "A",
+   "was": ""
+  },
+  "げ": {
+   "jp_byte": "3A",
+   "slot": "75",
+   "tier": "A",
+   "was": ""
+  },
+  "ひ": {
+   "jp_byte": "1B",
+   "slot": "76",
+   "tier": "A",
+   "was": ""
+  },
+  "タ": {
+   "jp_byte": "60",
+   "slot": "77",
+   "tier": "A",
+   "was": ""
+  },
+  "ろ": {
+   "jp_byte": "2B",
+   "slot": "78",
+   "tier": "A",
+   "was": ""
+  },
+  "ッ": {
+   "jp_byte": "A0",
+   "slot": "7D",
+   "tier": "A",
+   "was": ""
+  },
+  "ほ": {
+   "jp_byte": "1E",
+   "slot": "7E",
+   "tier": "A",
+   "was": ""
+  },
+  "シ": {
+   "jp_byte": "5C",
+   "slot": "7F",
+   "tier": "A",
+   "was": ""
+  },
+  "ね": {
+   "jp_byte": "18",
+   "slot": "80",
+   "tier": "A",
+   "was": ""
+  },
+  "リ": {
+   "jp_byte": "78",
+   "slot": "81",
+   "tier": "A",
+   "was": ""
+  },
+  "ふ": {
+   "jp_byte": "1C",
+   "slot": "82",
+   "tier": "A",
+   "was": ""
+  },
+  "ク": {
+   "jp_byte": "58",
+   "slot": "83",
+   "tier": "A",
+   "was": ""
+  },
+  "オ": {
+   "jp_byte": "55",
+   "slot": "84",
+   "tier": "B",
+   "was": "\\d"
+  },
+  "ざ": {
+   "jp_byte": "3C",
+   "slot": "87",
+   "tier": "A",
+   "was": ""
+  },
+  "レ": {
+   "jp_byte": "7A",
+   "slot": "88",
+   "tier": "A",
+   "was": ""
+  },
+  "ぶ": {
+   "jp_byte": "48",
+   "slot": "89",
+   "tier": "A",
+   "was": ""
+  },
+  "ジ": {
+   "jp_byte": "8D",
+   "slot": "8A",
+   "tier": "A",
+   "was": ""
+  },
+  "ラ": {
+   "jp_byte": "77",
+   "slot": "8B",
+   "tier": "A",
+   "was": ""
+  },
+  "ず": {
+   "jp_byte": "3E",
+   "slot": "8C",
+   "tier": "A",
+   "was": ""
+  },
+  "マ": {
+   "jp_byte": "6F",
+   "slot": "8D",
+   "tier": "A",
+   "was": ""
+  },
+  "ア": {
+   "jp_byte": "51",
+   "slot": "8E",
+   "tier": "A",
+   "was": ""
+  },
+  "ド": {
+   "jp_byte": "95",
+   "slot": "8F",
+   "tier": "A",
+   "was": ""
+  },
+  "ウ": {
+   "jp_byte": "53",
+   "slot": "90",
+   "tier": "A",
+   "was": ""
+  },
+  "バ": {
+   "jp_byte": "96",
+   "slot": "91",
+   "tier": "A",
+   "was": ""
+  },
+  "ダ": {
+   "jp_byte": "91",
+   "slot": "92",
+   "tier": "A",
+   "was": ""
+  },
+  "ゅ": {
+   "jp_byte": "35",
+   "slot": "93",
+   "tier": "A",
+   "was": ""
+  },
+  "む": {
+   "jp_byte": "21",
+   "slot": "94",
+   "tier": "A",
+   "was": ""
+  },
+  "ナ": {
+   "jp_byte": "65",
+   "slot": "95",
+   "tier": "A",
+   "was": ""
+  },
+  "プ": {
+   "jp_byte": "9D",
+   "slot": "96",
+   "tier": "A",
+   "was": ""
+  },
+  "ご": {
+   "jp_byte": "3B",
+   "slot": "97",
+   "tier": "A",
+   "was": ""
+  },
+  "ゃ": {
+   "jp_byte": "34",
+   "slot": "98",
+   "tier": "A",
+   "was": ""
+  },
+  "フ": {
+   "jp_byte": "6C",
+   "slot": "99",
+   "tier": "A",
+   "was": ""
+  },
+  "ぐ": {
+   "jp_byte": "39",
+   "slot": "9A",
+   "tier": "A",
+   "was": ""
+  },
+  "ぜ": {
+   "jp_byte": "3F",
+   "slot": "9B",
+   "tier": "A",
+   "was": ""
+  },
+  "へ": {
+   "jp_byte": "1D",
+   "slot": "9C",
+   "tier": "A",
+   "was": ""
+  },
+  "ヘ": {
+   "jp_byte": "6D",
+   "slot": "9C",
+   "tier": "A",
+   "was": ""
+  },
+  "べ": {
+   "jp_byte": "49",
+   "slot": "9D",
+   "tier": "A",
+   "was": ""
+  },
+  "ベ": {
+   "jp_byte": "99",
+   "slot": "9D",
+   "tier": "A",
+   "was": ""
+  },
+  "メ": {
+   "jp_byte": "72",
+   "slot": "9E",
+   "tier": "A",
+   "was": ""
+  },
+  "ロ": {
+   "jp_byte": "7B",
+   "slot": "9F",
+   "tier": "A",
+   "was": ""
+  },
+  "デ": {
+   "jp_byte": "94",
+   "slot": "A0",
+   "tier": "B",
+   "was": ""
+  },
+  "ゾ": {
+   "jp_byte": "90",
+   "slot": "AF",
+   "tier": "D",
+   "was": "‧"
+  },
+  "ぽ": {
+   "jp_byte": "4F",
+   "slot": "B3",
+   "tier": "D",
+   "was": "‘"
+  },
+  "ヨ": {
+   "jp_byte": "76",
+   "slot": "F1",
+   "tier": "D",
+   "was": "Ä"
+  },
+  "ユ": {
+   "jp_byte": "75",
+   "slot": "F2",
+   "tier": "D",
+   "was": "Ö"
+  },
+  "ぷ": {
+   "jp_byte": "4D",
+   "slot": "F3",
+   "tier": "D",
+   "was": "Ü"
+  },
+  "ヌ": {
+   "jp_byte": "67",
+   "slot": "F4",
+   "tier": "D",
+   "was": "ä"
+  },
+  "ぁ": {
+   "jp_byte": "2F",
+   "slot": "F5",
+   "tier": "D",
+   "was": "ö"
+  },
+  "ゥ": {
+   "jp_byte": "81",
+   "slot": "F6",
+   "tier": "D",
+   "was": "ü"
+  }
+ },
+ "fallback_fc15": [
+  "ぢ",
+  "ぇ",
+  "ヲ",
+  "ぅ",
+  "ヂ",
+  "ぃ",
+  "ぉ",
+  "ヅ"
+ ],
+ "pass_through": {
+  "00": "00",
+  "AB": "AB",
+  "AC": "AC",
+  "AF": "AD",
+  "B0": "B0",
+  "B5": "B5",
+  "B6": "B6",
+  "B7": "B7",
+  "A1": "A1",
+  "A2": "A2",
+  "A3": "A3",
+  "A4": "A4",
+  "A5": "A5",
+  "A6": "A6",
+  "A7": "A7",
+  "A8": "A8",
+  "A9": "A9",
+  "AA": "AA",
+  "B8": "B8",
+  "B9": "B9",
+  "BA": "BA",
+  "BB": "BB",
+  "BC": "BC",
+  "BD": "BD",
+  "BE": "BE",
+  "BF": "BF",
+  "C0": "C0",
+  "C1": "C1",
+  "C2": "C2",
+  "C3": "C3",
+  "C4": "C4",
+  "C5": "C5",
+  "C6": "C6",
+  "C7": "C7",
+  "C8": "C8",
+  "C9": "C9",
+  "CA": "CA",
+  "CB": "CB",
+  "CC": "CC",
+  "CD": "CD",
+  "CE": "CE",
+  "CF": "CF",
+  "D0": "D0",
+  "D1": "D1",
+  "D2": "D2",
+  "D3": "D3",
+  "D4": "D4",
+  "D5": "D5",
+  "D6": "D6",
+  "D7": "D7",
+  "D8": "D8",
+  "D9": "D9",
+  "DA": "DA",
+  "DB": "DB",
+  "DC": "DC",
+  "DD": "DD",
+  "DE": "DE",
+  "DF": "DF",
+  "E0": "E0",
+  "E1": "E1",
+  "E2": "E2",
+  "E3": "E3",
+  "E4": "E4",
+  "E5": "E5",
+  "E6": "E6",
+  "E7": "E7",
+  "E8": "E8",
+  "E9": "E9",
+  "EA": "EA",
+  "EB": "EB",
+  "EC": "EC",
+  "ED": "ED",
+  "EE": "EE",
+  "EF": "EF",
+  "F0": "F0",
+  "F1": "F1",
+  "F2": "F2",
+  "F3": "F3",
+  "F4": "F4",
+  "F5": "F5",
+  "F6": "F6"
+ },
+ "probe": {
+  "tier_d_bytes_rewritten": 162,
+  "strings": {
+   "scr_1F0F64D intro": [
+    106,
+    102
+   ],
+   "scr_1F0F874 name prompt": [
+    30,
+    26
+   ],
+   "scr_1F0F9FA puzzle prompt": [
+    58,
+    54
+   ],
+   "FIRE type": [
+    "FIRE",
+    "7e184bffffffff"
+   ]
+  },
+  "md5": "d80b7efbf1e03eef5e342e5520a58f46",
+  "card": {
+   "bytes": 860,
+   "at": "0x1ffe000",
+   "repointed": [
+    "0x1e6fc26"
+   ]
+  }
+ }
+}

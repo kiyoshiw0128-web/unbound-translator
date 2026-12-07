@@ -248,7 +248,7 @@ def script_groups(rows):
 
 
 def make_rows(selected, rom, glossary, localizer):
-    codec = Charmap(target_lang="ja")
+    codec = Charmap(target_lang="ja-pages")
     rows = []
     for entry in selected:
         address = offset(entry)
@@ -449,7 +449,7 @@ def qa_candidates(rows, size=QA_SIZE):
 
 
 def capacity(rows, applied, phase5_map):
-    codec = Charmap(target_lang="ja")
+    codec = Charmap(target_lang="ja-pages")
     prepared_by_id = {row["id"]: row for row in read_json(PREPARED)["entries"]}
     sample = []
     for row in applied:

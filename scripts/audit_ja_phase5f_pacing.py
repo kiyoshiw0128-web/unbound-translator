@@ -76,7 +76,7 @@ def main():
     entries = json.loads((ROOT / "out/ja-phase5e-controlfix.json").read_text(encoding="utf-8"))["entries"]
     reviewed = json.loads((ROOT / "out/ja-phase5e-reviewed-input.json").read_text(encoding="utf-8"))["entries"]
     reviewed_by_id = {row["id"]: row for row in reviewed}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     cases = []
     explicit_wait_increases = []
     page_transition_increases = []

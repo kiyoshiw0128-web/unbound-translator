@@ -208,7 +208,7 @@ def stage_merge():
     keys = Counter((t["source"], t.get("context_scope", "global")) for t in [*old_terms, *new_terms])
     duplicates = [k for k, v in keys.items() if v > 1]
     assert not duplicates, duplicates
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     for term in new_terms:
         assert not HAN.search(term["target"]) and term["global_replace"] is False
         assert term["entry_ids"], term["source"]
@@ -234,7 +234,7 @@ def stage_merge():
               "official_rows": official,
               "needs_confirmation": [x for x in official if x["class"] == "entity_exact_but_audit_ambiguous"],
               "status_counts": dict(Counter(t["status"] for t in new_terms))}
-    report.update(glossary_consistency(loaded, Charmap("ja")))
+    report.update(glossary_consistency(loaded, Charmap("ja-pages")))
     write(OUT / "ja_phase6_cleanup_glossary_merge_report.json", report)
     return {k: report[k] for k in ("old_terms", "added_terms", "total_terms", "official_verification",
                                    "conflicts", "scope_collisions")}
@@ -412,7 +412,7 @@ def stage_finalize():
     rom = (ROOT / "rom/unbound.gba").read_bytes()
     owners = {x["id"]: x for x in owner_audit(chosen, rom)["entries"]}
     interiors = interior_pointer_hits(rom, chosen)
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
     safe = []
     for row in rows:
@@ -500,7 +500,7 @@ def audit_rom(before_path=BASE_ROM, after_path=NEW_ROM):
     built = read(OUT / "ja_phase6_cleanup_glossary_incremental_map.json")
     assert_strict_map(plan, built, len(safe))
     relocated = {x["id"]: x for x in built["relocations"]}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
     allowed = {"in_place_text": set(), "relocated_text": set(), "pointer_writes": set()}
     for entry in safe:

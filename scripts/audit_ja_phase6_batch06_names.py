@@ -67,7 +67,7 @@ def lookup(localizer: PokeAPILocalizer, flag: dict, source: dict) -> dict:
                     "japanese": japanese, "notes": "Genus suffix relationship unproved"}
         japanese = japanese[:-4]
     try:
-        Charmap("ja").encode(f"[japanese]{japanese}[latin]")
+        Charmap("ja-pages").encode(f"[japanese]{japanese}[latin]")
     except (UnicodeEncodeError, ValueError):
         return {"class": "unsupported", "entity": entity, "english": source_english,
                 "japanese": japanese, "notes": "Official Japanese cannot be encoded in current PCS"}

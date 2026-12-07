@@ -64,7 +64,7 @@ def audit_incremental(previous_rom: Path, current_rom: Path, safe: list[dict],
     if set(relocation) & set(old_relocation):
         raise ValueError("New relocation duplicates an existing ID")
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     allowed = {"in_place_text": set(), "relocated_text": set(), "pointer_writes": set()}
     for entry in safe:
         key = entry["id"]

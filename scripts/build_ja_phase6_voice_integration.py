@@ -169,7 +169,7 @@ def glossary_observations(baseline):
 def stage_prepare():
     baseline, candidates, source_rom, base_rom = load_inputs()
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     checks = {key: validate_entry(baseline[key], candidates[key], source_rom, base_rom, injector, codec)
               for key in (*APPROVED, HELD)}
     # Semantic decision: "special Fire-types" does not establish the Special
@@ -241,7 +241,7 @@ def stage_audit():
     after = NEW_ROM.read_bytes()
     assert len(after) == len(before) == 0x2000000
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     allowed = set()
     per_entry = []
     for row in chosen:

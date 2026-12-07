@@ -83,7 +83,7 @@ def main():
         if classification == "A":
             if extracted["category"] == "credits_text":
                 item["disposition"] = "resolved_keep_latin_staff_name"
-                encoded = Charmap("ja").encode(strip_hma_quotes(extracted["original"]))
+                encoded = Charmap("ja-pages").encode(strip_hma_quotes(extracted["original"]))
                 source_bytes = rom[address:address + extracted["byte_length"]]
                 evidence.append({"credit_staff_names": True,
                                  "raw_source_hex": source_bytes.hex(" "),

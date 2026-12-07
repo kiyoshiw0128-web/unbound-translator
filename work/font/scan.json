@@ -1,0 +1,3782 @@
+{
+ "english_latin_bytes": {
+  "00": [
+   " ",
+   214953,
+   [
+    "tbl_pokemon_names_00122_166AECA",
+    "tbl_pokemon_names_00412_166BB40",
+    "tbl_pokemon_names_00413_166BB4B",
+    "tbl_pokemon_names_00414_166BB56",
+    "tbl_pokemon_names_00415_166BB61"
+   ]
+  ],
+  "01": [
+   "À",
+   14,
+   [
+    "scr_1080302",
+    "scr_109F054",
+    "scr_109F07A",
+    "scr_109F08F",
+    "scr_109F09A"
+   ]
+  ],
+  "02": [
+   "Á",
+   16,
+   [
+    "scr_750C28",
+    "scr_75C342",
+    "scr_75C973",
+    "scr_762F78",
+    "scr_78A269"
+   ]
+  ],
+  "03": [
+   "Â",
+   7,
+   [
+    "scr_109EFE4",
+    "scr_109F054",
+    "scr_109F12D",
+    "scr_109F146",
+    "scr_4AB697"
+   ]
+  ],
+  "04": [
+   "Ç",
+   14,
+   [
+    "scr_109F07A",
+    "scr_109F09A",
+    "scr_109F157",
+    "scr_75C807",
+    "scr_778EAF"
+   ]
+  ],
+  "05": [
+   "È",
+   13,
+   [
+    "scr_109F054",
+    "scr_109F07A",
+    "scr_109F09A",
+    "scr_109F0BC",
+    "scr_109F12D"
+   ]
+  ],
+  "06": [
+   "É",
+   9,
+   [
+    "scr_109F09A",
+    "scr_109F12D",
+    "scr_109F157",
+    "scr_109F923",
+    "scr_762F78"
+   ]
+  ],
+  "07": [
+   "Ê",
+   9,
+   [
+    "scr_109F0BC",
+    "scr_109F157",
+    "scr_109F19C"
+   ]
+  ],
+  "08": [
+   "Ë",
+   9,
+   [
+    "scr_109F12D",
+    "scr_109F146",
+    "scr_109F157",
+    "scr_762F78",
+    "scr_7AADBE"
+   ]
+  ],
+  "09": [
+   "Ì",
+   1,
+   [
+    "scr_762F78"
+   ]
+  ],
+  "0B": [
+   "Î",
+   3,
+   [
+    "scr_109F439",
+    "scr_13E003E"
+   ]
+  ],
+  "0D": [
+   "Ò",
+   1,
+   [
+    "scr_13E003E"
+   ]
+  ],
+  "10": [
+   "Œ",
+   3,
+   [
+    "scr_1EB0AE5",
+    "scr_75C807",
+    "scr_7AADBE"
+   ]
+  ],
+  "11": [
+   "Ù",
+   6,
+   [
+    "scr_109F439",
+    "scr_1994444",
+    "scr_75C807"
+   ]
+  ],
+  "12": [
+   "Ú",
+   3,
+   [
+    "scr_109F439",
+    "scr_7C86C5"
+   ]
+  ],
+  "13": [
+   "Û",
+   2,
+   [
+    "scr_75C807"
+   ]
+  ],
+  "14": [
+   "Ñ",
+   2,
+   [
+    "scr_11B4D77",
+    "scr_7A95BA"
+   ]
+  ],
+  "15": [
+   "ß",
+   3,
+   [
+    "scr_109F439",
+    "scr_109F923"
+   ]
+  ],
+  "16": [
+   "à",
+   5,
+   [
+    "scr_109F439",
+    "scr_13E003E",
+    "scr_6B858D"
+   ]
+  ],
+  "17": [
+   "á",
+   2,
+   [
+    "scr_109F439",
+    "scr_1522DEA"
+   ]
+  ],
+  "1A": [
+   "è",
+   2,
+   [
+    "scr_109F923",
+    "scr_11B4D77"
+   ]
+  ],
+  "1B": [
+   "é",
+   3742,
+   [
+    "tbl_pokemon_names_00777_166CAEF",
+    "tbl_pokemon_names_00840_166CDA4",
+    "tbl_pokemon_names_00841_166CDAF",
+    "tbl_pokemon_names_00842_166CDBA",
+    "tbl_pokemon_names_00843_166CDC5"
+   ]
+  ],
+  "1C": [
+   "ê",
+   1,
+   [
+    "scr_109F923"
+   ]
+  ],
+  "20": [
+   "î",
+   2,
+   [
+    "scr_06F67D",
+    "scr_1EB0AE5"
+   ]
+  ],
+  "21": [
+   "ï",
+   2,
+   [
+    "scr_11C0683",
+    "scr_8021A8"
+   ]
+  ],
+  "24": [
+   "ô",
+   1,
+   [
+    "scr_13E003E"
+   ]
+  ],
+  "25": [
+   "œ",
+   1,
+   [
+    "scr_13E003E"
+   ]
+  ],
+  "2D": [
+   "&",
+   15,
+   [
+    "tbl_trainer_names_00019_23EDC4",
+    "tbl_trainer_names_00484_24366C",
+    "tbl_trainer_names_00485_243694",
+    "tbl_trainer_names_00486_2436BC",
+    "tbl_trainer_names_00580_24456C"
+   ]
+  ],
+  "2E": [
+   "\\+",
+   36,
+   [
+    "scr_A4CB3B",
+    "scr_A4CB47",
+    "scr_A4CB93",
+    "scr_A4CC5F",
+    "scr_A4CDC8"
+   ]
+  ],
+  "34": [
+   "\\Lv",
+   32,
+   [
+    "scr_1EE02B5",
+    "scr_1F061A0",
+    "scr_1F061B6",
+    "scr_1F061F8",
+    "scr_1F06231"
+   ]
+  ],
+  "35": [
+   "=",
+   1,
+   [
+    "tbl_menu_options_00017_419E4B"
+   ]
+  ],
+  "36": [
+   ";",
+   5,
+   [
+    "scr_1EF2708",
+    "scr_1F0E798",
+    "scr_1F0F64D",
+    "scr_1F19ED4",
+    "scr_1F7880C"
+   ]
+  ],
+  "53": [
+   "\\pk",
+   8,
+   [
+    "tbl_trainer_classes_00001_23E565",
+    "tbl_trainer_classes_00044_23E794",
+    "tbl_trainer_classes_00090_23E9EA",
+    "tbl_trainer_classes_00097_23EA45",
+    "tbl_trainer_classes_00101_23EA79"
+   ]
+  ],
+  "54": [
+   "\\mn",
+   8,
+   [
+    "tbl_trainer_classes_00001_23E565",
+    "tbl_trainer_classes_00044_23E794",
+    "tbl_trainer_classes_00090_23E9EA",
+    "tbl_trainer_classes_00097_23EA45",
+    "tbl_trainer_classes_00101_23EA79"
+   ]
+  ],
+  "55": [
+   "\\Po",
+   2,
+   [
+    "tbl_item_descriptions_00042_3D8E10"
+   ]
+  ],
+  "56": [
+   "\\Ke",
+   2,
+   [
+    "tbl_item_descriptions_00042_3D8E10"
+   ]
+  ],
+  "57": [
+   "\\Bl",
+   2,
+   [
+    "tbl_item_descriptions_00042_3D8E10"
+   ]
+  ],
+  "58": [
+   "\\Lo",
+   2,
+   [
+    "tbl_item_descriptions_00042_3D8E10"
+   ]
+  ],
+  "59": [
+   "\\Ck",
+   2,
+   [
+    "tbl_item_descriptions_00042_3D8E10"
+   ]
+  ],
+  "5B": [
+   "%",
+   9,
+   [
+    "scr_1EE21BE",
+    "scr_A45C6E",
+    "tbl_item_descriptions_00044_3D5B06",
+    "tbl_pokedex_descriptions_00038_1669428",
+    "tbl_pokedex_descriptions_00039_166949E"
+   ]
+  ],
+  "5C": [
+   "(",
+   51,
+   [
+    "tbl_item_descriptions_00366_EB1CB6",
+    "tbl_menu_game_settings_00010_1F4DD41",
+    "tbl_menu_game_settings_00011_1F4DD4E",
+    "tbl_menu_game_settings_00012_1F4DD5F",
+    "tbl_menu_item_storage_00004_4177AC"
+   ]
+  ],
+  "5D": [
+   ")",
+   58,
+   [
+    "tbl_item_descriptions_00366_EB1CB6",
+    "tbl_menu_game_settings_00010_1F4DD41",
+    "tbl_menu_game_settings_00011_1F4DD4E",
+    "tbl_menu_game_settings_00012_1F4DD5F",
+    "tbl_menu_item_storage_00004_4177AC"
+   ]
+  ],
+  "68": [
+   "â",
+   4,
+   [
+    "scr_75C342",
+    "scr_75C973",
+    "scr_78A269",
+    "scr_7FA4C6"
+   ]
+  ],
+  "79": [
+   "\\au",
+   58,
+   [
+    "scr_745518",
+    "scr_74C1DA",
+    "scr_770E91",
+    "scr_776441",
+    "scr_77EFC1"
+   ]
+  ],
+  "7A": [
+   "\\ad",
+   43,
+   [
+    "scr_745518",
+    "scr_776441",
+    "scr_77EFC1",
+    "scr_77F01E",
+    "scr_77F05C"
+   ]
+  ],
+  "7B": [
+   "\\al",
+   43,
+   [
+    "scr_741AF1",
+    "scr_745108",
+    "scr_765B7E",
+    "scr_770E91",
+    "scr_77F0D0"
+   ]
+  ],
+  "7C": [
+   "\\ar",
+   56,
+   [
+    "scr_741AF1",
+    "scr_745108",
+    "scr_765B7E",
+    "scr_770EBE",
+    "scr_776441"
+   ]
+  ],
+  "85": [
+   "\\<",
+   7,
+   [
+    "scr_1F859AB",
+    "scr_1F85A03",
+    "scr_1F85A4E",
+    "scr_1F85A9C",
+    "scr_1F85AEE"
+   ]
+  ],
+  "86": [
+   "\\>",
+   7,
+   [
+    "scr_1F859AB",
+    "scr_1F85A03",
+    "scr_1F85A4E",
+    "scr_1F85A9C",
+    "scr_1F85AEE"
+   ]
+  ],
+  "A1": [
+   "0",
+   759,
+   [
+    "tbl_item_names_00289_8793AC",
+    "tbl_item_names_00290_8793D8",
+    "tbl_item_names_00291_879404",
+    "tbl_item_names_00292_879430",
+    "tbl_item_names_00293_87945C"
+   ]
+  ],
+  "A2": [
+   "1",
+   566,
+   [
+    "tbl_item_names_00289_8793AC",
+    "tbl_item_names_00298_879538",
+    "tbl_item_names_00299_879564",
+    "tbl_item_names_00300_879590",
+    "tbl_item_names_00301_8795BC"
+   ]
+  ],
+  "A3": [
+   "2",
+   351,
+   [
+    "tbl_item_names_00282_879278",
+    "tbl_item_names_00290_8793D8",
+    "tbl_item_names_00300_879590",
+    "tbl_item_names_00308_8796F0",
+    "tbl_pokemon_names_00233_166B38F"
+   ]
+  ],
+  "A4": [
+   "3",
+   252,
+   [
+    "tbl_item_names_00283_8792A4",
+    "tbl_item_names_00291_879404",
+    "tbl_item_names_00301_8795BC",
+    "tbl_item_names_00311_879774",
+    "tbl_item_names_00318_8798A8"
+   ]
+  ],
+  "A5": [
+   "4",
+   209,
+   [
+    "tbl_item_names_00292_879430",
+    "tbl_item_names_00302_8795E8",
+    "tbl_item_names_00312_8797A0",
+    "tbl_item_names_00322_879958",
+    "tbl_item_names_00328_879A60"
+   ]
+  ],
+  "A6": [
+   "5",
+   204,
+   [
+    "tbl_item_names_00293_87945C",
+    "tbl_item_names_00303_879614",
+    "tbl_item_names_00313_8797CC",
+    "tbl_item_names_00323_879984",
+    "tbl_item_names_00333_879B3C"
+   ]
+  ],
+  "A7": [
+   "6",
+   176,
+   [
+    "tbl_item_names_00284_8792D0",
+    "tbl_item_names_00294_879488",
+    "tbl_item_names_00304_879640",
+    "tbl_item_names_00314_8797F8",
+    "tbl_item_names_00324_8799B0"
+   ]
+  ],
+  "A8": [
+   "7",
+   106,
+   [
+    "tbl_item_names_00295_8794B4",
+    "tbl_item_names_00305_87966C",
+    "tbl_item_names_00315_879824",
+    "tbl_item_names_00325_8799DC",
+    "tbl_item_names_00335_879B94"
+   ]
+  ],
+  "A9": [
+   "8",
+   194,
+   [
+    "tbl_item_names_00296_8794E0",
+    "tbl_item_names_00306_879698",
+    "tbl_item_names_00316_879850",
+    "tbl_item_names_00326_879A08",
+    "tbl_item_names_00336_879BC0"
+   ]
+  ],
+  "AA": [
+   "9",
+   156,
+   [
+    "tbl_item_names_00297_87950C",
+    "tbl_item_names_00307_8796C4",
+    "tbl_item_names_00317_87987C",
+    "tbl_item_names_00327_879A34",
+    "tbl_item_names_00337_879BEC"
+   ]
+  ],
+  "AB": [
+   "!",
+   9788,
+   [
+    "tbl_move_descriptions_00675_A3E1E6",
+    "tbl_pokedex_descriptions_00471_165DF9E",
+    "tbl_pokedex_descriptions_00634_1661AC0",
+    "tbl_pokedex_descriptions_00730_1663E28",
+    "tbl_pokemon_names_00438_166BC5E"
+   ]
+  ],
+  "AC": [
+   "?",
+   3586,
+   [
+    "tbl_pokemon_names_00000_166A98C",
+    "tbl_pokemon_names_00254_166B476",
+    "tbl_pokemon_names_00255_166B481",
+    "tbl_pokemon_names_00256_166B48C",
+    "tbl_pokemon_names_00257_166B497"
+   ]
+  ],
+  "AD": [
+   ".",
+   16556,
+   [
+    "tbl_pokemon_names_00122_166AECA",
+    "tbl_pokemon_names_00253_166B46B",
+    "tbl_pokemon_names_00492_166BEB0",
+    "tbl_pokemon_names_01158_166DB4E",
+    "tbl_pokemon_names_01220_166DDF8"
+   ]
+  ],
+  "AE": [
+   "-",
+   1693,
+   [
+    "tbl_pokemon_names_00250_166B44A",
+    "tbl_pokemon_names_00527_166C031",
+    "tbl_pokemon_names_00999_166D479",
+    "tbl_pokemon_names_01000_166D484",
+    "tbl_pokemon_names_01001_166D48F"
+   ]
+  ],
+  "AF": [
+   "‧",
+   1,
+   [
+    "scr_F4E2D8"
+   ]
+  ],
+  "B0": [
+   "\\.",
+   4253,
+   [
+    "tbl_menu_link_controls_00000_1BC4AC",
+    "tbl_menu_save_00005_41B6B9",
+    "tbl_menu_saving_messages_00000_419F54",
+    "tbl_menu_saving_messages_00001_41CC42",
+    "tbl_menu_saving_messages_00002_41CC64"
+   ]
+  ],
+  "B1": [
+   "\\qo",
+   245,
+   [
+    "tbl_ability_descriptions_00025_24F607",
+    "tbl_ability_descriptions_00099_A35197",
+    "tbl_pokedex_descriptions_00042_445D35",
+    "tbl_pokedex_descriptions_00100_447476",
+    "tbl_pokedex_descriptions_00459_165DB60"
+   ]
+  ],
+  "B2": [
+   "\\qc",
+   235,
+   [
+    "tbl_ability_descriptions_00025_24F607",
+    "tbl_ability_descriptions_00099_A35197",
+    "tbl_pokedex_descriptions_00042_445D35",
+    "tbl_pokedex_descriptions_00100_447476",
+    "tbl_pokedex_descriptions_00459_165DB60"
+   ]
+  ],
+  "B3": [
+   "‘",
+   2,
+   [
+    "scr_1250E38"
+   ]
+  ],
+  "B4": [
+   "’",
+   10317,
+   [
+    "tbl_item_names_00187_878224",
+    "tbl_move_names_00539_A4256F",
+    "tbl_pokemon_names_00083_166AD1D",
+    "tbl_pokemon_names_01157_166DB43",
+    "tbl_pokemon_names_01217_166DDD7"
+   ]
+  ],
+  "B5": [
+   "\\sm",
+   8,
+   [
+    "scr_06F67D",
+    "scr_10BF4FC",
+    "scr_113171B",
+    "tbl_pokemon_names_00032_166AAEC",
+    "tbl_trainer_classes_00070_23E8E6"
+   ]
+  ],
+  "B6": [
+   "\\sf",
+   5,
+   [
+    "scr_113171B",
+    "scr_4AB697",
+    "scr_75C807",
+    "tbl_pokemon_names_00029_166AACB",
+    "tbl_trainer_classes_00074_23E91A"
+   ]
+  ],
+  "B7": [
+   "$",
+   82,
+   [
+    "tbl_menu_list_labels_00020_417984",
+    "tbl_menu_list_labels_00021_41799A",
+    "tbl_menu_list_labels_00022_4179AD",
+    "tbl_menu_list_labels_00023_4179C0",
+    "tbl_menu_list_labels_00024_4179D6"
+   ]
+  ],
+  "B8": [
+   ",",
+   11665,
+   [
+    "tbl_ability_descriptions_00215_A361C9",
+    "tbl_move_descriptions_00000_482834",
+    "tbl_move_descriptions_00002_4828BD",
+    "tbl_move_descriptions_00009_482AA0",
+    "tbl_move_descriptions_00010_482ACD"
+   ]
+  ],
+  "B9": [
+   "*",
+   28,
+   [
+    "scr_10990F5",
+    "scr_1EEE606",
+    "scr_1EF8247",
+    "scr_1F07621",
+    "scr_7939BC"
+   ]
+  ],
+  "BA": [
+   "/",
+   108,
+   [
+    "scr_4162A9",
+    "tbl_battle_messages_00417_3FE76A",
+    "tbl_item_descriptions_00142_EB2D73",
+    "tbl_menu_save_00002_1F11DB8",
+    "tbl_move_descriptions_00533_92278C"
+   ]
+  ],
+  "BB": [
+   "A",
+   5236,
+   [
+    "tbl_pokemon_names_00024_166AA94",
+    "tbl_pokemon_names_00059_166AC15",
+    "tbl_pokemon_names_00063_166AC41",
+    "tbl_pokemon_names_00065_166AC57",
+    "tbl_pokemon_names_00142_166AFA6"
+   ]
+  ],
+  "BC": [
+   "B",
+   4530,
+   [
+    "tbl_pokemon_names_00001_166A997",
+    "tbl_pokemon_names_00009_166A9EF",
+    "tbl_pokemon_names_00012_166AA10",
+    "tbl_pokemon_names_00015_166AA31",
+    "tbl_pokemon_names_00069_166AC83"
+   ]
+  ],
+  "BD": [
+   "C",
+   3742,
+   [
+    "tbl_pokemon_names_00004_166A9B8",
+    "tbl_pokemon_names_00005_166A9C3",
+    "tbl_pokemon_names_00006_166A9CE",
+    "tbl_pokemon_names_00010_166A9FA",
+    "tbl_pokemon_names_00035_166AB0D"
+   ]
+  ],
+  "BE": [
+   "D",
+   2687,
+   [
+    "tbl_pokemon_names_00050_166ABB2",
+    "tbl_pokemon_names_00051_166ABBD",
+    "tbl_pokemon_names_00084_166AD28",
+    "tbl_pokemon_names_00085_166AD33",
+    "tbl_pokemon_names_00087_166AD49"
+   ]
+  ],
+  "BF": [
+   "E",
+   3172,
+   [
+    "tbl_pokemon_names_00023_166AA89",
+    "tbl_pokemon_names_00101_166ADE3",
+    "tbl_pokemon_names_00102_166ADEE",
+    "tbl_pokemon_names_00103_166ADF9",
+    "tbl_pokemon_names_00125_166AEEB"
+   ]
+  ],
+  "C0": [
+   "F",
+   2074,
+   [
+    "tbl_pokemon_names_00022_166AA7E",
+    "tbl_pokemon_names_00083_166AD1D",
+    "tbl_pokemon_names_00136_166AF64",
+    "tbl_pokemon_names_00160_166B06C",
+    "tbl_pokemon_names_00162_166B082"
+   ]
+  ],
+  "C1": [
+   "G",
+   2679,
+   [
+    "tbl_pokemon_names_00042_166AB5A",
+    "tbl_pokemon_names_00044_166AB70",
+    "tbl_pokemon_names_00055_166ABE9",
+    "tbl_pokemon_names_00058_166AC0A",
+    "tbl_pokemon_names_00074_166ACBA"
+   ]
+  ],
+  "C2": [
+   "H",
+   3208,
+   [
+    "tbl_pokemon_names_00093_166AD8B",
+    "tbl_pokemon_names_00097_166ADB7",
+    "tbl_pokemon_names_00106_166AE1A",
+    "tbl_pokemon_names_00107_166AE25",
+    "tbl_pokemon_names_00116_166AE88"
+   ]
+  ],
+  "C3": [
+   "I",
+   11803,
+   [
+    "tbl_pokemon_names_00002_166A9A2",
+    "tbl_pokemon_names_00174_166B106",
+    "tbl_pokemon_names_00253_166B46B",
+    "tbl_pokemon_names_00387_166BA2D",
+    "tbl_pokemon_names_00420_166BB98"
+   ]
+  ],
+  "C4": [
+   "J",
+   515,
+   [
+    "tbl_pokemon_names_00039_166AB39",
+    "tbl_pokemon_names_00124_166AEE0",
+    "tbl_pokemon_names_00135_166AF59",
+    "tbl_pokemon_names_00189_166B1AB",
+    "tbl_pokemon_names_00409_166BB1F"
+   ]
+  ],
+  "C5": [
+   "K",
+   714,
+   [
+    "tbl_pokemon_names_00014_166AA26",
+    "tbl_pokemon_names_00064_166AC4C",
+    "tbl_pokemon_names_00098_166ADC2",
+    "tbl_pokemon_names_00099_166ADCD",
+    "tbl_pokemon_names_00109_166AE3B"
+   ]
+  ],
+  "C6": [
+   "L",
+   2313,
+   [
+    "tbl_pokemon_names_00108_166AE30",
+    "tbl_pokemon_names_00131_166AF2D",
+    "tbl_pokemon_names_00165_166B0A3",
+    "tbl_pokemon_names_00166_166B0AE",
+    "tbl_pokemon_names_00171_166B0E5"
+   ]
+  ],
+  "C7": [
+   "M",
+   3912,
+   [
+    "tbl_pokemon_names_00011_166AA05",
+    "tbl_pokemon_names_00052_166ABC8",
+    "tbl_pokemon_names_00056_166ABF4",
+    "tbl_pokemon_names_00066_166AC62",
+    "tbl_pokemon_names_00067_166AC6D"
+   ]
+  ],
+  "C8": [
+   "N",
+   2066,
+   [
+    "tbl_pokemon_names_00029_166AACB",
+    "tbl_pokemon_names_00030_166AAD6",
+    "tbl_pokemon_names_00031_166AAE1",
+    "tbl_pokemon_names_00032_166AAEC",
+    "tbl_pokemon_names_00033_166AAF7"
+   ]
+  ],
+  "C9": [
+   "O",
+   2470,
+   [
+    "tbl_pokemon_names_00043_166AB65",
+    "tbl_pokemon_names_00095_166ADA1",
+    "tbl_pokemon_names_00138_166AF7A",
+    "tbl_pokemon_names_00139_166AF85",
+    "tbl_pokemon_names_00224_166B32C"
+   ]
+  ],
+  "CA": [
+   "P",
+   6543,
+   [
+    "tbl_pokemon_names_00016_166AA3C",
+    "tbl_pokemon_names_00017_166AA47",
+    "tbl_pokemon_names_00018_166AA52",
+    "tbl_pokemon_names_00025_166AA9F",
+    "tbl_pokemon_names_00046_166AB86"
+   ]
+  ],
+  "CB": [
+   "Q",
+   143,
+   [
+    "tbl_pokemon_names_00156_166B040",
+    "tbl_pokemon_names_00195_166B1ED",
+    "tbl_pokemon_names_00211_166B29D",
+    "tbl_pokemon_names_00428_166BBF0",
+    "tbl_pokemon_names_00759_166CA29"
+   ]
+  ],
+  "CC": [
+   "R",
+   2805,
+   [
+    "tbl_pokemon_names_00019_166AA5D",
+    "tbl_pokemon_names_00020_166AA68",
+    "tbl_pokemon_names_00026_166AAAA",
+    "tbl_pokemon_names_00078_166ACE6",
+    "tbl_pokemon_names_00111_166AE51"
+   ]
+  ],
+  "CD": [
+   "S",
+   5342,
+   [
+    "tbl_pokemon_names_00007_166A9D9",
+    "tbl_pokemon_names_00021_166AA73",
+    "tbl_pokemon_names_00027_166AAB5",
+    "tbl_pokemon_names_00028_166AAC0",
+    "tbl_pokemon_names_00079_166ACF1"
+   ]
+  ],
+  "CE": [
+   "T",
+   8854,
+   [
+    "tbl_pokemon_names_00072_166ACA4",
+    "tbl_pokemon_names_00073_166ACAF",
+    "tbl_pokemon_names_00114_166AE72",
+    "tbl_pokemon_names_00128_166AF0C",
+    "tbl_pokemon_names_00157_166B04B"
+   ]
+  ],
+  "CF": [
+   "U",
+   1045,
+   [
+    "tbl_pokemon_names_00197_166B203",
+    "tbl_pokemon_names_00201_166B22F",
+    "tbl_pokemon_names_00217_166B2DF",
+    "tbl_pokemon_names_00413_166BB4B",
+    "tbl_pokemon_names_00414_166BB56"
+   ]
+  ],
+  "D0": [
+   "V",
+   851,
+   [
+    "tbl_pokemon_names_00003_166A9AD",
+    "tbl_pokemon_names_00037_166AB23",
+    "tbl_pokemon_names_00045_166AB7B",
+    "tbl_pokemon_names_00048_166AB9C",
+    "tbl_pokemon_names_00049_166ABA7"
+   ]
+  ],
+  "D1": [
+   "W",
+   3681,
+   [
+    "tbl_pokemon_names_00008_166A9E4",
+    "tbl_pokemon_names_00013_166AA1B",
+    "tbl_pokemon_names_00040_166AB44",
+    "tbl_pokemon_names_00070_166AC8E",
+    "tbl_pokemon_names_00110_166AE46"
+   ]
+  ],
+  "D2": [
+   "X",
+   66,
+   [
+    "tbl_pokemon_names_00178_166B132",
+    "tbl_pokemon_names_00435_166BC3D",
+    "tbl_pokemon_names_00824_166CCF4",
+    "tbl_pokemon_names_01013_166D513",
+    "tbl_pokemon_names_01101_166D8DB"
+   ]
+  ],
+  "D3": [
+   "Y",
+   2397,
+   [
+    "tbl_pokemon_names_00193_166B1D7",
+    "tbl_pokemon_names_00436_166BC48",
+    "tbl_pokemon_names_00522_166BFFA",
+    "tbl_pokemon_names_00615_166C3F9",
+    "tbl_pokemon_names_00825_166CCFF"
+   ]
+  ],
+  "D4": [
+   "Z",
+   785,
+   [
+    "tbl_pokemon_names_00041_166AB4F",
+    "tbl_pokemon_names_00145_166AFC7",
+    "tbl_pokemon_names_00288_166B5EC",
+    "tbl_pokemon_names_00380_166B9E0",
+    "tbl_pokemon_names_00437_166BC53"
+   ]
+  ],
+  "D5": [
+   "a",
+   84600,
+   [
+    "tbl_pokemon_names_00001_166A997",
+    "tbl_pokemon_names_00002_166A9A2",
+    "tbl_pokemon_names_00003_166A9AD",
+    "tbl_pokemon_names_00004_166A9B8",
+    "tbl_pokemon_names_00005_166A9C3"
+   ]
+  ],
+  "D6": [
+   "b",
+   15329,
+   [
+    "tbl_pokemon_names_00001_166A997",
+    "tbl_pokemon_names_00024_166AA94",
+    "tbl_pokemon_names_00036_166AB18",
+    "tbl_pokemon_names_00041_166AB4F",
+    "tbl_pokemon_names_00042_166AB5A"
+   ]
+  ],
+  "D7": [
+   "c",
+   25000,
+   [
+    "tbl_pokemon_names_00020_166AA68",
+    "tbl_pokemon_names_00025_166AA9F",
+    "tbl_pokemon_names_00026_166AAAA",
+    "tbl_pokemon_names_00047_166AB91",
+    "tbl_pokemon_names_00054_166ABDE"
+   ]
+  ],
+  "D8": [
+   "d",
+   34036,
+   [
+    "tbl_pokemon_names_00004_166A9B8",
+    "tbl_pokemon_names_00006_166A9CE",
+    "tbl_pokemon_names_00011_166AA05",
+    "tbl_pokemon_names_00013_166AA1B",
+    "tbl_pokemon_names_00015_166AA31"
+   ]
+  ],
+  "D9": [
+   "e",
+   133220,
+   [
+    "tbl_pokemon_names_00003_166A9AD",
+    "tbl_pokemon_names_00004_166A9B8",
+    "tbl_pokemon_names_00005_166A9C3",
+    "tbl_pokemon_names_00007_166A9D9",
+    "tbl_pokemon_names_00008_166A9E4"
+   ]
+  ],
+  "DA": [
+   "f",
+   21928,
+   [
+    "tbl_pokemon_names_00012_166AA10",
+    "tbl_pokemon_names_00035_166AB0D",
+    "tbl_pokemon_names_00036_166AB18",
+    "tbl_pokemon_names_00039_166AB39",
+    "tbl_pokemon_names_00040_166AB44"
+   ]
+  ],
+  "DB": [
+   "g",
+   23304,
+   [
+    "tbl_pokemon_names_00016_166AA3C",
+    "tbl_pokemon_names_00017_166AA47",
+    "tbl_pokemon_names_00018_166AA52",
+    "tbl_pokemon_names_00034_166AB02",
+    "tbl_pokemon_names_00039_166AB39"
+   ]
+  ],
+  "DC": [
+   "h",
+   54281,
+   [
+    "tbl_pokemon_names_00004_166A9B8",
+    "tbl_pokemon_names_00005_166A9C3",
+    "tbl_pokemon_names_00006_166A9CE",
+    "tbl_pokemon_names_00025_166AA9F",
+    "tbl_pokemon_names_00026_166AAAA"
+   ]
+  ],
+  "DD": [
+   "i",
+   65729,
+   [
+    "tbl_pokemon_names_00006_166A9CE",
+    "tbl_pokemon_names_00007_166A9D9",
+    "tbl_pokemon_names_00009_166A9EF",
+    "tbl_pokemon_names_00010_166A9FA",
+    "tbl_pokemon_names_00015_166AA31"
+   ]
+  ],
+  "DE": [
+   "j",
+   1238,
+   [
+    "tbl_pokemon_names_00302_166B686",
+    "tbl_pokemon_names_00303_166B691",
+    "tbl_pokemon_names_00766_166CA76",
+    "tbl_pokemon_names_00839_166CD99",
+    "tbl_pokemon_names_00954_166D28A"
+   ]
+  ],
+  "DF": [
+   "k",
+   15528,
+   [
+    "tbl_pokemon_names_00014_166AA26",
+    "tbl_pokemon_names_00023_166AA89",
+    "tbl_pokemon_names_00024_166AA94",
+    "tbl_pokemon_names_00025_166AA9F",
+    "tbl_pokemon_names_00034_166AB02"
+   ]
+  ],
+  "E0": [
+   "l",
+   47106,
+   [
+    "tbl_pokemon_names_00001_166A997",
+    "tbl_pokemon_names_00005_166A9C3",
+    "tbl_pokemon_names_00007_166A9D9",
+    "tbl_pokemon_names_00008_166A9E4",
+    "tbl_pokemon_names_00009_166A9EF"
+   ]
+  ],
+  "E1": [
+   "m",
+   29802,
+   [
+    "tbl_pokemon_names_00004_166A9B8",
+    "tbl_pokemon_names_00005_166A9C3",
+    "tbl_pokemon_names_00044_166AB70",
+    "tbl_pokemon_names_00045_166AB7B",
+    "tbl_pokemon_names_00049_166ABA7"
+   ]
+  ],
+  "E2": [
+   "n",
+   69478,
+   [
+    "tbl_pokemon_names_00003_166A9AD",
+    "tbl_pokemon_names_00004_166A9B8",
+    "tbl_pokemon_names_00005_166A9C3",
+    "tbl_pokemon_names_00014_166AA26",
+    "tbl_pokemon_names_00023_166AA89"
+   ]
+  ],
+  "E3": [
+   "o",
+   98855,
+   [
+    "tbl_pokemon_names_00005_166A9C3",
+    "tbl_pokemon_names_00008_166A9E4",
+    "tbl_pokemon_names_00009_166A9EF",
+    "tbl_pokemon_names_00011_166AA05",
+    "tbl_pokemon_names_00017_166AA47"
+   ]
+  ],
+  "E4": [
+   "p",
+   18062,
+   [
+    "tbl_pokemon_names_00010_166A9FA",
+    "tbl_pokemon_names_00011_166AA05",
+    "tbl_pokemon_names_00021_166AA73",
+    "tbl_pokemon_names_00037_166AB23",
+    "tbl_pokemon_names_00039_166AB39"
+   ]
+  ],
+  "E5": [
+   "q",
+   532,
+   [
+    "tbl_pokemon_names_00007_166A9D9",
+    "tbl_pokemon_names_00031_166AAE1",
+    "tbl_pokemon_names_00155_166B035",
+    "tbl_pokemon_names_00312_166B6F4",
+    "tbl_pokemon_names_00406_166BAFE"
+   ]
+  ],
+  "E6": [
+   "r",
+   63724,
+   [
+    "tbl_pokemon_names_00001_166A997",
+    "tbl_pokemon_names_00002_166A9A2",
+    "tbl_pokemon_names_00003_166A9AD",
+    "tbl_pokemon_names_00004_166A9B8",
+    "tbl_pokemon_names_00005_166A9C3"
+   ]
+  ],
+  "E7": [
+   "s",
+   64983,
+   [
+    "tbl_pokemon_names_00001_166A997",
+    "tbl_pokemon_names_00002_166A9A2",
+    "tbl_pokemon_names_00003_166A9AD",
+    "tbl_pokemon_names_00009_166A9EF",
+    "tbl_pokemon_names_00023_166AA89"
+   ]
+  ],
+  "E8": [
+   "t",
+   99088,
+   [
+    "tbl_pokemon_names_00007_166A9D9",
+    "tbl_pokemon_names_00008_166A9E4",
+    "tbl_pokemon_names_00009_166A9EF",
+    "tbl_pokemon_names_00010_166A9FA",
+    "tbl_pokemon_names_00011_166AA05"
+   ]
+  ],
+  "E9": [
+   "u",
+   38565,
+   [
+    "tbl_pokemon_names_00001_166A997",
+    "tbl_pokemon_names_00002_166A9A2",
+    "tbl_pokemon_names_00003_166A9AD",
+    "tbl_pokemon_names_00007_166A9D9",
+    "tbl_pokemon_names_00012_166AA10"
+   ]
+  ],
+  "EA": [
+   "v",
+   11679,
+   [
+    "tbl_pokemon_names_00002_166A9A2",
+    "tbl_pokemon_names_00075_166ACC5",
+    "tbl_pokemon_names_00133_166AF43",
+    "tbl_pokemon_names_00156_166B040",
+    "tbl_pokemon_names_00200_166B224"
+   ]
+  ],
+  "EB": [
+   "w",
+   21462,
+   [
+    "tbl_pokemon_names_00021_166AA73",
+    "tbl_pokemon_names_00022_166AA7E",
+    "tbl_pokemon_names_00027_166AAB5",
+    "tbl_pokemon_names_00052_166ABC8",
+    "tbl_pokemon_names_00058_166AC0A"
+   ]
+  ],
+  "EC": [
+   "x",
+   1969,
+   [
+    "tbl_pokemon_names_00037_166AB23",
+    "tbl_pokemon_names_00095_166ADA1",
+    "tbl_pokemon_names_00102_166ADEE",
+    "tbl_pokemon_names_00103_166ADF9",
+    "tbl_pokemon_names_00124_166AEE0"
+   ]
+  ],
+  "ED": [
+   "y",
+   29391,
+   [
+    "tbl_pokemon_names_00002_166A9A2",
+    "tbl_pokemon_names_00016_166AA3C",
+    "tbl_pokemon_names_00035_166AB0D",
+    "tbl_pokemon_names_00039_166AB39",
+    "tbl_pokemon_names_00040_166AB44"
+   ]
+  ],
+  "EE": [
+   "z",
+   1253,
+   [
+    "tbl_pokemon_names_00006_166A9CE",
+    "tbl_pokemon_names_00065_166AC57",
+    "tbl_pokemon_names_00096_166ADAC",
+    "tbl_pokemon_names_00110_166AE46",
+    "tbl_pokemon_names_00125_166AEEB"
+   ]
+  ],
+  "F0": [
+   ":",
+   880,
+   [
+    "tbl_item_names_00282_879278",
+    "tbl_item_names_00283_8792A4",
+    "tbl_item_names_00355_879F04",
+    "tbl_menu_save_00002_1F11DB8",
+    "tbl_pokemon_names_00989_166D40B"
+   ]
+  ],
+  "F1": [
+   "Ä",
+   1,
+   [
+    "scr_11B4D77"
+   ]
+  ],
+  "F2": [
+   "Ö",
+   4,
+   [
+    "scr_1080302",
+    "scr_12ADB6E",
+    "scr_12F2709",
+    "scr_147755E"
+   ]
+  ],
+  "F3": [
+   "Ü",
+   4,
+   [
+    "scr_109F439",
+    "scr_1111A34",
+    "scr_113140C",
+    "scr_13E003E"
+   ]
+  ],
+  "F4": [
+   "ä",
+   6,
+   [
+    "scr_10990F5",
+    "scr_109F439",
+    "scr_112282F",
+    "scr_113171B",
+    "scr_1140000"
+   ]
+  ],
+  "F5": [
+   "ö",
+   7,
+   [
+    "scr_1080302",
+    "scr_109F5D4",
+    "scr_1112111",
+    "scr_112481C",
+    "scr_11A8380"
+   ]
+  ],
+  "F6": [
+   "ü",
+   1,
+   [
+    "scr_109F5C1"
+   ]
+  ]
+ },
+ "english_jp_page_bytes": {},
+ "japanese_set_entries": 12696,
+ "japanese_latin_bytes": {},
+ "japanese_jp_page_bytes": {
+  "00": [
+   "　",
+   37592
+  ],
+  "01": [
+   "あ",
+   5234
+  ],
+  "02": [
+   "い",
+   15023
+  ],
+  "03": [
+   "う",
+   9554
+  ],
+  "04": [
+   "え",
+   2753
+  ],
+  "05": [
+   "お",
+   4361
+  ],
+  "06": [
+   "か",
+   9723
+  ],
+  "07": [
+   "き",
+   5916
+  ],
+  "08": [
+   "く",
+   5764
+  ],
+  "09": [
+   "け",
+   2589
+  ],
+  "0A": [
+   "こ",
+   5963
+  ],
+  "0B": [
+   "さ",
+   2887
+  ],
+  "0C": [
+   "し",
+   7854
+  ],
+  "0D": [
+   "す",
+   3977
+  ],
+  "0E": [
+   "せ",
+   2355
+  ],
+  "0F": [
+   "そ",
+   1944
+  ],
+  "10": [
+   "た",
+   9346
+  ],
+  "11": [
+   "ち",
+   2821
+  ],
+  "12": [
+   "つ",
+   4692
+  ],
+  "13": [
+   "て",
+   7012
+  ],
+  "14": [
+   "と",
+   6552
+  ],
+  "15": [
+   "な",
+   7399
+  ],
+  "16": [
+   "に",
+   6033
+  ],
+  "17": [
+   "ぬ",
+   150
+  ],
+  "18": [
+   "ね",
+   1255
+  ],
+  "19": [
+   "の",
+   10491
+  ],
+  "1A": [
+   "は",
+   5760
+  ],
+  "1B": [
+   "ひ",
+   1555
+  ],
+  "1C": [
+   "ふ",
+   1169
+  ],
+  "1D": [
+   "へ",
+   649
+  ],
+  "1E": [
+   "ほ",
+   1330
+  ],
+  "1F": [
+   "ま",
+   4503
+  ],
+  "20": [
+   "み",
+   2562
+  ],
+  "21": [
+   "む",
+   784
+  ],
+  "22": [
+   "め",
+   1615
+  ],
+  "23": [
+   "も",
+   4607
+  ],
+  "24": [
+   "や",
+   1871
+  ],
+  "25": [
+   "ゆ",
+   303
+  ],
+  "26": [
+   "よ",
+   2713
+  ],
+  "27": [
+   "ら",
+   4276
+  ],
+  "28": [
+   "り",
+   3348
+  ],
+  "29": [
+   "る",
+   7497
+  ],
+  "2A": [
+   "れ",
+   4004
+  ],
+  "2B": [
+   "ろ",
+   1402
+  ],
+  "2C": [
+   "わ",
+   3510
+  ],
+  "2D": [
+   "を",
+   6092
+  ],
+  "2E": [
+   "ん",
+   7788
+  ],
+  "2F": [
+   "ぁ",
+   11
+  ],
+  "31": [
+   "ぅ",
+   1
+  ],
+  "32": [
+   "ぇ",
+   4
+  ],
+  "34": [
+   "ゃ",
+   738
+  ],
+  "35": [
+   "ゅ",
+   812
+  ],
+  "36": [
+   "ょ",
+   2131
+  ],
+  "37": [
+   "が",
+   5784
+  ],
+  "38": [
+   "ぎ",
+   636
+  ],
+  "39": [
+   "ぐ",
+   714
+  ],
+  "3A": [
+   "げ",
+   1562
+  ],
+  "3B": [
+   "ご",
+   740
+  ],
+  "3C": [
+   "ざ",
+   1117
+  ],
+  "3D": [
+   "じ",
+   2294
+  ],
+  "3E": [
+   "ず",
+   1029
+  ],
+  "3F": [
+   "ぜ",
+   701
+  ],
+  "40": [
+   "ぞ",
+   521
+  ],
+  "41": [
+   "だ",
+   4963
+  ],
+  "42": [
+   "ぢ",
+   5
+  ],
+  "43": [
+   "づ",
+   165
+  ],
+  "44": [
+   "で",
+   4460
+  ],
+  "45": [
+   "ど",
+   2572
+  ],
+  "46": [
+   "ば",
+   1624
+  ],
+  "47": [
+   "び",
+   551
+  ],
+  "48": [
+   "ぶ",
+   1047
+  ],
+  "49": [
+   "べ",
+   489
+  ],
+  "4A": [
+   "ぼ",
+   596
+  ],
+  "4B": [
+   "ぱ",
+   302
+  ],
+  "4C": [
+   "ぴ",
+   92
+  ],
+  "4D": [
+   "ぷ",
+   24
+  ],
+  "4E": [
+   "ぺ",
+   31
+  ],
+  "4F": [
+   "ぽ",
+   58
+  ],
+  "50": [
+   "っ",
+   4860
+  ],
+  "51": [
+   "ア",
+   1004
+  ],
+  "52": [
+   "イ",
+   1739
+  ],
+  "53": [
+   "ウ",
+   976
+  ],
+  "54": [
+   "エ",
+   359
+  ],
+  "55": [
+   "オ",
+   380
+  ],
+  "56": [
+   "カ",
+   481
+  ],
+  "57": [
+   "キ",
+   658
+  ],
+  "58": [
+   "ク",
+   1154
+  ],
+  "59": [
+   "ケ",
+   1729
+  ],
+  "5A": [
+   "コ",
+   447
+  ],
+  "5B": [
+   "サ",
+   373
+  ],
+  "5C": [
+   "シ",
+   1330
+  ],
+  "5D": [
+   "ス",
+   1814
+  ],
+  "5E": [
+   "セ",
+   180
+  ],
+  "5F": [
+   "ソ",
+   94
+  ],
+  "60": [
+   "タ",
+   1430
+  ],
+  "61": [
+   "チ",
+   489
+  ],
+  "62": [
+   "ツ",
+   151
+  ],
+  "63": [
+   "テ",
+   566
+  ],
+  "64": [
+   "ト",
+   1814
+  ],
+  "65": [
+   "ナ",
+   749
+  ],
+  "66": [
+   "ニ",
+   230
+  ],
+  "67": [
+   "ヌ",
+   19
+  ],
+  "68": [
+   "ネ",
+   184
+  ],
+  "69": [
+   "ノ",
+   247
+  ],
+  "6A": [
+   "ハ",
+   421
+  ],
+  "6B": [
+   "ヒ",
+   109
+  ],
+  "6C": [
+   "フ",
+   733
+  ],
+  "6D": [
+   "ヘ",
+   48
+  ],
+  "6E": [
+   "ホ",
+   122
+  ],
+  "6F": [
+   "マ",
+   1015
+  ],
+  "70": [
+   "ミ",
+   350
+  ],
+  "71": [
+   "ム",
+   594
+  ],
+  "72": [
+   "メ",
+   689
+  ],
+  "73": [
+   "モ",
+   1828
+  ],
+  "74": [
+   "ヤ",
+   127
+  ],
+  "75": [
+   "ユ",
+   42
+  ],
+  "76": [
+   "ヨ",
+   53
+  ],
+  "77": [
+   "ラ",
+   1030
+  ],
+  "78": [
+   "リ",
+   1190
+  ],
+  "79": [
+   "ル",
+   2030
+  ],
+  "7A": [
+   "レ",
+   1115
+  ],
+  "7B": [
+   "ロ",
+   664
+  ],
+  "7C": [
+   "ワ",
+   252
+  ],
+  "7D": [
+   "ヲ",
+   2
+  ],
+  "7E": [
+   "ン",
+   4793
+  ],
+  "7F": [
+   "ァ",
+   129
+  ],
+  "80": [
+   "ィ",
+   592
+  ],
+  "81": [
+   "ゥ",
+   8
+  ],
+  "82": [
+   "ェ",
+   224
+  ],
+  "83": [
+   "ォ",
+   87
+  ],
+  "84": [
+   "ャ",
+   647
+  ],
+  "85": [
+   "ュ",
+   383
+  ],
+  "86": [
+   "ョ",
+   238
+  ],
+  "87": [
+   "ガ",
+   517
+  ],
+  "88": [
+   "ギ",
+   171
+  ],
+  "89": [
+   "グ",
+   501
+  ],
+  "8A": [
+   "ゲ",
+   134
+  ],
+  "8B": [
+   "ゴ",
+   361
+  ],
+  "8C": [
+   "ザ",
+   134
+  ],
+  "8D": [
+   "ジ",
+   1033
+  ],
+  "8E": [
+   "ズ",
+   231
+  ],
+  "8F": [
+   "ゼ",
+   103
+  ],
+  "90": [
+   "ゾ",
+   67
+  ],
+  "91": [
+   "ダ",
+   840
+  ],
+  "92": [
+   "ヂ",
+   1
+  ],
+  "94": [
+   "デ",
+   376
+  ],
+  "95": [
+   "ド",
+   994
+  ],
+  "96": [
+   "バ",
+   872
+  ],
+  "97": [
+   "ビ",
+   333
+  ],
+  "98": [
+   "ブ",
+   641
+  ],
+  "99": [
+   "ベ",
+   204
+  ],
+  "9A": [
+   "ボ",
+   651
+  ],
+  "9B": [
+   "パ",
+   456
+  ],
+  "9C": [
+   "ピ",
+   285
+  ],
+  "9D": [
+   "プ",
+   749
+  ],
+  "9E": [
+   "ペ",
+   44
+  ],
+  "9F": [
+   "ポ",
+   1754
+  ],
+  "A0": [
+   "ッ",
+   1384
+  ],
+  "A1": [
+   "0",
+   332
+  ],
+  "A2": [
+   "1",
+   411
+  ],
+  "A3": [
+   "2",
+   291
+  ],
+  "A4": [
+   "3",
+   157
+  ],
+  "A5": [
+   "4",
+   119
+  ],
+  "A6": [
+   "5",
+   194
+  ],
+  "A7": [
+   "6",
+   82
+  ],
+  "A8": [
+   "7",
+   69
+  ],
+  "A9": [
+   "8",
+   58
+  ],
+  "AA": [
+   "9",
+   79
+  ],
+  "AB": [
+   "！",
+   4696
+  ],
+  "AC": [
+   "？",
+   1634
+  ],
+  "AD": [
+   "。",
+   8283
+  ],
+  "AE": [
+   "ー",
+   5687
+  ],
+  "AF": [
+   "‧",
+   11
+  ],
+  "B0": [
+   "‥",
+   2015
+  ],
+  "B1": [
+   "\\qo",
+   119
+  ],
+  "B2": [
+   "\\qc",
+   119
+  ],
+  "B5": [
+   "\\sm",
+   2
+  ],
+  "B6": [
+   "\\sf",
+   2
+  ],
+  "B7": [
+   "$",
+   42
+  ],
+  "B8": [
+   ",",
+   249
+  ],
+  "B9": [
+   "*",
+   14
+  ],
+  "BA": [
+   "/",
+   24
+  ],
+  "BB": [
+   "A",
+   50
+  ],
+  "BC": [
+   "B",
+   84
+  ],
+  "BD": [
+   "C",
+   18
+  ],
+  "BE": [
+   "D",
+   35
+  ],
+  "BF": [
+   "E",
+   19
+  ],
+  "C0": [
+   "F",
+   57
+  ],
+  "C1": [
+   "G",
+   19
+  ],
+  "C2": [
+   "H",
+   155
+  ],
+  "C3": [
+   "I",
+   3
+  ],
+  "C4": [
+   "J",
+   2
+  ],
+  "C5": [
+   "K",
+   46
+  ],
+  "C6": [
+   "L",
+   9
+  ],
+  "C7": [
+   "M",
+   34
+  ],
+  "C8": [
+   "N",
+   5
+  ],
+  "C9": [
+   "O",
+   16
+  ],
+  "CA": [
+   "P",
+   212
+  ],
+  "CB": [
+   "Q",
+   1
+  ],
+  "CC": [
+   "R",
+   8
+  ],
+  "CD": [
+   "S",
+   26
+  ],
+  "CE": [
+   "T",
+   44
+  ],
+  "CF": [
+   "U",
+   9
+  ],
+  "D0": [
+   "V",
+   6
+  ],
+  "D1": [
+   "W",
+   4
+  ],
+  "D2": [
+   "X",
+   4
+  ],
+  "D3": [
+   "Y",
+   7
+  ],
+  "D4": [
+   "Z",
+   182
+  ],
+  "D5": [
+   "a",
+   3
+  ],
+  "D6": [
+   "b",
+   3
+  ],
+  "D7": [
+   "c",
+   1
+  ],
+  "D9": [
+   "e",
+   7
+  ],
+  "DA": [
+   "f",
+   2
+  ],
+  "DC": [
+   "h",
+   1
+  ],
+  "DD": [
+   "i",
+   5
+  ],
+  "DF": [
+   "k",
+   3
+  ],
+  "E0": [
+   "l",
+   5
+  ],
+  "E1": [
+   "m",
+   4
+  ],
+  "E2": [
+   "n",
+   5
+  ],
+  "E3": [
+   "o",
+   6
+  ],
+  "E4": [
+   "p",
+   1
+  ],
+  "E6": [
+   "r",
+   4
+  ],
+  "E7": [
+   "s",
+   1
+  ],
+  "E8": [
+   "t",
+   2
+  ],
+  "E9": [
+   "u",
+   4
+  ],
+  "EA": [
+   "v",
+   3
+  ],
+  "F0": [
+   ":",
+   156
+  ]
+ },
+ "free_latin_codepoints": [
+  "0A",
+  "0C",
+  "0E",
+  "0F",
+  "18",
+  "19",
+  "1D",
+  "1E",
+  "1F",
+  "22",
+  "23",
+  "26",
+  "27",
+  "28",
+  "29",
+  "2A",
+  "2B",
+  "2C",
+  "2F",
+  "30",
+  "31",
+  "32",
+  "33",
+  "37",
+  "38",
+  "39",
+  "3A",
+  "3B",
+  "3C",
+  "3D",
+  "3E",
+  "3F",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "4A",
+  "4B",
+  "4C",
+  "4D",
+  "4E",
+  "4F",
+  "50",
+  "51",
+  "52",
+  "5A",
+  "5E",
+  "5F",
+  "60",
+  "61",
+  "62",
+  "63",
+  "64",
+  "65",
+  "66",
+  "67",
+  "69",
+  "6A",
+  "6B",
+  "6C",
+  "6D",
+  "6E",
+  "6F",
+  "70",
+  "71",
+  "72",
+  "73",
+  "74",
+  "75",
+  "76",
+  "77",
+  "78",
+  "7D",
+  "7E",
+  "7F",
+  "80",
+  "81",
+  "82",
+  "83",
+  "84",
+  "87",
+  "88",
+  "89",
+  "8A",
+  "8B",
+  "8C",
+  "8D",
+  "8E",
+  "8F",
+  "90",
+  "91",
+  "92",
+  "93",
+  "94",
+  "95",
+  "96",
+  "97",
+  "98",
+  "99",
+  "9A",
+  "9B",
+  "9C",
+  "9D",
+  "9E",
+  "9F",
+  "A0",
+  "EF"
+ ],
+ "still_english_bytes": {
+  "00": [
+   " ",
+   112154,
+   [
+    "tbl_item_names_00278_8791C8",
+    "tbl_pokedex_species_00014_1A35A0C",
+    "tbl_pokedex_species_00019_1A35AC0",
+    "tbl_pokedex_species_00027_1A35BE0"
+   ]
+  ],
+  "01": [
+   "À",
+   14,
+   [
+    "scr_1080302",
+    "scr_109F054",
+    "scr_109F07A",
+    "scr_109F07A"
+   ]
+  ],
+  "02": [
+   "Á",
+   16,
+   [
+    "scr_750C28",
+    "scr_75C342",
+    "scr_75C973",
+    "scr_762F78"
+   ]
+  ],
+  "03": [
+   "Â",
+   7,
+   [
+    "scr_4AB697",
+    "scr_109EFE4",
+    "scr_109F054",
+    "scr_109F054"
+   ]
+  ],
+  "04": [
+   "Ç",
+   14,
+   [
+    "scr_75C807",
+    "scr_778EAF",
+    "scr_109F07A",
+    "scr_109F09A"
+   ]
+  ],
+  "05": [
+   "È",
+   13,
+   [
+    "scr_109F054",
+    "scr_109F07A",
+    "scr_109F09A",
+    "scr_109F09A"
+   ]
+  ],
+  "06": [
+   "É",
+   9,
+   [
+    "scr_762F78",
+    "scr_109F09A",
+    "scr_109F12D",
+    "scr_109F157"
+   ]
+  ],
+  "07": [
+   "Ê",
+   9,
+   [
+    "scr_109F0BC",
+    "scr_109F157",
+    "scr_109F157",
+    "scr_109F157"
+   ]
+  ],
+  "08": [
+   "Ë",
+   9,
+   [
+    "scr_762F78",
+    "scr_7AADBE",
+    "scr_7AADBE",
+    "scr_7AADBE"
+   ]
+  ],
+  "09": [
+   "Ì",
+   1,
+   [
+    "scr_762F78"
+   ]
+  ],
+  "0B": [
+   "Î",
+   3,
+   [
+    "scr_109F439",
+    "scr_109F439",
+    "scr_13E003E"
+   ]
+  ],
+  "0D": [
+   "Ò",
+   1,
+   [
+    "scr_13E003E"
+   ]
+  ],
+  "10": [
+   "Œ",
+   3,
+   [
+    "scr_75C807",
+    "scr_7AADBE",
+    "scr_1EB0AE5"
+   ]
+  ],
+  "11": [
+   "Ù",
+   6,
+   [
+    "scr_75C807",
+    "scr_75C807",
+    "scr_109F439",
+    "scr_109F439"
+   ]
+  ],
+  "12": [
+   "Ú",
+   3,
+   [
+    "scr_7C86C5",
+    "scr_7C86C5",
+    "scr_109F439"
+   ]
+  ],
+  "13": [
+   "Û",
+   2,
+   [
+    "scr_75C807",
+    "scr_75C807"
+   ]
+  ],
+  "14": [
+   "Ñ",
+   2,
+   [
+    "scr_7A95BA",
+    "scr_11B4D77"
+   ]
+  ],
+  "15": [
+   "ß",
+   3,
+   [
+    "scr_109F439",
+    "scr_109F439",
+    "scr_109F923"
+   ]
+  ],
+  "16": [
+   "à",
+   5,
+   [
+    "scr_6B858D",
+    "scr_109F439",
+    "scr_109F439",
+    "scr_109F439"
+   ]
+  ],
+  "17": [
+   "á",
+   2,
+   [
+    "scr_109F439",
+    "scr_1522DEA"
+   ]
+  ],
+  "1A": [
+   "è",
+   2,
+   [
+    "scr_109F923",
+    "scr_11B4D77"
+   ]
+  ],
+  "1B": [
+   "é",
+   1833,
+   [
+    "tbl_trainer_names_00074_23F65C",
+    "tbl_trainer_names_00075_23F684",
+    "tbl_trainer_names_00375_242564",
+    "tbl_trainer_names_00415_242BA4"
+   ]
+  ],
+  "1C": [
+   "ê",
+   1,
+   [
+    "scr_109F923"
+   ]
+  ],
+  "20": [
+   "î",
+   2,
+   [
+    "scr_06F67D",
+    "scr_1EB0AE5"
+   ]
+  ],
+  "21": [
+   "ï",
+   2,
+   [
+    "scr_8021A8",
+    "scr_11C0683"
+   ]
+  ],
+  "24": [
+   "ô",
+   1,
+   [
+    "scr_13E003E"
+   ]
+  ],
+  "25": [
+   "œ",
+   1,
+   [
+    "scr_13E003E"
+   ]
+  ],
+  "2D": [
+   "&",
+   10,
+   [
+    "tbl_trainer_names_00484_24366C",
+    "tbl_trainer_names_00485_243694",
+    "tbl_trainer_names_00486_2436BC",
+    "scr_41DB7C"
+   ]
+  ],
+  "2E": [
+   "\\+",
+   28,
+   [
+    "scr_A4CB3B",
+    "scr_A4CB47",
+    "scr_A4CB93",
+    "scr_A4CC5F"
+   ]
+  ],
+  "34": [
+   "\\Lv",
+   20,
+   [
+    "scr_1EE02B5",
+    "scr_1F061A0",
+    "scr_1F061B6",
+    "scr_1F061F8"
+   ]
+  ],
+  "36": [
+   ";",
+   1,
+   [
+    "scr_1EF2708"
+   ]
+  ],
+  "5B": [
+   "%",
+   6,
+   [
+    "tbl_pokedex_descriptions_00038_1669428",
+    "tbl_pokedex_descriptions_00039_166949E",
+    "scr_A45C6E",
+    "scr_1EE21BE"
+   ]
+  ],
+  "5C": [
+   "(",
+   37,
+   [
+    "scr_41638F",
+    "scr_4163A7",
+    "scr_4163DB",
+    "scr_4163F4"
+   ]
+  ],
+  "5D": [
+   ")",
+   28,
+   [
+    "scr_41638F",
+    "scr_4163A7",
+    "scr_4163DB",
+    "scr_4163F4"
+   ]
+  ],
+  "68": [
+   "â",
+   4,
+   [
+    "scr_75C342",
+    "scr_75C973",
+    "scr_78A269",
+    "scr_7FA4C6"
+   ]
+  ],
+  "79": [
+   "\\au",
+   27,
+   [
+    "scr_770E91",
+    "scr_776441",
+    "scr_77EFC1",
+    "scr_77F01E"
+   ]
+  ],
+  "7A": [
+   "\\ad",
+   17,
+   [
+    "scr_776441",
+    "scr_77EFC1",
+    "scr_77F01E",
+    "scr_77F05C"
+   ]
+  ],
+  "7B": [
+   "\\al",
+   20,
+   [
+    "scr_765B7E",
+    "scr_770E91",
+    "scr_77F0D0",
+    "scr_77F113"
+   ]
+  ],
+  "7C": [
+   "\\ar",
+   26,
+   [
+    "scr_765B7E",
+    "scr_770EBE",
+    "scr_776441",
+    "scr_77EFC1"
+   ]
+  ],
+  "85": [
+   "\\<",
+   7,
+   [
+    "scr_1F859AB",
+    "scr_1F85A03",
+    "scr_1F85A4E",
+    "scr_1F85A9C"
+   ]
+  ],
+  "86": [
+   "\\>",
+   7,
+   [
+    "scr_1F859AB",
+    "scr_1F85A03",
+    "scr_1F85A4E",
+    "scr_1F85A9C"
+   ]
+  ],
+  "A1": [
+   "0",
+   430,
+   [
+    "tbl_pokedex_descriptions_00041_445CCB",
+    "tbl_pokedex_descriptions_00042_445D35",
+    "tbl_pokedex_descriptions_00042_445D35",
+    "tbl_pokedex_descriptions_00042_445D35"
+   ]
+  ],
+  "A2": [
+   "1",
+   311,
+   [
+    "tbl_trainer_names_00326_241DBC",
+    "tbl_trainer_names_00327_241DE4",
+    "tbl_trainer_names_00328_241E0C",
+    "tbl_pokedex_descriptions_00041_445CCB"
+   ]
+  ],
+  "A3": [
+   "2",
+   201,
+   [
+    "tbl_pokedex_descriptions_00286_44BE58",
+    "tbl_pokedex_descriptions_00533_165F5F5",
+    "tbl_pokedex_descriptions_00566_16601F8",
+    "tbl_pokedex_descriptions_00656_16622B3"
+   ]
+  ],
+  "A4": [
+   "3",
+   131,
+   [
+    "tbl_pokedex_descriptions_00330_44CFE5",
+    "tbl_pokedex_descriptions_00466_165DDCE",
+    "tbl_pokedex_descriptions_00528_165F421",
+    "tbl_pokedex_descriptions_00662_16624AF"
+   ]
+  ],
+  "A5": [
+   "4",
+   121,
+   [
+    "tbl_trainer_names_00426_242D5C",
+    "tbl_trainer_names_00427_242D84",
+    "tbl_trainer_names_00428_242DAC",
+    "tbl_trainer_names_00435_242EC4"
+   ]
+  ],
+  "A6": [
+   "5",
+   86,
+   [
+    "tbl_trainer_names_00429_242DD4",
+    "tbl_trainer_names_00430_242DFC",
+    "tbl_trainer_names_00431_242E24",
+    "tbl_trainer_names_00438_242F3C"
+   ]
+  ],
+  "A7": [
+   "6",
+   101,
+   [
+    "tbl_trainer_names_00069_23F594",
+    "tbl_trainer_names_00070_23F5BC",
+    "tbl_trainer_names_00071_23F5E4",
+    "tbl_trainer_names_00432_242E4C"
+   ]
+  ],
+  "A8": [
+   "7",
+   43,
+   [
+    "scr_765B7E",
+    "scr_77EFC1",
+    "scr_77F01E",
+    "scr_77F05C"
+   ]
+  ],
+  "A9": [
+   "8",
+   138,
+   [
+    "tbl_pokedex_descriptions_00062_446540",
+    "tbl_pokedex_descriptions_00072_446938",
+    "tbl_pokedex_descriptions_00441_165D54C",
+    "tbl_pokedex_descriptions_00451_165D8AD"
+   ]
+  ],
+  "AA": [
+   "9",
+   77,
+   [
+    "scr_19C0B4",
+    "scr_19C177",
+    "scr_237567",
+    "scr_237567"
+   ]
+  ],
+  "AB": [
+   "!",
+   5256,
+   [
+    "tbl_pokedex_descriptions_00471_165DF9E",
+    "tbl_pokedex_descriptions_00634_1661AC0",
+    "tbl_pokedex_descriptions_00730_1663E28",
+    "tbl_pokedex_descriptions_00734_1663F94"
+   ]
+  ],
+  "AC": [
+   "?",
+   1899,
+   [
+    "tbl_pokedex_descriptions_00425_165CFE1",
+    "scr_1724F9",
+    "scr_177364",
+    "scr_177364"
+   ]
+  ],
+  "AD": [
+   ".",
+   8195,
+   [
+    "tbl_pokedex_species_00498_1A39E1C",
+    "tbl_pokedex_descriptions_00016_4452FD",
+    "tbl_pokedex_descriptions_00017_44535E",
+    "tbl_pokedex_descriptions_00018_4453C8"
+   ]
+  ],
+  "AE": [
+   "-",
+   729,
+   [
+    "tbl_pokedex_species_00489_1A39CD8",
+    "tbl_pokedex_species_00506_1A39F3C",
+    "tbl_pokedex_species_00686_1A3B88C",
+    "tbl_pokedex_species_00775_1A3C510"
+   ]
+  ],
+  "AF": [
+   "‧",
+   1,
+   [
+    "scr_F4E2D8"
+   ]
+  ],
+  "B0": [
+   "\\.",
+   2257,
+   [
+    "scr_1724DC",
+    "scr_179FD3",
+    "scr_17A02B",
+    "scr_180300"
+   ]
+  ],
+  "B1": [
+   "\\qo",
+   126,
+   [
+    "tbl_pokedex_descriptions_00042_445D35",
+    "tbl_pokedex_descriptions_00100_447476",
+    "tbl_pokedex_descriptions_00459_165DB60",
+    "tbl_pokedex_descriptions_00479_165E267"
+   ]
+  ],
+  "B2": [
+   "\\qc",
+   116,
+   [
+    "tbl_pokedex_descriptions_00042_445D35",
+    "tbl_pokedex_descriptions_00100_447476",
+    "tbl_pokedex_descriptions_00459_165DB60",
+    "tbl_pokedex_descriptions_00479_165E267"
+   ]
+  ],
+  "B3": [
+   "‘",
+   2,
+   [
+    "scr_1250E38",
+    "scr_1250E38"
+   ]
+  ],
+  "B4": [
+   "’",
+   5191,
+   [
+    "tbl_pokedex_descriptions_00044_445E08",
+    "tbl_pokedex_descriptions_00058_4463B2",
+    "tbl_pokedex_descriptions_00068_44679B",
+    "tbl_pokedex_descriptions_00068_44679B"
+   ]
+  ],
+  "B5": [
+   "\\sm",
+   6,
+   [
+    "scr_06F67D",
+    "scr_10BF4FC",
+    "scr_113171B",
+    "scr_113171B"
+   ]
+  ],
+  "B6": [
+   "\\sf",
+   3,
+   [
+    "scr_4AB697",
+    "scr_75C807",
+    "scr_113171B"
+   ]
+  ],
+  "B7": [
+   "$",
+   40,
+   [
+    "scr_1A6197",
+    "scr_1B1D7D",
+    "scr_1BFA3B",
+    "scr_416936"
+   ]
+  ],
+  "B8": [
+   ",",
+   6176,
+   [
+    "tbl_pokedex_descriptions_00016_4452FD",
+    "tbl_pokedex_descriptions_00017_44535E",
+    "tbl_pokedex_descriptions_00018_4453C8",
+    "tbl_pokedex_descriptions_00019_445427"
+   ]
+  ],
+  "B9": [
+   "*",
+   6,
+   [
+    "scr_7939BC",
+    "scr_7939BC",
+    "scr_7939BC",
+    "scr_7939BC"
+   ]
+  ],
+  "BA": [
+   "/",
+   85,
+   [
+    "scr_4162A9",
+    "scr_418725",
+    "scr_41D098",
+    "scr_4575DC"
+   ]
+  ],
+  "BB": [
+   "A",
+   2617,
+   [
+    "tbl_pokedex_species_00128_1A36A14",
+    "tbl_pokedex_species_00168_1A36FB4",
+    "tbl_pokedex_species_00181_1A37188",
+    "tbl_pokedex_species_00182_1A371AC"
+   ]
+  ],
+  "BC": [
+   "B",
+   2601,
+   [
+    "tbl_pokedex_species_00014_1A35A0C",
+    "tbl_pokedex_species_00019_1A35AC0",
+    "tbl_pokedex_species_00020_1A35AE4",
+    "tbl_pokedex_species_00037_1A35D48"
+   ]
+  ],
+  "BD": [
+   "C",
+   2093,
+   [
+    "tbl_pokedex_species_00022_1A35B2C",
+    "tbl_pokedex_species_00050_1A35F1C",
+    "tbl_pokedex_species_00051_1A35F40",
+    "tbl_pokedex_species_00051_1A35F40"
+   ]
+  ],
+  "BE": [
+   "D",
+   1397,
+   [
+    "tbl_type_names_00016_A4EB44",
+    "tbl_pokedex_species_00029_1A35C28",
+    "tbl_pokedex_species_00032_1A35C94",
+    "tbl_pokedex_species_00052_1A35F64"
+   ]
+  ],
+  "BF": [
+   "E",
+   1939,
+   [
+    "tbl_type_names_00013_A4EB2F",
+    "tbl_pokedex_species_00100_1A36624",
+    "tbl_pokedex_species_00111_1A367B0",
+    "tbl_pokedex_species_00123_1A36960"
+   ]
+  ],
+  "C0": [
+   "F",
+   1115,
+   [
+    "tbl_type_names_00001_A4EADB",
+    "tbl_type_names_00002_A4EAE2",
+    "tbl_type_names_00010_A4EB1A",
+    "tbl_type_names_00023_A4EB75"
+   ]
+  ],
+  "C1": [
+   "G",
+   1406,
+   [
+    "tbl_type_names_00004_A4EAF0",
+    "tbl_type_names_00007_A4EB05",
+    "tbl_pokedex_species_00090_1A364BC",
+    "tbl_pokedex_species_00091_1A364E0"
+   ]
+  ],
+  "C2": [
+   "H",
+   1676,
+   [
+    "tbl_pokedex_species_00075_1A362A0",
+    "tbl_pokedex_species_00076_1A362C4",
+    "tbl_pokedex_species_00078_1A3630C",
+    "tbl_pokedex_species_00094_1A3654C"
+   ]
+  ],
+  "C3": [
+   "I",
+   6420,
+   [
+    "tbl_type_names_00015_A4EB3D",
+    "tbl_pokedex_species_00046_1A35E8C",
+    "tbl_pokedex_species_00183_1A371D0",
+    "tbl_pokedex_species_00206_1A3750C"
+   ]
+  ],
+  "C4": [
+   "J",
+   293,
+   [
+    "tbl_pokedex_species_00070_1A361EC",
+    "tbl_pokedex_species_00132_1A36AA4",
+    "tbl_pokedex_species_00156_1A36E04",
+    "tbl_pokedex_species_00157_1A36E28"
+   ]
+  ],
+  "C5": [
+   "K",
+   406,
+   [
+    "tbl_pokedex_species_00103_1A36690",
+    "tbl_pokedex_species_00104_1A366B4",
+    "tbl_pokedex_species_00224_1A37794",
+    "tbl_pokedex_species_00236_1A37944"
+   ]
+  ],
+  "C6": [
+   "L",
+   1352,
+   [
+    "tbl_pokedex_species_00057_1A36018",
+    "tbl_pokedex_species_00084_1A363E4",
+    "tbl_pokedex_species_00102_1A3666C",
+    "tbl_pokedex_species_00106_1A366FC"
+   ]
+  ],
+  "C7": [
+   "M",
+   2018,
+   [
+    "tbl_day_names_00001_A4E558",
+    "tbl_pokedex_species_00023_1A35B50",
+    "tbl_pokedex_species_00044_1A35E44",
+    "tbl_pokedex_species_00047_1A35EB0"
+   ]
+  ],
+  "C8": [
+   "N",
+   1235,
+   [
+    "tbl_type_names_00000_A4EAD4",
+    "tbl_pokedex_species_00149_1A36D08",
+    "tbl_pokedex_species_00201_1A37458",
+    "tbl_pokedex_species_00229_1A37848"
+   ]
+  ],
+  "C9": [
+   "O",
+   1533,
+   [
+    "tbl_pokedex_species_00161_1A36EB8",
+    "tbl_pokedex_species_00162_1A36EDC",
+    "tbl_pokedex_species_00345_1A38898",
+    "tbl_pokedex_species_00450_1A3975C"
+   ]
+  ],
+  "CA": [
+   "P",
+   3368,
+   [
+    "tbl_type_names_00014_A4EB36",
+    "tbl_pokedex_species_00027_1A35BE0",
+    "tbl_pokedex_species_00027_1A35BE0",
+    "tbl_pokedex_species_00028_1A35C04"
+   ]
+  ],
+  "CB": [
+   "Q",
+   83,
+   [
+    "tbl_pokedex_species_00720_1A3BD54",
+    "tbl_pokedex_species_00721_1A3BD78",
+    "tbl_pokedex_species_00722_1A3BD9C",
+    "tbl_pokedex_descriptions_00032_44594A"
+   ]
+  ],
+  "CC": [
+   "R",
+   1681,
+   [
+    "tbl_pokedex_species_00017_1A35A78",
+    "tbl_pokedex_species_00018_1A35A9C",
+    "tbl_pokedex_species_00072_1A36234",
+    "tbl_pokedex_species_00073_1A36258"
+   ]
+  ],
+  "CD": [
+   "S",
+   2769,
+   [
+    "tbl_type_names_00008_A4EB0C",
+    "tbl_item_names_00278_8791C8",
+    "tbl_item_names_00278_8791C8",
+    "tbl_day_names_00000_A4E554"
+   ]
+  ],
+  "CE": [
+   "T",
+   4767,
+   [
+    "tbl_day_names_00002_A4E55C",
+    "tbl_day_names_00004_A4E564",
+    "tbl_pokedex_species_00014_1A35A0C",
+    "tbl_pokedex_species_00019_1A35AC0"
+   ]
+  ],
+  "CF": [
+   "U",
+   607,
+   [
+    "tbl_pokedex_species_00859_1A3D0E0",
+    "tbl_pokedex_species_00869_1A3D248",
+    "tbl_trainer_names_00202_240A5C",
+    "tbl_trainer_names_00390_2427BC"
+   ]
+  ],
+  "D0": [
+   "V",
+   479,
+   [
+    "tbl_pokedex_species_00112_1A367D4",
+    "tbl_pokedex_species_00135_1A36B10",
+    "tbl_pokedex_species_00154_1A36DBC",
+    "tbl_pokedex_species_00231_1A37890"
+   ]
+  ],
+  "D1": [
+   "W",
+   1995,
+   [
+    "tbl_day_names_00003_A4E560",
+    "tbl_pokedex_species_00041_1A35DD8",
+    "tbl_pokedex_species_00042_1A35DFC",
+    "tbl_pokedex_species_00081_1A36378"
+   ]
+  ],
+  "D2": [
+   "X",
+   39,
+   [
+    "tbl_trainer_names_00298_24195C",
+    "tbl_pokedex_descriptions_00435_165D342",
+    "tbl_pokedex_descriptions_00039_166949E",
+    "tbl_menu_list_labels_00012_417920"
+   ]
+  ],
+  "D3": [
+   "Y",
+   1408,
+   [
+    "tbl_pokedex_species_00254_1A37BCC",
+    "tbl_trainer_names_00299_241984",
+    "tbl_trainer_names_00346_2420DC",
+    "tbl_trainer_names_00400_24294C"
+   ]
+  ],
+  "D4": [
+   "Z",
+   389,
+   [
+    "tbl_pokedex_species_00552_1A3A5B4",
+    "tbl_trainer_names_00056_23F38C",
+    "tbl_trainer_names_00057_23F3B4",
+    "tbl_trainer_names_00058_23F3DC"
+   ]
+  ],
+  "D5": [
+   "a",
+   43073,
+   [
+    "tbl_type_names_00000_A4EAD4",
+    "tbl_type_names_00016_A4EB44",
+    "tbl_type_names_00023_A4EB75",
+    "tbl_item_names_00278_8791C8"
+   ]
+  ],
+  "D6": [
+   "b",
+   7723,
+   [
+    "tbl_pokedex_species_00022_1A35B2C",
+    "tbl_pokedex_species_00078_1A3630C",
+    "tbl_pokedex_species_00096_1A36594",
+    "tbl_pokedex_species_00132_1A36AA4"
+   ]
+  ],
+  "D7": [
+   "c",
+   12544,
+   [
+    "tbl_type_names_00013_A4EB2F",
+    "tbl_type_names_00014_A4EB36",
+    "tbl_type_names_00014_A4EB36",
+    "tbl_type_names_00015_A4EB3D"
+   ]
+  ],
+  "D8": [
+   "d",
+   17456,
+   [
+    "tbl_type_names_00004_A4EAF0",
+    "tbl_day_names_00003_A4E560",
+    "tbl_pokedex_species_00014_1A35A0C",
+    "tbl_pokedex_species_00019_1A35AC0"
+   ]
+  ],
+  "D9": [
+   "e",
+   67297,
+   [
+    "tbl_type_names_00008_A4EB0C",
+    "tbl_type_names_00008_A4EB0C",
+    "tbl_type_names_00010_A4EB1A",
+    "tbl_type_names_00013_A4EB2F"
+   ]
+  ],
+  "DA": [
+   "f",
+   11056,
+   [
+    "tbl_pokedex_species_00070_1A361EC",
+    "tbl_pokedex_species_00116_1A36864",
+    "tbl_pokedex_species_00117_1A36888",
+    "tbl_pokedex_species_00124_1A36984"
+   ]
+  ],
+  "DB": [
+   "g",
+   12279,
+   [
+    "tbl_type_names_00001_A4EADB",
+    "tbl_type_names_00002_A4EAE2",
+    "tbl_type_names_00016_A4EB44",
+    "tbl_pokedex_species_00054_1A35FAC"
+   ]
+  ],
+  "DC": [
+   "h",
+   27520,
+   [
+    "tbl_type_names_00001_A4EADB",
+    "tbl_type_names_00007_A4EB05",
+    "tbl_type_names_00014_A4EB36",
+    "tbl_day_names_00004_A4E564"
+   ]
+  ],
+  "DD": [
+   "i",
+   34121,
+   [
+    "tbl_type_names_00001_A4EADB",
+    "tbl_type_names_00002_A4EAE2",
+    "tbl_type_names_00010_A4EB1A",
+    "tbl_type_names_00023_A4EB75"
+   ]
+  ],
+  "DE": [
+   "j",
+   687,
+   [
+    "tbl_pokedex_species_00289_1A380B8",
+    "tbl_pokedex_species_00656_1A3B454",
+    "tbl_trainer_names_00087_23F864",
+    "tbl_trainer_names_00088_23F88C"
+   ]
+  ],
+  "DF": [
+   "k",
+   7684,
+   [
+    "tbl_pokedex_species_00020_1A35AE4",
+    "tbl_pokedex_species_00021_1A35B08",
+    "tbl_pokedex_species_00052_1A35F64",
+    "tbl_pokedex_species_00054_1A35FAC"
+   ]
+  ],
+  "E0": [
+   "l",
+   24304,
+   [
+    "tbl_type_names_00000_A4EAD4",
+    "tbl_type_names_00002_A4EAE2",
+    "tbl_type_names_00008_A4EB0C",
+    "tbl_type_names_00013_A4EB2F"
+   ]
+  ],
+  "E1": [
+   "m",
+   15204,
+   [
+    "tbl_type_names_00000_A4EAD4",
+    "tbl_pokedex_species_00044_1A35E44",
+    "tbl_pokedex_species_00078_1A3630C",
+    "tbl_pokedex_species_00122_1A3693C"
+   ]
+  ],
+  "E2": [
+   "n",
+   36237,
+   [
+    "tbl_type_names_00002_A4EAE2",
+    "tbl_type_names_00004_A4EAF0",
+    "tbl_type_names_00016_A4EB44",
+    "tbl_item_names_00278_8791C8"
+   ]
+  ],
+  "E3": [
+   "o",
+   50714,
+   [
+    "tbl_type_names_00000_A4EAD4",
+    "tbl_type_names_00004_A4EAF0",
+    "tbl_type_names_00007_A4EB05",
+    "tbl_type_names_00016_A4EB44"
+   ]
+  ],
+  "E4": [
+   "p",
+   9038,
+   [
+    "tbl_pokedex_species_00056_1A35FF4",
+    "tbl_pokedex_species_00056_1A35FF4",
+    "tbl_pokedex_species_00058_1A3603C",
+    "tbl_pokedex_species_00064_1A36114"
+   ]
+  ],
+  "E5": [
+   "q",
+   286,
+   [
+    "tbl_pokedex_species_00181_1A37188",
+    "tbl_pokedex_species_00182_1A371AC",
+    "tbl_pokedex_species_00353_1A389B8",
+    "tbl_pokedex_species_00405_1A39108"
+   ]
+  ],
+  "E6": [
+   "r",
+   32434,
+   [
+    "tbl_type_names_00000_A4EAD4",
+    "tbl_type_names_00004_A4EAF0",
+    "tbl_type_names_00010_A4EB1A",
+    "tbl_type_names_00013_A4EB2F"
+   ]
+  ],
+  "E7": [
+   "s",
+   32997,
+   [
+    "tbl_type_names_00007_A4EB05",
+    "tbl_type_names_00014_A4EB36",
+    "tbl_pokedex_species_00023_1A35B50",
+    "tbl_pokedex_species_00027_1A35BE0"
+   ]
+  ],
+  "E8": [
+   "t",
+   50172,
+   [
+    "tbl_type_names_00001_A4EADB",
+    "tbl_type_names_00007_A4EB05",
+    "tbl_type_names_00008_A4EB0C",
+    "tbl_type_names_00013_A4EB2F"
+   ]
+  ],
+  "E9": [
+   "u",
+   19633,
+   [
+    "tbl_type_names_00004_A4EAF0",
+    "tbl_day_names_00000_A4E554",
+    "tbl_day_names_00002_A4E55C",
+    "tbl_day_names_00004_A4E564"
+   ]
+  ],
+  "EA": [
+   "v",
+   5726,
+   [
+    "tbl_pokedex_species_00088_1A36474",
+    "tbl_pokedex_species_00088_1A36474",
+    "tbl_pokedex_species_00089_1A36498",
+    "tbl_pokedex_species_00089_1A36498"
+   ]
+  ],
+  "EB": [
+   "w",
+   11075,
+   [
+    "tbl_pokedex_species_00043_1A35E20",
+    "tbl_pokedex_species_00064_1A36114",
+    "tbl_pokedex_species_00065_1A36138",
+    "tbl_pokedex_species_00066_1A3615C"
+   ]
+  ],
+  "EC": [
+   "x",
+   985,
+   [
+    "tbl_pokedex_species_00035_1A35D00",
+    "tbl_pokedex_species_00451_1A39780",
+    "tbl_pokedex_species_00452_1A397A4",
+    "tbl_pokedex_species_00568_1A3A7F4"
+   ]
+  ],
+  "ED": [
+   "y",
+   15156,
+   [
+    "tbl_type_names_00002_A4EAE2",
+    "tbl_type_names_00014_A4EB36",
+    "tbl_type_names_00023_A4EB75",
+    "tbl_pokedex_species_00014_1A35A0C"
+   ]
+  ],
+  "EE": [
+   "z",
+   571,
+   [
+    "tbl_pokedex_species_00142_1A36C0C",
+    "tbl_pokedex_species_00255_1A37BF0",
+    "tbl_pokedex_species_00287_1A38070",
+    "tbl_pokedex_species_00368_1A38BD4"
+   ]
+  ],
+  "F0": [
+   ":",
+   701,
+   [
+    "tbl_menu_shop_00003_416749",
+    "scr_06F67D",
+    "scr_06F67D",
+    "scr_195638"
+   ]
+  ],
+  "F1": [
+   "Ä",
+   1,
+   [
+    "scr_11B4D77"
+   ]
+  ],
+  "F2": [
+   "Ö",
+   4,
+   [
+    "scr_1080302",
+    "scr_12ADB6E",
+    "scr_12F2709",
+    "scr_147755E"
+   ]
+  ],
+  "F3": [
+   "Ü",
+   4,
+   [
+    "scr_109F439",
+    "scr_1111A34",
+    "scr_113140C",
+    "scr_13E003E"
+   ]
+  ],
+  "F4": [
+   "ä",
+   6,
+   [
+    "scr_10990F5",
+    "scr_109F439",
+    "scr_112282F",
+    "scr_113171B"
+   ]
+  ],
+  "F5": [
+   "ö",
+   7,
+   [
+    "scr_1080302",
+    "scr_109F5D4",
+    "scr_1112111",
+    "scr_112481C"
+   ]
+  ],
+  "F6": [
+   "ü",
+   1,
+   [
+    "scr_109F5C1"
+   ]
+  ]
+ },
+ "kana_freq": {
+  "い": 15023,
+  "の": 10491,
+  "か": 9723,
+  "う": 9554,
+  "た": 9346,
+  "し": 7854,
+  "ん": 7788,
+  "る": 7497,
+  "な": 7399,
+  "て": 7012,
+  "と": 6552,
+  "を": 6092,
+  "に": 6033,
+  "こ": 5963,
+  "き": 5916,
+  "が": 5784,
+  "く": 5764,
+  "は": 5760,
+  "あ": 5234,
+  "だ": 4963,
+  "っ": 4860,
+  "ン": 4793,
+  "つ": 4692,
+  "も": 4607,
+  "ま": 4503,
+  "で": 4460,
+  "お": 4361,
+  "ら": 4276,
+  "れ": 4004,
+  "す": 3977,
+  "わ": 3510,
+  "り": 3348,
+  "さ": 2887,
+  "ち": 2821,
+  "え": 2753,
+  "よ": 2713,
+  "け": 2589,
+  "ど": 2572,
+  "み": 2562,
+  "せ": 2355,
+  "じ": 2294,
+  "ょ": 2131,
+  "ル": 2030,
+  "そ": 1944,
+  "や": 1871,
+  "モ": 1828,
+  "ト": 1814,
+  "ス": 1814,
+  "ポ": 1754,
+  "イ": 1739,
+  "ケ": 1729,
+  "ば": 1624,
+  "め": 1615,
+  "げ": 1562,
+  "ひ": 1555,
+  "タ": 1430,
+  "ろ": 1402,
+  "ッ": 1384,
+  "シ": 1330,
+  "ほ": 1330,
+  "ね": 1255,
+  "リ": 1190,
+  "ふ": 1169,
+  "ク": 1154,
+  "ざ": 1117,
+  "レ": 1115,
+  "ぶ": 1047,
+  "ジ": 1033,
+  "ラ": 1030,
+  "ず": 1029,
+  "マ": 1015,
+  "ア": 1004,
+  "ド": 994,
+  "ウ": 976,
+  "バ": 872,
+  "ダ": 840,
+  "ゅ": 812,
+  "む": 784,
+  "ナ": 749,
+  "プ": 749,
+  "ご": 740,
+  "ゃ": 738,
+  "フ": 733,
+  "ぐ": 714,
+  "ぜ": 701,
+  "メ": 689,
+  "ロ": 664,
+  "キ": 658,
+  "ボ": 651,
+  "へ": 649,
+  "ャ": 647,
+  "ブ": 641,
+  "ぎ": 636,
+  "ぼ": 596,
+  "ム": 594,
+  "ィ": 592,
+  "テ": 566,
+  "び": 551,
+  "ぞ": 521,
+  "ガ": 517,
+  "グ": 501,
+  "チ": 489,
+  "べ": 489,
+  "カ": 481,
+  "パ": 456,
+  "コ": 447,
+  "ハ": 421,
+  "ュ": 383,
+  "オ": 380,
+  "デ": 376,
+  "サ": 373,
+  "ゴ": 361,
+  "エ": 359,
+  "ミ": 350,
+  "ビ": 333,
+  "ゆ": 303,
+  "ぱ": 302,
+  "ピ": 285,
+  "ワ": 252,
+  "ノ": 247,
+  "ョ": 238,
+  "ズ": 231,
+  "ニ": 230,
+  "ェ": 224,
+  "ベ": 204,
+  "ネ": 184,
+  "セ": 180,
+  "ギ": 171,
+  "づ": 165,
+  "ツ": 151,
+  "ぬ": 150,
+  "ゲ": 134,
+  "ザ": 134,
+  "ァ": 129,
+  "ヤ": 127,
+  "ホ": 122,
+  "ヒ": 109,
+  "ゼ": 103,
+  "ソ": 94,
+  "ぴ": 92,
+  "ォ": 87,
+  "ゾ": 67,
+  "ぽ": 58,
+  "ヨ": 53,
+  "ヘ": 48,
+  "ペ": 44,
+  "ユ": 42,
+  "ぺ": 31,
+  "ぷ": 24,
+  "ヌ": 19,
+  "ぁ": 11,
+  "ゥ": 8,
+  "ぢ": 5,
+  "ぇ": 4,
+  "ヲ": 2,
+  "ヂ": 1,
+  "ぅ": 1
+ }
+}

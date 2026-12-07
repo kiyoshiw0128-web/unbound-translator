@@ -287,7 +287,7 @@ def build_inventory():
     relocations = {}
     for path in MAPS:
         relocations.update({r['id']: r for r in read(path)['relocations']})
-    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja')
+    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja-pages')
     verified, placements = {}, Counter()
     for key, r in current.items():
         dest = int(relocations[key]['new_offset'], 16) if key in relocations else offset(r)

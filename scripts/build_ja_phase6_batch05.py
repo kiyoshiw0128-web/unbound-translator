@@ -67,7 +67,7 @@ def validate(review, source, selected):
     ids = [row["id"] for row in review]
     if len(ids) != 408 or len(set(ids)) != 408 or ids != [row["id"] for row in source] or set(ids) != {row["id"] for row in selected}:
         raise ValueError("Batch 05 IDs/order/uniqueness differ")
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     problems = []
     for row, src in zip(review, source):
         issues = []
@@ -271,7 +271,7 @@ def stage_finalize():
         raise ValueError("Controlfix altered an existing Batch 04 entry")
     diag = {x["id"]: x for x in controlled[1549:]}
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     rows, safe = [], []
     for row in review:
         key, src, sel = row["id"], by_source[row["id"]], by_select[row["id"]]

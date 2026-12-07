@@ -75,7 +75,7 @@ def audit_incremental(batch03_rom, batch04_rom, selected, reviewed, previous_map
 def verify_fa_invariant(fa_audit, controlfixed, injection_map):
     fixed = {row["id"]: row for row in controlfixed["entries"]}
     relocated = {row["id"]: row for row in injection_map["relocations"]}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     rows = []
     for row in fa_audit["entries"]:
         if not row["apply"]:

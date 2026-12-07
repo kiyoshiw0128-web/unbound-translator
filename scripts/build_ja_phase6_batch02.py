@@ -51,7 +51,7 @@ def review_validation(review, batch, selection):
     if len(ids) != len(set(ids)) or ids != expected_ids or len(ids) != 408:
         raise ValueError("Batch 02 review ID/order/duplicate mismatch")
     selected = {row["id"]: row for row in selection["entries"]}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     rows = []
     for row, source in zip(review, batch["entries"]):
         issues = []
@@ -119,7 +119,7 @@ def owner_audit(selection, rom):
 
 
 def fit_audit(review, selection, owners, rom):
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     by_owner = {row["id"]: row for row in owners["entries"]}
     rows = []
     for row in review:
@@ -231,7 +231,7 @@ def reviewed_input(review, selection, prepared, baseline, validation, names, scr
     buffer_by_id = {row["id"]: row for row in buffers["entries"]}
     fit_by_id = {row["id"]: row for row in fit["entries"]}
     owner_by_id = {row["id"]: row for row in owners["entries"]}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     annotated, safe = [], []
     for row in review:
         entry_id = row["id"]

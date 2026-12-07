@@ -184,7 +184,7 @@ def control_audit(row, text, fixed, source_raw):
     targets = row['translated_segments']
     sources = segments(row)
     expected = [x['after_control'] for x in sources if x['after_control']]
-    raw = Charmap('ja').encode(fixed)
+    raw = Charmap('ja-pages').encode(fixed)
     boundaries = [x['after_control'] for x in parse_raw_segments(raw) if x['after_control']]
     token_ok = len(sources) == len(targets) and all(semantic_tokens(s['text']) == semantic_tokens(t) for s, t in zip(sources, targets))
     controls_ok = raw_controls(source_raw, ignore_pages=True) == raw_controls(raw, ignore_pages=True)
@@ -257,7 +257,7 @@ def width_audit(row, fixed, source_raw, profile):
     if row['fa_segmented'] and profile['profile_id'] == 'unproved_consumer':
         problems.append('fa_consumer_unproved')
     # Keep original cursor/scroll events exactly, not merely event counts.
-    target_trace = layout_trace(Charmap('ja').encode(fixed))
+    target_trace = layout_trace(Charmap('ja-pages').encode(fixed))
     original_trace = layout_trace(source_raw)
     event_shape = lambda trace: [(e['control'], e['line_before'], e['line_after_model'], e['page_before'], e['page_after']) for e in trace['events']]
     if event_shape(original_trace) != event_shape(target_trace):
@@ -359,7 +359,7 @@ def analyze():
     interiors = interior_pointer_hits(rom, chosen)
     injector = runpy.run_path(str(ROOT / '005_hybrid_injector.py'))
     fix = runpy.run_path(str(ROOT / '004_controlfix_translations.py'))
-    codec = Charmap('ja')
+    codec = Charmap('ja-pages')
     records, safe = [], []
     for index, (r, s) in enumerate(zip(review, batch)):
         key = r['id']
@@ -505,7 +505,7 @@ def ranges(values):
 def audit_binary(before, after, safe, mapping, old):
     assert len(before) == len(after) == 0x2000000 and digest(before) == BASE_SHA
     injector = runpy.run_path(str(ROOT / '005_hybrid_injector.py'))
-    codec = Charmap('ja')
+    codec = Charmap('ja-pages')
     moves = {x['id']: x for x in mapping['relocations']}
     allowed = {k: set() for k in ('in_place_text', 'relocated_text', 'pointer_writes')}
     for e in safe:

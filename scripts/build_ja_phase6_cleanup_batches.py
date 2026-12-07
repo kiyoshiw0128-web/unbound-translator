@@ -314,7 +314,7 @@ def build():
     glossary = load_glossary(GLOSSARY, expected_language="ja")
     rom = SOURCE_ROM.read_bytes()
     unresolved_terms = handoff["unresolved_terms"]
-    charmap = Charmap("ja")
+    charmap = Charmap("ja-pages")
     probe = {}
     for ch in "ヴ「」、：〜()%=+＋・&;":
         try:

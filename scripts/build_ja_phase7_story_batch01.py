@@ -214,7 +214,7 @@ def normal_widths(text, spacing=0):
     """
     result = normal_line_widths_with_placeholders(text, {})
     counts, count, japanese, i = [], 0, False, 0
-    raw = Charmap('ja').encode(text)
+    raw = Charmap('ja-pages').encode(text)
     while i < len(raw):
         b = raw[i]
         i += 1
@@ -342,7 +342,7 @@ def verify_prior_applied(rom):
     moves = {}
     for path in MAPS:
         moves.update({r['id']: r for r in read(path)['relocations']})
-    injector, codec = runpy.run_path(str(ROOT/'005_hybrid_injector.py')), Charmap('ja')
+    injector, codec = runpy.run_path(str(ROOT/'005_hybrid_injector.py')), Charmap('ja-pages')
     checks = []
     for r in rows:
         dest = int(moves[r['id']]['new_offset'], 16) if r['id'] in moves else int(r['address'], 16)
@@ -488,7 +488,7 @@ def controlfix_diagnostic(review, handoff):
             else:
                 assert strip_hma_quotes(item['original']) == strip_hma_quotes(r['original'])
                 expected = FIX['ensure_japanese_page'](r['reviewed_text_joined'])[0]
-                assert Charmap('ja').encode(item['translated']) == Charmap('ja').encode(expected), (
+                assert Charmap('ja-pages').encode(item['translated']) == Charmap('ja-pages').encode(expected), (
                     r['review_index'], 'Controlfix changed candidate bytes, not merely layout escape spelling')
         assert reports[0]['remaining_control_mismatches'] == reports[1]['remaining_control_mismatches'] == 0
         assert reports[0]['fa_placement_review_required'] == reports[1]['fa_placement_review_required'] == 21
@@ -551,9 +551,9 @@ def analyze():
         raw = source[a:a+size]
         source_control_counts.update(c['kind'] for c in raw_controls(raw, a))
         fixed = FIX['ensure_japanese_page'](r['reviewed_text_joined'])[0]
-        payload = Charmap('ja').encode(fixed)
+        payload = Charmap('ja-pages').encode(fixed)
         assert not HAN.search(fixed)
-        assert Charmap('ja').encode(decode_pcs(payload, max_length=len(payload)).text) == payload
+        assert Charmap('ja-pages').encode(decode_pcs(payload, max_length=len(payload)).text) == payload
         assert canonical_controls(raw) == canonical_controls(payload), i
         source_segments = parse_raw_segments(raw, rom_offset=a)
         target_segments = parse_raw_segments(payload)

@@ -57,7 +57,7 @@ def incremental_audit(before_path, after_path, safe, map_data, baseline_entries,
     if set(reloc) & set(old_reloc):
         raise ValueError("New relocation overlaps previous ID")
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     allowed = {"in_place_text": set(), "relocated_text": set(), "pointer_writes": set()}
     for entry in safe:
         entry_id = entry["id"]

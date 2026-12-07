@@ -65,7 +65,7 @@ def validate_context_review(handoff, review, prepared):
     statuses = Counter(row["status"] for row in review)
     if dict(statuses) != EXPECTED_CONTEXT:
         raise ValueError(f"Phase 5C status counts changed: {dict(statuses)}")
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     for row in review:
         entry_id = row["id"]
         source = handoff_by_id[entry_id]
@@ -108,7 +108,7 @@ def validate_difficulty_review(rows, context_by_id, prepared_by_id, baseline_by_
                 # overlap the 116-row review, whose original is authoritative.
                 if entry_id not in context_by_id:
                     raise ValueError(f"Difficulty source mismatch: {entry_id}")
-            validate_reviewed_text(entry_id, source["original"], row.get("reviewed_japanese"), Charmap("ja"))
+            validate_reviewed_text(entry_id, source["original"], row.get("reviewed_japanese"), Charmap("ja-pages"))
             if entry_id in context_by_id:
                 other = context_by_id[entry_id]
                 if other["status"] != "confirmed" or other["reviewed_japanese"] != row["reviewed_japanese"]:
@@ -120,7 +120,7 @@ def validate_difficulty_review(rows, context_by_id, prepared_by_id, baseline_by_
             if entry_id == EXISTING_WARNING:
                 source = prepared_by_id[entry_id]
                 reviewed = row["reviewed_japanese"]
-                validate_reviewed_text(entry_id, source["original"], reviewed, Charmap("ja"))
+                validate_reviewed_text(entry_id, source["original"], reviewed, Charmap("ja-pages"))
                 prior = baseline_by_id[entry_id]["translated"].replace("[japanese]", "").replace("[latin]", "")
                 prior = remove_layout_tokens(prior)[0]
                 if re.sub(r"\s+", "", prior) != re.sub(r"\s+", "", reviewed):

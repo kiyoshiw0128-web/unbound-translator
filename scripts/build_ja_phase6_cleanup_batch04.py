@@ -409,7 +409,7 @@ def waveform_smoothness(rom, offset):
 
 def summaries(records, rom):
     """Entry-level audits requested for Batch 04; computed from the fresh analysis, not copied from Claude."""
-    codec = Charmap('ja')
+    codec = Charmap('ja-pages')
     raid = []
     table = 0x1E613B0
     for i in RAID_INDICES:
@@ -489,7 +489,7 @@ def analyze():
     chosen = [selection[x['id']] for x in review]
     owners = {x['id']: x for x in owner_audit(chosen, source)['entries']}
     interiors = interior_pointer_hits(source, chosen)
-    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja')
+    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja-pages')
     assert codec.encode('[player][rival]')[:2] == bytes([0xFD, PLAYER_CODE]) and codec.encode('[rival]')[:2] == bytes([0xFD, RIVAL_CODE])
     glossary = load_glossary(ROOT / 'glossaries/ja.json', expected_language='ja')
     assert len(glossary.terms) == 292
@@ -702,7 +702,7 @@ def old_relocations():
 
 def audit_binary(before, after, safe, mapping, old):
     assert len(before) == len(after) == 0x2000000 and digest(before) == BASE_SHA
-    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja')
+    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja-pages')
     moves = {x['id']: x for x in mapping['relocations']}
     allowed = {k: set() for k in ('in_place_text', 'relocated_text', 'pointer_writes')}
     from lib.unbound_free_space import VETTED_FREE_SPACE_RANGES

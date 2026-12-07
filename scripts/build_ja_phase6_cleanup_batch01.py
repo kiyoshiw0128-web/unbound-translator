@@ -234,7 +234,7 @@ def notation_audit(row, text):
 
 
 def segment_check(row, text):
-    targets = parse_raw_segments(Charmap('ja').encode(text))
+    targets = parse_raw_segments(Charmap('ja-pages').encode(text))
     sources = source_segments(row)
     boundaries = [x['after_control'] for x in targets if x['after_control']]
     original_boundaries = source_boundaries(row)
@@ -285,7 +285,7 @@ def width_check(row, text):
             'physical_or_project_limit': limit, 'line_cap': cap, 'horizontal_trace': trace,
             'problems': problems, 'runtime_measured': False,
             'warnings': ['width_runtime_unverified'],
-            'legacy_54px_estimate': line_widths(Charmap('ja').encode(fixed)),
+            'legacy_54px_estimate': line_widths(Charmap('ja-pages').encode(fixed)),
             'dynamic_bound': 'none required' if not row['buffers'] else 'unproved; 54px is not a safe bound'}
 
 
@@ -344,7 +344,7 @@ def prepare():
     interiors = interior_pointer_hits(source_rom, selection)
     injector = runpy.run_path(str(ROOT / '005_hybrid_injector.py'))
     fix = runpy.run_path(str(ROOT / '004_controlfix_translations.py'))
-    codec = Charmap('ja')
+    codec = Charmap('ja-pages')
     records, safe = [], []
     assert not {x['id'] for x in base_rows} & {x['id'] for x in review}
     for row, handoff in zip(review, batch):
@@ -576,7 +576,7 @@ def build(safe):
 def audit_binary(before, after, safe, mapping, old_rows):
     assert len(before) == len(after) == 0x2000000
     injector = runpy.run_path(str(ROOT / '005_hybrid_injector.py'))
-    codec = Charmap('ja')
+    codec = Charmap('ja-pages')
     relocations = {x['id']: x for x in mapping['relocations']}
     allowed = {k: set() for k in ('in_place_text', 'relocated_text', 'pointer_writes')}
     for row in safe:

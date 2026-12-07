@@ -90,7 +90,7 @@ def audit(source, output, entries, injection_map, injector=None):
     if stats["free_bytes"] != stats["vetted_free_bytes"] or injection_map["used_reclaimed_text_bytes"]:
         raise ValueError("Non-vetted relocation storage used")
 
-    cmap = Charmap("ja")
+    cmap = Charmap("ja-pages")
     relocated = {item["id"]: item for item in injection_map["relocations"]}
     if len(relocated) != stats["relocated"]:
         raise ValueError("Relocation map duplicate/count mismatch")

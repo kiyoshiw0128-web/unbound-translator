@@ -35,7 +35,7 @@ def finalize_reviewed(reviewed, selection, controlfixed, injection_map):
     fixed_by_id = {row["id"]: row for row in controlfixed["entries"]}
     relocations = {row["id"]: row for row in injection_map["relocations"]}
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     rows = []
     for row in reviewed["entries"]:
         item = dict(row)

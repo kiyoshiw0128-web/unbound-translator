@@ -55,7 +55,7 @@ def build(prepared, baseline, handoff, context_review, difficulty_review,
     terms = {term.source: term for term in glossary.terms}
     applied = list(phase5c["entries"])
     applied_ids = {row["id"] for row in applied}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     fit_rows = []
     for row in ready:
         entry_id = row["id"]

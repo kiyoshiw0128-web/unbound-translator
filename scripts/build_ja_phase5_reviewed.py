@@ -64,7 +64,7 @@ def validate_review(selection, review, glossary_review):
     if set(selection_ids) != set(review_ids):
         raise ValueError("Review ID coverage differs from selection")
     selected_by_id = {row["id"]: row for row in selected}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     for row in review:
         source = selected_by_id[row["id"]]
         entry_id = row["id"]
@@ -136,7 +136,7 @@ def merge(prepared, selection, review, glossary_review):
 
 def classify_fits(controlfixed, audit, *, strict_counts=True):
     translated = {row["id"]: row for row in controlfixed["entries"]}
-    cmap = Charmap("ja")
+    cmap = Charmap("ja-pages")
     fit_rows = []
     fixed_rows = []
     unresolved_rows = []

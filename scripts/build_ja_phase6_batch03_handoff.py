@@ -39,7 +39,7 @@ def audit_rom(source_rom, output_rom, controlfixed, injection_map):
         raise ValueError("Source ROM size or MD5 differs")
     relocations = {row["id"]: row for row in injection_map["relocations"]}
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     allowed = {"in_place_text": set(), "relocated_text": set(), "pointer_writes": set()}
     entry_counts = Counter()
     owner_count = 0
@@ -211,7 +211,7 @@ def make_batch04_segmented(source, rom):
 
 def verify_fa_invariant(fa_audit, controlfixed):
     fixed = {row["id"]: row for row in controlfixed["entries"]}
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     rows = []
     for row in fa_audit["entries"]:
         if not row["apply"]:

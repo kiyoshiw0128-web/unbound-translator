@@ -58,7 +58,7 @@ def validate_review(review, batch, selection):
     ids = [row["id"] for row in review]
     if len(ids) != len(set(ids)) or set(ids) != set(by_id) or len(ids) != 407:
         raise ValueError("Claude review must contain each Batch 01 ID exactly once")
-    codec = Charmap(target_lang="ja")
+    codec = Charmap(target_lang="ja-pages")
     results = []
     for row in review:
         entry_id = row["id"]

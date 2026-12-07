@@ -118,10 +118,9 @@
   "tbl_menu_list_labels_00150_418049": "6F",
   "tbl_menu_list_labels_00151_41804C": "7F",
   "tbl_menu_list_labels_00152_41804F": "8F",
-  "tbl_menu_list_labels_00153_418052": "9F"
+  "tbl_menu_list_labels_00153_418052": "9F",
+  "tbl_menu_list_labels_00012_417920": "どくどく",
+  "tbl_menu_list_labels_00013_417926": "OK"
  },
- "skip": {
-  "tbl_menu_list_labels_00012_417920": "6-byte fixed slot: どくどく needs 9 bytes",
-  "tbl_menu_list_labels_00013_417926": "3-byte fixed slot; OK is already ASCII but the kana page switch makes it 7 bytes"
- }
+ "skip": {}
 }

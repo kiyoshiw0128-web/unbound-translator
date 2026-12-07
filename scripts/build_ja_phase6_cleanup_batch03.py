@@ -432,7 +432,7 @@ def analyze():
     chosen = [selection[x['id']] for x in review]
     owners = {x['id']: x for x in owner_audit(chosen, source)['entries']}
     interiors = interior_pointer_hits(source, chosen)
-    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja')
+    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja-pages')
     glossary = load_glossary(ROOT / 'glossaries/ja.json', expected_language='ja')
     assert len(glossary.terms) == 292
     records, safe = [], []
@@ -614,7 +614,7 @@ def build(safe):
 
 def audit_binary(before, after, safe, mapping, old):
     assert len(before) == len(after) == 0x2000000 and digest(before) == BASE_SHA
-    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja')
+    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja-pages')
     moves = {x['id']: x for x in mapping['relocations']}
     allowed = {k: set() for k in ('in_place_text', 'relocated_text', 'pointer_writes')}
     for e in safe:

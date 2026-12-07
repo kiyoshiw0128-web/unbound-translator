@@ -116,12 +116,12 @@
   "tbl_setting_names_00014_1F4DB35": "けいけんち",
   "tbl_setting_names_00015_1F4DB3F": "どうぐ せいげん",
   "tbl_setting_names_00008_1F4DBC4": "ずかんナビスキャン",
-  "tbl_setting_names_00009_1F4DBD0": "マイニングスキャン"
+  "tbl_setting_names_00009_1F4DBD0": "マイニングスキャン",
+  "tbl_menu_shop_00003_416749": "もち:[control-code-1] [buffer1-2]",
+  "tbl_menu_standalone_labels_00000_834ACC": "ポケモン",
+  "tbl_menu_trainer_card_00002_419CE7": "おかね"
  },
  "skip": {
-  "tbl_menu_shop_00003_416749": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_menu_standalone_labels_00000_834ACC": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_menu_trainer_card_00002_419CE7": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
   "tbl_menu_pc_00049_4186CD": "kept English: new-game code StringCopies this into each 9-byte PC box name and appends the box number (2 digits + FF); Japanese needs FC15..FC16 so only 2 kana would fit (ram_copy_capacity.json, .audit/unbound-ja-bridge-crash.tsv)"
  }
 }

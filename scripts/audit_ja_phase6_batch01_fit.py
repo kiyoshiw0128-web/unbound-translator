@@ -64,7 +64,7 @@ def build():
     relocations = {row["id"]: row for row in read(OUT / "ja_phase6_batch01_map.json")["relocations"]}
     rom = (ROOT / "rom/unbound.gba").read_bytes()
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     rows = []
     for review in reviewed:
         entry_id = review["id"]

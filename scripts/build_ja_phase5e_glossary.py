@@ -62,7 +62,7 @@ def validate_review(review, patch, extracted):
     by_id = {row["id"]: row for row in extracted["entries"]}
     if len(by_id) != len(extracted["entries"]):
         raise ValueError("Duplicate extraction ID")
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     migrations = []
     for row in patch_terms:
         source = row["source"]

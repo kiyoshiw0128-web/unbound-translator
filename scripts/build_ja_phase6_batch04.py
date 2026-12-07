@@ -89,7 +89,7 @@ def review_validation(review, source, selection):
         raise ValueError("Review IDs/order differ from segmented source")
     if set(ids) != {row["id"] for row in selection}:
         raise ValueError("Review IDs differ from Batch 04 selection")
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     details = []
     for row, original in zip(review, source):
         errors = []
@@ -269,7 +269,7 @@ def apply_names(row, name_rows, text, segments):
 
 def long_segment_audit(source, segments):
     """Every translated FA segment above 18 visible kana, measured in ROM glyph pixels."""
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     rows = []
     for index, text in enumerate(segments or []):
         if not text:
@@ -306,7 +306,7 @@ def fa_layout(row, source, owner, rom, segments):
         return result
     rebuilt = reconstruct_reviewed_segments(strip_hma_quotes(source["original"]),
                                             source["control_segments"], segments)
-    payload = Charmap("ja").encode("[japanese]" + rebuilt + "[latin]")
+    payload = Charmap("ja-pages").encode("[japanese]" + rebuilt + "[latin]")
     widths = line_widths(payload)
     target = [s["after_control"] for s in source["control_segments"] if s["after_control"]]
     result.update(japanese_line_pixels=widths, japanese_layout_trace=layout_trace(payload),
@@ -436,7 +436,7 @@ def stage_finalize():
     baseline_ids = {row["id"] for row in baseline}
     diag = {row["id"]: row for row in read(OUT / "ja_phase6_batch04_candidates_controlfix.json")["entries"]}
     injector = runpy.run_path(str(ROOT / "005_hybrid_injector.py"))
-    codec = Charmap("ja")
+    codec = Charmap("ja-pages")
     candidate_ids = {cand["source"] for cand in
                      read(ROOT / "tests/fixtures/ja_phase6_batch04_glossary_candidates.json")
                      if cand["type"] == "mission_title"}

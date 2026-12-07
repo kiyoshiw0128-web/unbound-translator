@@ -35,7 +35,7 @@ def main():
     assert inventory['metadata']['baseline_sha256_before_and_after'] == EXPECTED_SHA
     applied = [e for e in inventory['entries'] if e['status'] == 'APPLIED_JAPANESE']
     assert len(applied) == 2403, len(applied)
-    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja')
+    injector, codec = runpy.run_path(str(ROOT / '005_hybrid_injector.py')), Charmap('ja-pages')
     rom = bytearray(source)
     bad = []
     for e in applied:

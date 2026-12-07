@@ -180,11 +180,11 @@ def record(row, batch, source, baseline, selection):
     width = row['width_state']
     fixed = row['controlfixed_japanese']
     if fixed:
-        payload = Charmap('ja').encode(fixed)
+        payload = Charmap('ja-pages').encode(fixed)
         assert len(payload) == row['encoded_bytes'], key
         decoded_target = decode_pcs(payload).text
         encoded_check = {'bytes': len(payload), 'hex': payload.hex(' '), 'encode': 'PASS',
-                         'roundtrip': Charmap('ja').encode(decoded_target) == payload,
+                         'roundtrip': Charmap('ja-pages').encode(decoded_target) == payload,
                          'literal_text_identical': decoded_target == fixed,
                          'canonical_space_note': 'Japanese byte 00 decodes to U+3000; ASCII-space alias is byte-equivalent.',
                          'note': 'Full-string page-aware codec; never decode Japanese segments with a reset Latin state.'}

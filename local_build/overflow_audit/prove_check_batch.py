@@ -4,10 +4,10 @@
     .venv/bin/python local_build/overflow_audit/prove_check_batch.py
 
 Builds a one-batch pristine/filled pair in a temp dir for scr_1F0EF10 ('Francis') and scr_1F0EF18 ('Fresia'),
-shaped like a real short script row (work/gym3/batches/011.json scr_1EE79B4), fills them with the inventory's
-Japanese (フランシス, 10 bytes; フレシア, 9 bytes) and with short names that fit (フラン, 7 bytes; フレア, 7 bytes),
-and runs check_batch.py on both. Expected: two RAM-buffer ERRORs for the first, none for the second (the second
-still fails the glossary, which binds Francis->フランシス; that is why these names stay English).
+shaped like a real short script row (work/gym3/batches/011.json scr_1EE79B4), fills them with names of 8 kana
+(single-byte kana: 9 bytes with FF, over the 8-byte playerName buffer) and with the inventory's names that fit
+(フランシス, 6 bytes; フレシア, 5 bytes), and runs check_batch.py on both. Expected: two RAM-buffer ERRORs for the
+first, none for the second. (With the two-page encoding the inventory names were 10 and 9 bytes and overflowed.)
 """
 import copy
 import json
@@ -42,8 +42,8 @@ def run(tmp, name, answers):
 def main():
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
-        bad = run(tmp, "francis", {"scr_1F0EF10": "フランシス", "scr_1F0EF18": "フレシア"})
-        good = run(tmp, "short", {"scr_1F0EF10": "フラン", "scr_1F0EF18": "フレア"})
+        bad = run(tmp, "long", {"scr_1F0EF10": "フランシスコフランシ", "scr_1F0EF18": "フレシアフレシアフレ"})
+        good = run(tmp, "fits", {"scr_1F0EF10": "フランシス", "scr_1F0EF18": "フレシア"})
     ok = bad == 2 and good == 0
     print("PROOF", "OK" if ok else "FAILED")
     sys.exit(0 if ok else 1)

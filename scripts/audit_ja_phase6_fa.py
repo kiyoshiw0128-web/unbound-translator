@@ -124,7 +124,7 @@ def candidate_layout(candidate):
     if not candidate:
         return None
     try:
-        payload = Charmap("ja").encode("[japanese]" + candidate + "[latin]")
+        payload = Charmap("ja-pages").encode("[japanese]" + candidate + "[latin]")
         if isinstance(payload, tuple):
             payload = payload[0]
         return layout_trace(payload)
