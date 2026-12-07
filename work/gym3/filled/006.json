@@ -41,7 +41,6 @@
   "scr_1F62814": "ポケモンを みる めが するどいのね！",
   "scr_1F62847": "とくせい [color-green-1]するどいめ[color-red-2]の ポケモンは めいちゅうりつを さげられない。 あいての かいひりつの へんかも むしする。",
   "scr_1F628CD": "この ちいさな しまに やまおとこが どうやって きたと おもう？",
-  "scr_1F62908": "もちろん およいで きたのさ！",
   "scr_1F6291B": [
    "ほかの ちほうでは だんさを",
    "とびこえたり みずの うえを",
@@ -156,5 +155,7 @@
    "ポケモンを せんとうに だす！"
   ]
  },
- "skip": {}
+ "skip": {
+  "scr_1F62908": "kept English: its 4 recorded pointer sources are not pointers but script bytes 'xx 08 29 F6 09' (setflag 0x9F6); relocating it rewrote them and broke 4 event scripts (.audit/unbound-ja-bridge-crash.tsv)"
+ }
 }

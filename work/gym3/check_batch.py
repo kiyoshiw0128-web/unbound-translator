@@ -11,6 +11,8 @@ injector's encoder) and is judged on the controlfixed result:
   * kana only: every character must exist on the Japanese PCS page (no kanji, no 「」, no fullwidth Latin)
   * control tokens: same placeholders, same order, same count (FA entries: per source segment)
   * fits: fixed slots by encoded bytes; ability descriptions by the 46-byte cap; relocatable text is allowed to grow
+  * RAM copies: an entry listed in work/gym3/ram_copy_capacity.json is copied by game code into a fixed RAM buffer;
+    its encoded bytes (FF included) must not exceed the listed capacity (the Francis/Fresia prologue crash)
   * widths/lines: field dialogue <=208px, battle <=222px, <=screen, line count not above the English page for
     description categories and battle messages
   * glossary names/places/titles from glossaries/ja.json appear (generic 'term' words only warn)
@@ -94,6 +96,17 @@ def proper_noun_warnings(en, ja, pn_items):
     return out
 
 
+RAM_COPY_CAPACITY = json.loads((SHARED / "ram_copy_capacity.json").read_text(encoding="utf-8"))["entries"]
+
+
+def ram_copy_errors(entry_id, encoded_bytes):
+    c = RAM_COPY_CAPACITY.get(entry_id)
+    if c is None or encoded_bytes <= c["capacity"]:
+        return []
+    return [f"{encoded_bytes} bytes > {c['capacity']}-byte RAM buffer {c['dest']} ({c['copy']}); shorten it "
+            f"(work/gym3/ram_copy_capacity.json)"]
+
+
 IMMUTABLE = ("id", "category", "en", "placeholders", "en_raw", "fa_segments", "limits", "can_relocate")
 
 
@@ -149,6 +162,7 @@ def evaluate(pristine_doc, filled_doc, allow_incomplete=False, prep=None):
         fixed, _report = run_controlfix(entries)
         for i, base, ja in todo:
             errs, warns, info = postcheck(base, prep[i], ja, fixed.get(i))
+            errs += ram_copy_errors(i, info.get("bytes", 0))
             out[i]["errors"].extend(errs)
             out[i]["warnings"].extend(warns)
             out[i]["info"] = info

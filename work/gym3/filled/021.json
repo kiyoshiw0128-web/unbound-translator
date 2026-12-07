@@ -71,7 +71,6 @@
   "tbl_menu_pc_00046_418681": "また あおうね！",
   "tbl_menu_pc_00047_418690": "さいごの ポケモンは あずけられない！",
   "tbl_menu_pc_00048_4186B0": "これいじょう ポケモンは もてない。",
-  "tbl_menu_pc_00049_4186CD": "ボックス",
   "tbl_menu_pc_00050_4186D1": "よっつの ことばを くみあわせて",
   "tbl_menu_pc_00051_4186EF": "じこしょうかいを つくろう。",
   "tbl_menu_pc_00052_418706": "むっつの ことばで メッセージを つくろう。",
@@ -109,7 +108,7 @@
   "tbl_menu_trainer_card_00017_1F81ED3": "10がつ",
   "tbl_menu_trainer_card_00018_1F81ED9": "11がつ",
   "tbl_menu_trainer_card_00019_1F81EDF": "12がつ",
-  "tbl_setting_names_00008_1F4DADB": "じてんしゃと なみのりの おんがく",
+  "tbl_setting_names_00008_1F4DADB": "じてんしゃ なみのり おんがく",
   "tbl_setting_names_00009_1F4DAEB": "フィールドの きょく",
   "tbl_setting_names_00010_1F4DAFB": "やせいの きょく",
   "tbl_setting_names_00011_1F4DB06": "トレーナーの きょく",
@@ -122,6 +121,7 @@
  "skip": {
   "tbl_menu_shop_00003_416749": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
   "tbl_menu_standalone_labels_00000_834ACC": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
-  "tbl_menu_trainer_card_00002_419CE7": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)"
+  "tbl_menu_trainer_card_00002_419CE7": "fixed slot too small for valid Japanese (ja needs +4/+5 bytes overhead)",
+  "tbl_menu_pc_00049_4186CD": "kept English: new-game code StringCopies this into each 9-byte PC box name and appends the box number (2 digits + FF); Japanese needs FC15..FC16 so only 2 kana would fit (ram_copy_capacity.json, .audit/unbound-ja-bridge-crash.tsv)"
  }
 }

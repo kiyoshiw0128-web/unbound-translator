@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Put English bytes back where an applied inventory translation breaks the game. Run on a built Japanese ROM.
+
+    .venv/bin/python local_build/post_build_reverts.py IN.gba OUT.gba
+
+The 2,403 inventory entries are rebuilt byte-exact (work/gym3/build.py asserts the batch04 MD5), so fixes to them
+happen here, after the build. Evidence for each item: .audit/unbound-ja-bridge-crash.tsv.
+
+ENTRY_REVERTS: the whole entry goes back to English (every pointer word to the English string, payload to FF).
+  Francis / Fresia: new-game code 0x1EC7A0C StringCopies them into the 8-byte gSaveBlock2.playerName; the Japanese
+  (10 / 9 bytes) overwrites playerGender and the prologue bridge scene freezes.
+WORD_RESTORES: single pointer words go back to the source ROM bytes; the Japanese payload stays for the other words.
+  In-game trade records (table 0x1FB7074, 40-byte records, OT name pointer at +4): SetMonData(MON_DATA_OT_NAME)
+  keeps 7 bytes, so a Japanese name over 8 bytes loses its closing FC 16 / FF (Tessy keeps a dangling FC, which
+  makes the text reader and StringExpandPlaceholders run past the end), and the traded-Pokémon check (StringCompare at
+  0x09ED80AC) never matches. The trade records keep the English OT name; dialogue keeps the Japanese.
+  0xB21C48: not a pointer but PCM sample bytes (wave 0x08B2148C) that equal the address of 'B2F'.
+Refuses to touch a word that is neither the source bytes nor a pointer to the entry's inventory payload.
+"""
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE_MD5 = '9cad8e771940e7f7094d13911552cef0'
+ENTRY_REVERTS = ('scr_1F0EF10', 'scr_1F0EF18')  # "Francis", "Fresia"
+TRADE_OT = {'scr_1F15C64': (0x1FB72D0, 0x1FB72F8, 0x1FB7320),   # Mirskle 10 B
+            'scr_1F17ADA': (0x1FB74B0, 0x1FB74D8, 0x1FB7500),   # Galavan 10 B
+            'scr_1F18108': (0x1FB7528, 0x1FB7550, 0x1FB7578),   # Big Mo 10 B
+            'scr_1F187A9': (0x1FB75A0, 0x1FB75C8, 0x1FB75F0)}   # Tessy 9 B
+WORD_RESTORES = {**{p: i for i, ps in TRADE_OT.items() for p in ps}, 0xB21C48: 'scr_1F6F602'}  # 'B2F' false pointer
+
+
+def main(src_path, dst_path):
+    source = (ROOT / 'rom/unbound.gba').read_bytes()
+    assert hashlib.md5(source).hexdigest() == SOURCE_MD5, 'rom/unbound.gba is not the expected source ROM'
+    inventory = json.loads((ROOT / 'out/phase7/ja_full_localization_inventory.json').read_text(encoding='utf-8'))
+    wanted = set(ENTRY_REVERTS) | set(WORD_RESTORES.values())
+    entries = {e['id']: e for e in inventory['entries'] if e['id'] in wanted}
+    rom = bytearray(Path(src_path).read_bytes())
+    changed = []
+
+    def payload(eid):
+        v = entries[eid]['applied_rom_verification']
+        assert v['placement'] == 'RELOCATED', eid
+        return int(entries[eid]['source']['address'], 16), int(v['destination_offset'], 16), v['payload_bytes'], v['payload_sha256']
+
+    def restore_word(eid, p):
+        english, dest, size, sha = payload(eid)
+        word = int.from_bytes(rom[p:p + 4], 'little')
+        if rom[p:p + 4] == source[p:p + 4]:
+            return False
+        assert word == dest + 0x08000000, (eid, hex(p), hex(word))
+        assert hashlib.sha256(rom[dest:dest + size]).hexdigest() == sha, (eid, 'unexpected payload')
+        rom[p:p + 4] = source[p:p + 4]
+        return True
+
+    for eid in ENTRY_REVERTS:
+        english, dest, size, sha = payload(eid)
+        hits = [p for p in map(lambda s: int(s, 16), entries[eid]['pointer_ownership']['recorded_sources']) if restore_word(eid, p)]
+        if hits:
+            rom[dest:dest + size] = source[dest:dest + size]
+            changed.append((eid, 'entry', [hex(p) for p in hits], hex(dest), size))
+    for p, eid in WORD_RESTORES.items():
+        assert hex(p).upper().replace('0X', '0x') in entries[eid]['pointer_ownership']['recorded_sources'], (eid, hex(p))
+        if restore_word(eid, p):
+            changed.append((eid, 'word', hex(p)))
+    Path(dst_path).write_bytes(rom)
+    print('reverted:', changed or 'nothing (already English)')
+    print('MD5', hashlib.md5(rom).hexdigest())
+
+
+if __name__ == '__main__':
+    if len(sys.argv) != 3:
+        sys.exit(__doc__.splitlines()[2])
+    main(sys.argv[1], sys.argv[2])
