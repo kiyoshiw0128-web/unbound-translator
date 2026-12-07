@@ -139,6 +139,10 @@ if BF:
                 s['maps'].setdefault(scan[k]['name'], set()).add(k)
 tierC = [i for i, s in story.items() if s.get('tier') == 'C']
 
+# Entries no map script references but the round wants anyway (routes.json "extra_ids": {id: {segment, label, why}}), e.g. the Hall of Fame screen strings
+for i, x in routes.get('extra_ids', {}).items():
+    story.setdefault(i, {'segment': x['segment'], 'maps': {x['label']: set()}, 'roles': {'EXTRA_ID'}, 'trainers': set()})
+
 # trainer ids found in story scripts -> trainer_names table rows (table_index == trainer id)
 trainer_ids = set()
 for s in story.values():

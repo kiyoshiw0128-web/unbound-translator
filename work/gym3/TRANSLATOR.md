@@ -62,12 +62,13 @@ The game's Japanese font page has only these glyphs. Anything else is an error.
 
 * **Normal entries**: write flowing text with spaces. Controlfix wraps at **16 kana per line**, only at spaces, and builds
   pages of 3 lines (2 lines + scroll + 1). A "word" (between spaces) longer than ~14 kana cannot be broken.
-* `limits.hard_max_bytes` (present only for **fixed slots**): the encoded text must fit. One byte per kana/space/ASCII char,
-  +4 bytes for the page switches, +1 terminator, and every protected token costs 1-3 bytes. So 13 bytes ≈ 8 kana.
+* `limits.hard_max_bytes` (present only for **fixed slots**): the encoded text must fit. Every kana, space and ASCII char is 1 byte
+  (no page-switch bytes), +1 terminator, and every protected token costs 1-3 bytes. So a 7-byte slot holds 6 kana, 13 bytes hold 12.
+  Only ぢ ぇ ヲ ぅ ヂ ぃ ぉ ヅ cost 3 bytes each (FC15 x FC16 fallback): avoid them in tight slots.
   Without `hard_max_bytes` the text may be longer than the English; it is moved to free space (do not pad, do not go
   beyond ~2x the English length without reason).
-* `limits.max_line_px` is checked on the wrapped result: field dialogue 208 px, battle 222 px. A kana is 10 px, a space
-  10 px, a runtime-name token 54 px.
+* `limits.max_line_px` is checked on the wrapped result: field dialogue 208 px, battle 222 px. A kana is 9-10 px (the
+  checker uses the patched font widths), a space 6 px, a runtime-name token 54 px.
 * `limits.max_lines`: description boxes and battle messages may not use more lines (16 kana each) than the English had
   (battle: at least 2). Shorten rather than overflow. Item/move/ability descriptions end with `。`.
   Ability descriptions must stay within 46 bytes.

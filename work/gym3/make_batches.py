@@ -42,7 +42,7 @@ def limits_for(r, e):
                     strip_hma_quotes(e["original"]).replace("\\l", "\n").replace("\\p", "\n\n").split("\n\n")), default=1)
     lim = {"slot_bytes": e["byte_length"]}
     if not r["can_relocate"]:
-        lim["hard_max_bytes"] = e["byte_length"]  # incl. FF terminator + 4 bytes of [japanese]/[latin]; tokens cost bytes too
+        lim["hard_max_bytes"] = e["byte_length"]  # incl. FF terminator; 1 byte per kana; tokens cost bytes too
     if cat == "battle_messages":
         lim.update(renderer="battle window", max_line_px=BATTLE_LINE_PX, max_lines=max(en_lines, 2))
     elif cat in DIALOGUE_CATEGORIES:

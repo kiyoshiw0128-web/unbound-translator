@@ -1,0 +1,175 @@
+{
+ "batch": "bad",
+ "entries": [
+  {
+   "id": "scr_1EECAD0",
+   "category": "scripts",
+   "group": "story",
+   "subgroup": "scripts",
+   "segment": "seg7",
+   "maps": [
+    "Cootes Bog"
+   ],
+   "ref_tier": "A",
+   "en": "[color-black-1]The DexNav has been upgraded to show possible held items!",
+   "placeholders": [
+    {
+     "placeholder": "[color-black-1]",
+     "token": "[black]"
+    }
+   ],
+   "en_raw": "[black]The DexNav has been upgraded to\nshow possible held items!",
+   "limits": {
+    "slot_bytes": 61,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [
+    {
+     "en": "DexNav",
+     "ja": "ずかんナビ"
+    }
+   ],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_1EECA40",
+      "en": "Your DexNav shows that you’ve caught all of the Pokémon that live in the swamp! Perfect! …"
+     },
+     {
+      "id": "scr_1EECAAC",
+      "en": "And let me modify your DexNav, too!"
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_1EECB0D",
+      "en": "Your DexNav shows that there are still some Pokémon here you haven’t caught, yet. Keep on…"
+     },
+     {
+      "id": "scr_1EECB70",
+      "en": "Finding all of the Pokémon that can be found in the swamp is amazing!"
+     }
+    ]
+   },
+   "en_px": 182,
+   "ja": "",
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "scr_1EECBB6",
+   "category": "scripts",
+   "group": "story",
+   "subgroup": "scripts",
+   "segment": "seg7",
+   "maps": [
+    "Cootes Bog"
+   ],
+   "ref_tier": "A",
+   "en": "There are two paths to proceed through the swamp: the bog path and the bridge path.",
+   "placeholders": [],
+   "en_raw": "There are two paths to proceed\nthrough the swamp: the bog path\\land the bridge path.",
+   "limits": {
+    "slot_bytes": 84,
+    "renderer": "field dialogue",
+    "max_line_px": 208
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "scr_1EECB0D",
+      "en": "Your DexNav shows that there are still some Pokémon here you haven’t caught, yet. Keep on…"
+     },
+     {
+      "id": "scr_1EECB70",
+      "en": "Finding all of the Pokémon that can be found in the swamp is amazing!"
+     }
+    ],
+    "next": [
+     {
+      "id": "scr_1EECC0A",
+      "en": "The bog path is quicker, but it also has more wild Pokémon."
+     },
+     {
+      "id": "scr_1EECC46",
+      "en": "This is the path through the bog. You can take it to get to Crystal Peak. If you want to …"
+     }
+    ]
+   },
+   "speaker_hint": "trainer battle text; trainer(s): Betty",
+   "en_px": 179,
+   "fa_segments": [
+    {
+     "text": "There are two paths to proceed",
+     "after": "FE"
+    },
+    {
+     "text": "through the swamp: the bog path",
+     "after": "FA"
+    },
+    {
+     "text": "and the bridge path.",
+     "after": null
+    }
+   ],
+   "ja_segments": [
+    "",
+    "",
+    ""
+   ],
+   "skip": "",
+   "can_relocate": true
+  },
+  {
+   "id": "tbl_trainer_names_00102_23FABC",
+   "category": "trainer_names",
+   "group": "ui",
+   "subgroup": "trainer_names",
+   "segment": "seg8",
+   "maps": [],
+   "ref_tier": null,
+   "en": "Rick",
+   "placeholders": [],
+   "en_raw": "Rick",
+   "limits": {
+    "slot_bytes": 12,
+    "hard_max_bytes": 12,
+    "renderer": "menu/label (soft px limit)"
+   },
+   "glossary": [],
+   "context": {
+    "prev": [
+     {
+      "id": "tbl_trainer_names_00100_23FA6C",
+      "en": "Dave",
+      "ja_applied": "デイブ"
+     },
+     {
+      "id": "tbl_trainer_names_00101_23FA94",
+      "en": "Benward",
+      "ja_applied": "ベンワード"
+     }
+    ],
+    "next": [
+     {
+      "id": "tbl_trainer_names_00103_23FAE4",
+      "en": "Doug",
+      "ja_applied": "ダグ"
+     },
+     {
+      "id": "tbl_trainer_names_00104_23FB0C",
+      "en": "Sammy",
+      "ja_applied": "サミー"
+     }
+    ]
+   },
+   "en_px": 21,
+   "ja": "",
+   "skip": "",
+   "can_relocate": false,
+   "reloc_note": "fixed slot"
+  }
+ ]
+}

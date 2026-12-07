@@ -1,0 +1,31 @@
+{
+  "note": "Round 3 (badges 7-8, Victory Road / League / Hall of Fame). Region-name based map selection, same method as work/gym3/routes.json and work/gym6/routes.json. Gym order evidence (ROM text): badge 7 = Swamp Badge from Tessy, Polder Town (scr_1F187AF, scr_1F18A19, scr_1F18A6C; boards scr_1F1EF6D/1F1EFA8 'Polder Pokemon Gym Leader: Tessy'; sign scr_1F722A6); badge 8 = Time Badge from Benjamin, Redwood Village (scr_1F190BE 'conquer all eight Gyms', scr_1F1919E; boards scr_1F1EFE7..1F1F061; sign scr_1F72465). Redwood is last: scr_1F0C46E ('hurry on over to Redwood Village! The sooner you beat the Gym there, the sooner you can challenge the Pokemon League'), scr_1F5906A ('Benjamin's is always meant to be challenged last'), scr_1F1EAC7 ('all that's left for you to do is to challenge the Pokemon League'). League path: scr_1F0C52E ('head east from Gurun Town along Route 18'), scr_1F724B4 / 1F724EA (Route 18 'Victory Ascent': Gurun Town <-> Pokemon League), scr_1F7252D (Victory Road: the final challenge before the League), scr_1F158DA (east of Gurun Town is the entrance to Victory Road, the Elite Four, the vacant Champion seat), scr_1F4F621 (Elite Four: Moleman, Elias, Arabella, Penny), scr_1F4BADE (Hall of Fame room, in the League). Route evidence for 7/8: Route 17 'Eastern Bluffs' scr_1F71F92 (Route 16 <-> Seaport City), Seaport City scr_1F720A0, Seaport pier scr_1F721BA 'Now departing for East Borrius', scr_1F69E6C S.S. Ticket to Polder Town, Polder Town scr_1F72248 / pier scr_1F72275, Cootes Bog scr_1F72310 (Magnolia Town, Polder Town, Crystal Peak), Magnolia Town scr_1F723A5 / Magnolia Fields scr_1F723F8 (Magnolia Town <-> Redwood Village), Redwood Village scr_1F7242A, Redwood Forest scr_1F7257A / 1F72595 (Cube Corp. <-> Redwood Village), Safari Zone scr_1F722EC, Tessy quest scr_1FAADCC (goons in Cootes Bog), Crystal Peak scr_1F47C61 / 1F47D2C / 1F483D7 (climb to stop Aklove). Judgement calls: Crystal Peak, Cube Corp., Rift Cave, Cube Space and Distortion World (the Aklove / Cube plot) have no badge-gated line, so they sit in seg8 because scr_1F1EAC7 says only the League is left after Benjamin and scr_1F23E0D / scr_8CBB58 ('no more errands... take on the League') follow the plot; map graph: Redwood Forest <-> Cube Corp. <-> Crystal Peak <-> Cootes Bog, Rift Cave <-> Victory Road.",
+  "start_maps": {},
+  "partial_hosts": {},
+  "ui_scope": false,
+  "tierB_window": 64,
+  "exclude_sets": ["gym3", "gym6"],
+  "extra_ids": {
+    "scr_416008": {"segment": "seg9", "label": "Hall of Fame screen (code strings)", "why": "'Welcome to the Hall of Fame!' pointer text, no map script"},
+    "scr_416090": {"segment": "seg9", "label": "Hall of Fame screen (code strings)", "why": "'The Hall of Fame data is corrupted.'"},
+    "scr_4160B4": {"segment": "seg9", "label": "Hall of Fame screen (code strings)", "why": "'Hall of Fame No. [buffer1]'"},
+    "scr_4160C8": {"segment": "seg9", "label": "Hall of Fame screen (code strings)", "why": "'League Champion! CONGRATULATIONS!'"}
+  },
+  "excluded_maps": {},
+  "segments": {
+    "seg7": {"label": "badge 6 -> badge 7 (Polder Town, Tessy, Swamp Badge)",
+             "regions": ["Route 17", "Seaport City", "S.S. Marine", "Cootes Bog", "Magnolia Town", "Polder Town", "Safari Zone"]},
+    "seg8": {"label": "badge 7 -> badge 8 (Redwood Village, Benjamin, Time Badge) incl. the Aklove / Cube plot",
+             "regions": ["Magnolia Fields", "Redwood Village", "Redwood Forest", "Cube Corp.", "Crystal Peak", "Rift Cave", "Cube Space", "Distortion World"]},
+    "seg9": {"label": "badge 8 -> Hall of Fame (Route 18, Victory Road, Pokemon League, Elite Four, Champion)",
+             "regions": ["Route 18", "Victory Road", "Pokémon League"]}
+  },
+  "left_out_on_purpose": {
+    "Hidden Grotto / Underwater": "raid-den side maps, same as gym3 and gym6",
+    "Battleground (Leaders Gauntlet)": "addressed to 'Champ' (scr_1EDFB75), post-game",
+    "Battle Frontier / Battle Tower / Battle Circus / Battle Mine": "post-game facilities",
+    "Tomb of Borrius / Old Map / Island Cave / NAVEL ROCK / SIX ISLAND / Lost Tunnel": "side or post-game areas (Great Desert tomb, Kanto-style bonus maps)",
+    "ROUTE 10 (group 21)": "Wireless Club rooms, vanilla strings already seen elsewhere"
+  },
+  "shared_interior_group0": "maps in group 0 (Pokemon Center / Mart / generic interiors) are included when an included map warps into them; entries already translated in gym3 or gym6 are skipped"
+}
