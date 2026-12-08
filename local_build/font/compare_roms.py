@@ -6,7 +6,8 @@
 For each of the 25,044 extracted strings (work/gym3/prepared.json) and for every pointer word that owns it (an entry
 without pointer words is read in place), the string is read from both ROMs and judged:
   japanese  OLD holds an FC15 page switch (every two-page Japanese string does): NEW must decode to the same text (local_build/font/textcheck.py)
-  english   OLD is plain Latin text: NEW must be that string with the reclaimed accents swapped for look-alikes
+  english   OLD is plain Latin text: NEW must be byte-identical (extracted 'strings' include movement, script code and
+            pointer words, so no post-build step may rewrite an untouched one)
   new       OLD is the English string and NEW differs (a string that the shorter encoding now lets the build apply)
   bad       anything else
 Then every differing byte of the two ROMs has to lie inside a string slot, a string that either ROM holds for an entry,
@@ -102,7 +103,7 @@ def compare(old: bytes, new: bytes, entries: list[dict], source: bytes) -> dict:
                     o, n = textcheck.decoded_old(s_old), textcheck.decoded_new(s_new)
                     if o.endswith(DEX_SUFFIX) and n == o[:-len(DEX_SUFFIX)]:
                         kind = "japanese"
-            elif s_new == textcheck.lookalike_of(s_old):
+            elif s_new == s_old:
                 kind = "english"
             elif s_old == english:
                 kind = "new"
@@ -139,7 +140,7 @@ def main() -> None:
     if args.report:
         Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     counts = report["counts"]
-    print(f"{Path(args.new).name} vs {Path(args.old).name}: strings japanese-equal {counts['japanese']}, english+look-alike {counts['english']}, "
+    print(f"{Path(args.new).name} vs {Path(args.old).name}: strings japanese-equal {counts['japanese']}, english {counts['english']}, "
           f"newly japanese {counts['new']}, bad {counts['bad']}; {report['changed_ranges']} changed ranges "
           f"({report['changed_bytes']} bytes), unexplained {report['stray']}")
     for row in report["bad"][:10]:

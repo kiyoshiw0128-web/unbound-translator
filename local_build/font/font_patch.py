@@ -3,30 +3,29 @@
 
     .venv/bin/python local_build/font/font_patch.py IN.gba OUT.gba
 
-Run it last on a built ROM (after local_build/post_build_reverts.py). It does three things, all from
+Run it last on a built ROM (after local_build/post_build_reverts.py). It does two things, all from
 lib/ja_kana_page.json (the frozen slot table; origin and reasoning: work/font/DESIGN.md):
 
 1. FONTS: for every kana slot, copy the Japanese glyph tiles into the Latin sheet of each font (raw 2bpp tiles, the
    two sheets share one format) and write that glyph's width into the Latin width table.
-2. LOOKALIKES: English strings that stay English and still use a reclaimed accent glyph (À ö ‘ ...) get the plain
-   letter instead, in place. Only strings the build left untouched (bytes equal to rom/unbound.gba) are rewritten.
-3. KEYBOARD: the naming-screen symbol page printed ‘ (0xB3, now ぽ); that key becomes ’ (both places that hold it).
+2. KEYBOARD: the naming-screen symbol page printed ‘ (0xB3, now ぽ); that key becomes ’ (both places that hold it).
 
 The Japanese strings need no change: Charmap("ja") already encodes them as slot bytes.
+It writes no byte of any extracted string: many prepared.json entries are not text (movement scripts, script code,
+pointer words, music), and an earlier accent look-alike rewrite of untouched entries turned the movement 'face left'
+at 0x750C28 (02 FE) into 0xBB FE, which froze the Bellin Town Sandslash event (.audit/unbound-ja-freeze2.tsv).
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
-import json
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
-from lib.ja_kana_page import JP_TO_SLOT, LOOKALIKE, SLOT_TO_JP  # noqa: E402
-from lib.pcs_text import fc_arg_count  # noqa: E402
+from lib.ja_kana_page import JP_TO_SLOT, SLOT_TO_JP  # noqa: E402
 
 SOURCE_MD5 = "9cad8e771940e7f7094d13911552cef0"
 
@@ -81,40 +80,17 @@ def patch_fonts(rom: bytearray) -> int:
     return len(SLOT_TO_JP)
 
 
-def rewrite_lookalikes(rom: bytearray, source: bytes, entries: list[dict]) -> int:
-    """Replace reclaimed accent bytes in English strings the build left alone. Returns bytes rewritten."""
-    rewritten = 0
-    for entry in entries:
-        start, length = int(entry["address"], 16), entry["byte_length"]
-        if rom[start:start + length] != source[start:start + length]:
-            continue
-        i, end = start, start + length
-        while i < end and rom[i] != 0xFF:
-            byte = rom[i]
-            if byte == 0xFC:
-                i += 2 + fc_arg_count(rom[i + 1])
-                continue
-            if byte in (0xFD, 0xF7, 0xF8, 0xF9):
-                i += 2
-                continue
-            if byte in LOOKALIKE:
-                rom[i] = LOOKALIKE[byte]
-                rewritten += 1
-            i += 1
-    return rewritten
-
-
 def patch_keyboard(rom: bytearray) -> None:
     for at in KEYBOARD_SYMBOL_KEYS:
         assert rom[at] in (OPEN_SINGLE_QUOTE, CLOSE_SINGLE_QUOTE), hex(at)
         rom[at] = CLOSE_SINGLE_QUOTE
 
 
-def apply(rom: bytearray, source: bytes, entries: list[dict]) -> dict:
+def apply(rom: bytearray, source: bytes) -> dict:
     assert hashlib.md5(source).hexdigest() == SOURCE_MD5, "rom/unbound.gba is not the expected source ROM"
     assert len(rom) == len(source)
     assert set(JP_TO_SLOT.values()) == set(SLOT_TO_JP), "slot table is inconsistent"
-    report = {"slots": patch_fonts(rom), "lookalike_bytes": rewrite_lookalikes(rom, source, entries)}
+    report = {"slots": patch_fonts(rom)}
     patch_keyboard(rom)
     return report
 
@@ -125,8 +101,7 @@ def main() -> None:
     parser.add_argument("dst")
     args = parser.parse_args()
     rom = bytearray(Path(args.src).read_bytes())
-    entries = json.loads((ROOT / "work/gym3/prepared.json").read_text(encoding="utf-8"))["entries"]
-    report = apply(rom, (ROOT / "rom/unbound.gba").read_bytes(), entries)
+    report = apply(rom, (ROOT / "rom/unbound.gba").read_bytes())
     Path(args.dst).write_bytes(rom)
     print("font patch:", report)
     print("MD5", hashlib.md5(rom).hexdigest())

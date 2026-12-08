@@ -4,9 +4,11 @@
 #   SETS=gym3,gym6,gym8 work/font/build.sh   adds work/gym8/filled/ (a round with no answers adds nothing: same bytes as the default build)
 #   OUT=... overrides the output path, BRIDGE_DIR=... the bridge check scratch dir (default /tmp/bridge_font), GYM=... the scratch round
 #   -> local_build/post_build_reverts.py   (English back only where a string would overflow its RAM buffer)
-#   -> local_build/font/font_patch.py      (kana glyphs + widths in 5 fonts, accent look-alikes, keyboard key)
+#   -> local_build/font/font_patch.py      (kana glyphs + widths in 5 fonts, keyboard key)
 #   -> local_build/font/dexnav_patch.py    (kana tiles + lookup for the DexNav HUD sprite font)
 #   -> local_build/font/compare_roms.py    (every string decodes to the same text as out/unbound-ja-gym6.gba)
+#   -> local_build/font/check_post_build.py (the three post-build steps wrote only their own bytes)
+#   -> local_build/check_pointer_words.py  (every rewritten pointer word is a script operand, literal pool or table word)
 #   -> local_build/overflow_audit/check_capacity.py, then the bridge check for both genders.
 # out/unbound-ja-gym6.gba (two-page kana, md5 7e28d591...) is the reference and is never written.
 set -euo pipefail
@@ -25,6 +27,8 @@ $PY local_build/post_build_reverts.py "$OUT" "$OUT"
 $PY local_build/font/font_patch.py "$OUT" "$OUT"
 $PY local_build/font/dexnav_patch.py "$OUT" "$OUT"
 $PY local_build/font/compare_roms.py "$REF" "$OUT"
+$PY local_build/font/check_post_build.py "work/$GYM/build/candidate.gba" "$OUT"
+$PY local_build/check_pointer_words.py "$OUT" "work/$GYM/build/map.json"
 $PY local_build/overflow_audit/check_capacity.py "$OUT"
 for g in 0 1; do
   local_build/bridge_check/run.sh "$OUT" "${BRIDGE_DIR}_$g" 20000 "$g"

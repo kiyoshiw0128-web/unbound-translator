@@ -14,8 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
-from lib.ja_kana_page import LOOKALIKE  # noqa: E402
-from lib.pcs_text import Charmap, decode_pcs, fc_arg_count  # noqa: E402
+from lib.pcs_text import Charmap, decode_pcs  # noqa: E402
 
 OLD, NEW = Charmap("ja-pages"), Charmap("ja")
 _FOLD = str.maketrans({"ヘ": "へ", "ベ": "べ", "ペ": "ぺ", "！": "!", "？": "?", "‥": "…", "　": " ", "‧": "."})
@@ -38,22 +37,6 @@ def decoded_old(data: bytes) -> str:
 
 def decoded_new(data: bytes) -> str:
     return canon(decode_pcs(data, 0, MAX_STRING, kana_page=True).text)
-
-
-def lookalike_of(data: bytes) -> bytes:
-    """The bytes an untouched English string has after local_build/font/font_patch.py replaced the reclaimed accent glyphs."""
-    out, i = bytearray(), 0
-    while i < len(data) and data[i] != 0xFF:
-        byte = data[i]
-        if byte in (0xFC, 0xFD, 0xF7, 0xF8, 0xF9):
-            size = 2 + (fc_arg_count(data[i + 1]) if byte == 0xFC else 0)
-            out.extend(data[i:i + size])
-            i += size
-            continue
-        out.append(LOOKALIKE.get(byte, byte))
-        i += 1
-    out.extend(data[i:])
-    return bytes(out)
 
 
 def same_text(old: bytes, new: bytes) -> bool:

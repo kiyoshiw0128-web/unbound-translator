@@ -1,8 +1,18 @@
 diff --git a/src/platform/headless-main.c b/src/platform/headless-main.c
-index 61110b1..9452f01 100644
+index 61110b1..a901652 100644
 --- a/src/platform/headless-main.c
 +++ b/src/platform/headless-main.c
-@@ -174,9 +174,19 @@ int main(int argc, char * argv[]) {
+@@ -164,6 +164,9 @@ int main(int argc, char * argv[]) {
+ 	if (!mCoreLoadFile(core, args.fname)) {
+ 		goto loadError;
+ 	}
++	if (getenv("UBX_LOAD_SAVE")) {
++		mCoreAutoloadSave(core); // <rom>.sav next to the ROM (Delta/flash export), only when asked
++	}
+ 
+ #ifdef ENABLE_DEBUGGERS
+ 	struct mDebugger debugger;
+@@ -174,9 +177,19 @@ int main(int argc, char * argv[]) {
  		mDebuggerAttach(&debugger, core);
  		mDebuggerEnter(&debugger, DEBUGGER_ENTER_MANUAL, NULL);
  	} else {
