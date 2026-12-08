@@ -53,9 +53,16 @@ glyphs. `ヘ ベ ペ` share the slots of `へ べ ぺ` because the shapes are th
 
 ## What can still break
 
-- The DexNav HUD uses a sprite font (gen3tl `fonts.toml`: sheet 0xACAE6C, byte→tile table patched at 0x9D7674).
-  Bytes with no tile draw tile 9. Kana there need 8-px tiles and table entries. Not checked: whether the HUD
-  draws `FC15` kana today (guess: it does not, so this is no worse).
+- The DexNav HUD (the bar shown in the field while sneaking up on a Pokémon) prints the chain text, `<move>/` and
+  the ability with its own sprite font (OutlinedFontDraw 0x9D7620, 95-tile sheet 0xACAE6C, 4 px per letter, bytes
+  outside digits/A–z/13 marks draw tile 9). The DexNav menu screen itself uses the normal text fonts.
+  Fixed by `local_build/font/dexnav_patch.py` (run by `build.sh`), after haritos90/unbound-tl's `dexnav-hud`:
+  a 256-byte byte→tile table (12-byte lookup patch at 0x9D7674), the sheet repointed to base + 153 kana tiles
+  (the small JP font, 8×8 with its drop shadow), and unbound-tl's stepped routine (calls at 0x9D7620, 0x9D8C94)
+  so kana step 8 px while English keeps the original 4 px code. Evidence: `work/font/dexnav_sheet.py`
+  (read-back check, glyph pairs, width audit) and `work/font/dexnav_call.lua` (runs the ROM's routine in mGBA).
+  Limits: 97 of 923 moves have 8 kana, so `/` falls off the 64 px move canvas; かみなりのいななき is clipped;
+  long move + ability pairs run under the sight icon; ばかぢから keeps an `FC15` run and draws wrong glyphs.
 - Naming-screen keyboard (rows at 0x3E22D0): the symbols page contains `‘` (0xB3), which is tier D and now
   draws `ぽ`. Step 2 should change that key to `’` or keep 0xB3. The keyboard cannot type kana. Kana pages are
   optional later work.

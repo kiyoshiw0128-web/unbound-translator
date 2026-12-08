@@ -7,8 +7,9 @@
 
 - Almost the whole game is in Japanese: the main story to the Hall of Fame, side missions, post-game facilities,
   Pokédex categories and descriptions, menus, items, moves, abilities, battle messages, type names and trainer names.
-- Still English: Easy Chat / mail word lists, some battle-message fragments, the DexNav screen's picture font, and
-  text the game builds at run time.
+- Still English: Easy Chat / mail word lists, some battle-message fragments that the game assembles in English word
+  order, and a few words inserted at run time.
+- The DexNav search bar shows kana with an 8×8 picture font. Some long move names are cut off there.
 - Text is kana only (hiragana/katakana, no kanji), like the original Game Boy titles.
 - Kana are drawn into unused slots of the game's Latin font, so each kana is one byte. Japanese strings then fit the
   game's fixed-size fields, and no text-engine code is changed. See `work/font/DESIGN.md`.
@@ -22,6 +23,8 @@
   toolchain this fork is built on (MIT).
 - AKTK-yq: the original Japanese support work
   ([PR #24](https://github.com/Simopich/unbound-translator/pull/24)), including the first 2,403 kana lines.
+- [haritos90/unbound-tl](https://github.com/haritos90/unbound-tl): the DexNav picture-font approach and drawing routine,
+  used in `local_build/font/dexnav_patch.py` under CC BY-SA 4.0.
 - Skeli Games and the Pokémon Unbound team for the game. Pokémon belongs to Nintendo, Game Freak and The Pokémon
   Company.
 

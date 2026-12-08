@@ -10,7 +10,8 @@ without pointer words is read in place), the string is read from both ROMs and j
   new       OLD is the English string and NEW differs (a string that the shorter encoding now lets the build apply)
   bad       anything else
 Then every differing byte of the two ROMs has to lie inside a string slot, a string that either ROM holds for an entry,
-a pointer word, a font glyph/width tile that local_build/font/font_patch.py writes, or the keyboard key it fixes.
+a pointer word, a font glyph/width tile that local_build/font/font_patch.py writes, the keyboard key it fixes, or a block
+that local_build/font/dexnav_patch.py writes (DexNav HUD sprite font).
 Exit status 1 when there is a `bad` string or an unexplained byte.
 """
 from __future__ import annotations
@@ -24,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import dexnav_patch  # noqa: E402
 import font_patch  # noqa: E402
 import textcheck  # noqa: E402
 from lib.ja_kana_page import SLOT_TO_JP  # noqa: E402
@@ -74,7 +76,7 @@ def font_spans():
 
 def compare(old: bytes, new: bytes, entries: list[dict], source: bytes) -> dict:
     counts = {"japanese": 0, "english": 0, "new": 0, "bad": 0, "skipped_non_pointer": 0}
-    bad, newly, allowed = [], [], list(font_spans())
+    bad, newly, allowed = [], [], list(font_spans()) + dexnav_patch.written_spans(source)
     for entry in entries:
         address, length = int(entry["address"], 16), entry["byte_length"]
         english = textcheck.c_string(source, address)

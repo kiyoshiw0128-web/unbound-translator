@@ -966,15 +966,6 @@
    "scr_41D148",
    "scr_41EE0D"
   ],
-  "crash isolation (Hoopa bridge buffers)": [
-   "tbl_gendered_dialogue_fragments_00037_1F41B0E",
-   "tbl_gendered_dialogue_fragments_00048_1FA764E",
-   "scr_1F1194E",
-   "scr_1F41B12",
-   "scr_1F8BEE7",
-   "scr_1F8DD33",
-   "scr_1FA7652"
-  ],
   "earlier round skipped it on purpose (battle fragments, RAM-copied names, garbled data)": [
    "tbl_menu_pc_00049_4186CD",
    "scr_109F146",
@@ -1744,6 +1735,15 @@
   ]
  },
  "held_back": {
+  "gendered words + Hoopa bridge text, formerly crash isolation (batch 077)": [
+   "tbl_gendered_dialogue_fragments_00037_1F41B0E",
+   "tbl_gendered_dialogue_fragments_00048_1FA764E",
+   "scr_1F1194E",
+   "scr_1F41B12",
+   "scr_1F8BEE7",
+   "scr_1F8DD33",
+   "scr_1FA7652"
+  ],
   "FireRed feature that may not be reachable (quest log, help, fame checker, naming screen, Pokedex rating)": [
    "scr_1A6D17",
    "scr_1A6D6D",

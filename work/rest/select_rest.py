@@ -76,6 +76,7 @@ LINK_RE = re.compile(r"wireless|link partner|link will|communication (?:standby|
                      r"1M sub-circuit|Game Freak|Trainer Tower|POKé DUDE|STAMP|HOENN|sub-circuit", re.I)
 GAME_CORNER_KEEP = ("CeladonCity_GameCorner",)  # Unbound edited the Game Corner prize list (Klefki 5 000 Coins), so its vanilla slot-machine text is live
 CRASH = json.loads((ROOT / "work/gym8/selection.json").read_text())["meta"]["crash_excluded"]
+HOOPA_RULE = "gendered words + Hoopa bridge text, formerly crash isolation (batch 077)"
 TOK = re.compile(r"\[[^\]]*\]")
 ODD = re.compile("[ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜŒŸ]")
 DIALOGUE = {"scripts", "plain_scripts", "gendered_dialogue_fragments", "pointer_texts"}
@@ -189,7 +190,7 @@ for i, e in prep.items():
         ex(i, "keep-English approved")
         continue
     if i in CRASH:
-        ex(i, "crash isolation (Hoopa bridge buffers)")
+        ex(i, HOOPA_RULE, held)  # batch 077: the prologue crash was the default player names overflowing into the gender byte, not these words
         continue
     if overlaps_applied(e):
         ex(i, "overlaps an applied slot")
