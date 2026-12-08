@@ -103,9 +103,12 @@ def prior_translations(names):
 
 # ------------------------------------------------------------------ encodability
 
-def bad_chars(text: str):
-    """Characters of a translator string that the Japanese PCS page cannot show (tokens excluded)."""
+def bad_chars(text: str, layout: bool = False):
+    """Characters of a translator string that the Japanese PCS page cannot show (tokens excluded).
+    layout=True also drops the explicit \\n \\l \\p break tokens (see explicit_layout)."""
     probe = SEMANTIC_PLACEHOLDER_RE.sub("", text)
+    if layout:
+        probe = re.sub(r"\\(?:[nl]|p(?!k))", "", probe)
     probe = re.sub(r"\\(?:CC[0-9A-Fa-f]{4,10}|btn[0-9A-Fa-f]{2}|\\[0-9A-Fa-f]{2}|\?[0-9A-Fa-f]{2}|9[0-9A-Fa-f]{2}|F[0-9A-Fa-f]|!?[0-9A-Fa-f ]+|pk|Po|mn|Ke|Bl|Lo|Ck|Lv|qo|qc|sm|sf|au|ad|al|ar|e|d|\.|<|>|\+|r)", "", probe)
     probe = re.sub(r"\[[A-Za-z0-9_]+\]", "", probe)
     bad = []
@@ -158,6 +161,32 @@ def page_line_counts(text: str):
     text = text.replace("[japanese]", "").replace("[latin]", "")
     pages = re.split(r"\n\n|\\p", text.replace("\\l", "\n"))
     return max((len([l for l in p.split("\n") if l.strip()]) for p in pages), default=0)
+
+
+def explicit_layout(prep):
+    """True when the answer may carry its own line/page breaks: the category is one controlfix never wraps (pointer_texts, e.g. signs and
+    boxes whose English already has hand-made \\n / blank-line breaks) and the English source itself contains breaks. Everything else
+    keeps the rule 'layout is added by controlfix'."""
+    return prep["category"] == "pointer_texts" and bool(LAYOUT_RE.search(prep["original"]))
+
+
+def layout_pages(text: str):
+    """[[line, ...], ...]: pages split at \\p (a blank line is a page break, as in 004), lines at \\n / \\l. Counts every line, empty ones too."""
+    t = text.replace("[japanese]", "").replace("[latin]", "").replace("\r\n", "\n").replace("\r", "\n")
+    t = re.sub(r"\n{2,}", lambda m: "\\p" * (len(m.group(0)) // 2) + ("\\n" if len(m.group(0)) % 2 else ""), t).replace("\n", "\\n")
+    return [re.split(r"\\[nl]", pg) for pg in re.split(r"\\p(?!k)", t)]
+
+
+def layout_errors(en_original: str, ja_final: str):
+    """Japanese layout may not use more pages than the English, nor more lines on page k than English page k."""
+    en_p, ja_p = layout_pages(en_original), layout_pages(ja_final)
+    errs = []
+    if len(ja_p) > len(en_p):
+        errs.append(f"{len(ja_p)} pages, the English source has {len(en_p)}")
+    for k, (jp, ep) in enumerate(zip(ja_p, en_p), 1):
+        if len(jp) > len(ep):
+            errs.append(f"page {k} has {len(jp)} lines, the English page has {len(ep)}")
+    return errs
 
 
 # ------------------------------------------------------------------ pipeline entries
@@ -229,11 +258,13 @@ def precheck(rec, prep, ja):
         return ["ja must be a string"]
     if not ja.strip():
         return ["ja is empty"]
-    if ja != ja.strip():
+    explicit = explicit_layout(prep)
+    if ja != (ja.strip(" \u3000") if explicit else ja.strip()):
         errs.append("ja has leading/trailing whitespace")
-    if LAYOUT_RE.search(ja) or "[japanese]" in ja or "[latin]" in ja:
-        errs.append("ja contains a line break/page marker (\\n, \\l, \\p, newline, [japanese], [latin]); layout is added by controlfix")
-    b = bad_chars(ja)
+    if "[japanese]" in ja or "[latin]" in ja or (LAYOUT_RE.search(ja) and not explicit):
+        errs.append("ja contains a line break/page marker (\\n, \\l, \\p, newline, [japanese], [latin]); layout is added by controlfix "
+                    "(explicit breaks are only allowed when the English source has its own, category pointer_texts)")
+    b = bad_chars(ja, layout=explicit)
     if b:
         errs.append(f"characters not encodable in the kana page: {''.join(b)!r}" + (" (kanji)" if any(KANJI_RE.match(c) for c in b) else ""))
     exp = [p["placeholder"] for p in (prep.get("semantic_token_placeholders") or [])]
@@ -315,6 +346,8 @@ def postcheck(rec, prep, ja, fixed):
         errs.append(f"{ja_lines} lines after wrapping, the source has {en_lines}")
     if cat == "battle_messages" and ja_lines > max(en_lines, BATTLE_MIN_LINES):
         errs.append(f"battle message needs {ja_lines} lines after wrapping, the window shows {max(en_lines, BATTLE_MIN_LINES)}")
+    if explicit_layout(prep):
+        errs += [f"explicit layout: {m}" for m in layout_errors(orig, ctl.strip_japanese_page(final))]
     # glossary on the unwrapped text
     if rec.get("fa_segments"):
         flat = " ".join(ja)
