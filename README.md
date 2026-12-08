@@ -7,8 +7,8 @@
 
 - Almost the whole game is in Japanese: the main story to the Hall of Fame, side missions, post-game facilities,
   Pokédex categories and descriptions, menus, items, moves, abilities, battle messages, type names and trainer names.
-- Still English: Easy Chat / mail word lists, a few long Town Map descriptions, some battle-message fragments, the
-  DexNav screen's picture font, and text the game builds at run time.
+- Still English: Easy Chat / mail word lists, some battle-message fragments, the DexNav screen's picture font, and
+  text the game builds at run time.
 - Text is kana only (hiragana/katakana, no kanji), like the original Game Boy titles.
 - Kana are drawn into unused slots of the game's Latin font, so each kana is one byte. Japanese strings then fit the
   game's fixed-size fields, and no text-engine code is changed. See `work/font/DESIGN.md`.
@@ -44,7 +44,7 @@ You need your own English Pokémon Unbound v2.1.1.1 ROM (MD5 `9cad8e771940e7f709
 | `.audit/*.tsv` | Decision logs |
 
 **日本語の説明**：Pokémon Unbound を、ひらがなとカタカナで遊べるようにした個人の非公式の日本語化です。ROM は入っていません。
-本編、ミッション、殿堂入りのあとの施設、図鑑まで、ほぼ全体が日本語です。簡単な会話の単語や、タウンマップの長い説明の一部などは英語のままです。訳は AI（Claude Sonnet）で作りました。
+本編、ミッション、殿堂入りのあとの施設、図鑑まで、ほぼ全体が日本語です。簡単な会話の単語や、戦闘の文の切れ端などは英語のままです。訳は AI（Claude Sonnet）で作りました。
 不自然な言い回しが残っているかもしれません。
 
 ---
